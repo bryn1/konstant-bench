@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.tmp/
+tasks/*/hidden/__pycache__/
+.venv/
+.venv-swe/
