@@ -19,7 +19,7 @@ canonical correction (section 4); nothing here is estimated.
 **Mid-campaign snapshot — 2026-12-02 08:2x UTC, updated continuously.** The campaign is RUNNING; these
 are partial denominators, not final scores.
 
-| Arm | Graded tasks (unique) | Solved | Solve rate | Median tokens/task | Median wall-clock |
+| Arm | Graded tasks (unique) | Solved | Solve rate | Median tokens/task (per graded task, latest graded row) | Median wall-clock |
 |---|---|---|---|---|---|
 | vanilla x qwen3.8-flash-next | 21 | 16 | 76% | 11.6 M | 69 min (range 36-123 min) |
 | vanilla x ornith | 5 | 2 | 40% | 13.3 M | 32 min |
@@ -32,11 +32,15 @@ Reading notes:
 - "Graded" means adjudicable by a receipted verdict (see section 5). Infrastructure failures
   are counted as classes and never enter this table as failures or solves. The
   konstant ON x ornith arm additionally logged 2 container-class infra rows (builder failed;
-  no episode ran) — counted, never verdicts.
-- The konstant ON x qwen3.8-flash-next row reflects the lead's canonical correction (section
-  4): the only record this document publishes for that arm is the canonical receipted trio.
-  An early raw-parse figure set for the arm is WITHDRAWN — it cannot be reproduced from the
-  ledgers shipped in this repo, so it appears nowhere here.
+  no episode ran) — counted, never verdicts. The vanilla x ornith arm likewise logged
+  infra-class rows this cycle: compose-stage build deaths in the legacy-builder era (5 rolls,
+  zero agent tokens each) since cured at the config layer (buildkit engine switch, confirmed
+  roll-1 + durability roll-2 under load) — counted, never verdicts.
+- The konstant ON x qwen3.8-flash-next rows reflect the lead's canonical corrections (section
+  4): the earlier era publishes the canonical receipted trio (with era-solve provenance) and
+  the fixed-instrument era publishes its census with the supervision qualification. An early
+  raw-parse figure set for the arm is WITHDRAWN — it cannot be reproduced from the ledgers
+  shipped in this repo, so it appears nowhere here.
 - The arms are NOT time-comparable (see section 4), so wall-clock is reported per arm, never as
   a head-to-head.
 
