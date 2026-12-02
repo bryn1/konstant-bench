@@ -1,5 +1,14 @@
 # konstant-bench — live A/B benchmark results (DeepSWE)
 
+> **SCOPE RULING 2026-12-02 (owner, verbatim): "Skip gpu, only flash next bench. Everything not
+> flash next bench vanilla/konstant on shall be deleted."** — The live campaign is the qwen3.8-flash-next
+> bench only: vanilla and konstant-ON arms on the identical 113-task set (P2 protocol: 3 graded runs
+> per task per arm, fresh board per episode, empty memory). The ornith (GPU) arms are RETIRED BY
+> RULING: their rows are archived in-repo (`results/deepswe/archive/`), byte-preserved with git
+> history, and appear below labelled **ARCHIVED** — historical campaign record, not current results.
+> All prior ledgers were archived the same day at the protocol reset; results are never destroyed,
+> only de-scoped from the live count.
+
 ## 1. What this repo is
 
 This repo shares, while it is still running, the results of an A/B benchmark of an AI
@@ -22,10 +31,10 @@ are partial denominators, not final scores.
 | Arm | Graded tasks (unique) | Solved | Solve rate | Median tokens/task (per graded task, latest graded row) | Median wall-clock |
 |---|---|---|---|---|---|
 | vanilla x qwen3.8-flash-next | 21 | 16 | 76% | 11.6 M | 69 min (range 36-123 min) |
-| vanilla x ornith | 5 | 2 | 40% | 13.3 M | 32 min |
+| ~~vanilla x ornith~~ ARCHIVED | 5 | 2 | 40% | 13.3 M | 32 min |
 | konstant ON x qwen3.8-flash-next — earlier era (pre-2026-12-01 20:44 UTC) | 164 | 3 | see section 4 (era-solve provenance) | 57.1 M / 43.8 M / 38.4 M per solve (no median reported) | not reported |
 | konstant ON x qwen3.8-flash-next — fixed-instrument era | 212 | 0 | see section 4: supervision census 113:12 — the arm's zeros are ~90% supervised worker deaths, NOT model failures; arm not measurable as shipped (defect filed as MC 12994) | not reported (zeros carry near-zero tokens) | not reported |
-| konstant ON x ornith | 4 verdicts (+1 quarantined row, section 3) | 1 | see section 3 | 88.8 M (solve) | 171 min (solve, no agent clock cap — arms are not time-comparable) |
+| ~~konstant ON x ornith~~ ARCHIVED | 4 verdicts (+1 quarantined row, section 3) | 1 | see section 3 | 88.8 M (solve) | 171 min (solve, no agent clock cap — arms are not time-comparable) |
 
 Reading notes:
 
@@ -83,14 +92,14 @@ Note: this arm's 21 graded tasks are now fully itemized — the 16 solved and 5 
 listed here complete the denominator (verified against the shipped F-V1 ledger). This arm also
 logged infra-class rows: infra:html_reset x8 — counted, never verdicts.
 
-### vanilla x ornith — solved (2 listed)
+### ~~vanilla x ornith — solved (2 listed)~~ ARCHIVED (retired by owner ruling 2026-12-02)
 
 | Task | f2p passed/total | Tokens |
 |---|---|---|
 | abs-module-cache-flags | 20/20 | 10.0 M |
 | abs-stepped-slices | 6/6 | 14.5 M |
 
-### vanilla x ornith — graded misses (3)
+### ~~vanilla x ornith — graded misses (3)~~ ARCHIVED (retired by owner ruling 2026-12-02)
 
 | Task | f2p passed/total | Tokens | Note |
 |---|---|---|---|
@@ -116,7 +125,7 @@ supervised worker deaths, not model failures — they are therefore NOT listed h
 misses. This arm's other recorded "reward-0" rows from its early era are contaminated ghosts
 and infra classes — see section 4; they are deliberately not listed here as misses.
 
-### konstant ON x ornith — attempts (5 rows: 4 verdicts + 1 quarantined)
+### ~~konstant ON x ornith — attempts (5 rows: 4 verdicts + 1 quarantined)~~ ARCHIVED (retired by owner ruling 2026-12-02)
 
 | Task | Attempt | f2p | p2p | Tokens | Reward | Note |
 |---|---|---|---|---|---|---|
