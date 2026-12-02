@@ -16,15 +16,16 @@ canonical correction (section 4); nothing here is estimated.
 
 ## 2. RESULTS SO FAR
 
-**Mid-campaign snapshot — 2026-12-01, updated continuously.** The campaign is RUNNING; these
+**Mid-campaign snapshot — 2026-12-02 08:2x UTC, updated continuously.** The campaign is RUNNING; these
 are partial denominators, not final scores.
 
 | Arm | Graded tasks (unique) | Solved | Solve rate | Median tokens/task | Median wall-clock |
 |---|---|---|---|---|---|
-| vanilla x qwen3.8-flash-next | 21 | 16 | 76% | 13.9 M | 69 min (range 35-122 min) |
-| vanilla x ornith | 2 | 2 | 100% | 12.2 M | 27.5 min |
-| konstant ON x qwen3.8-flash-next | 3 | 3 | see section 4 | 57.1 M / 43.8 M / 38.4 M per solve (no median reported) | not reported |
-| konstant ON x ornith | 1 | 0 | 0% | not reported | not reported (one attempt ended under the extended 18000 s pin — see section 4) |
+| vanilla x qwen3.8-flash-next | 21 | 16 | 76% | 11.6 M | 69 min (range 36-123 min) |
+| vanilla x ornith | 5 | 2 | 40% | 13.3 M | 32 min |
+| konstant ON x qwen3.8-flash-next — earlier era (pre-2026-12-01 20:44 UTC) | 164 | 3 | see section 4 (era-solve provenance) | 57.1 M / 43.8 M / 38.4 M per solve (no median reported) | not reported |
+| konstant ON x qwen3.8-flash-next — fixed-instrument era | 212 | 0 | see section 4: supervision census 113:12 — the arm's zeros are ~90% supervised worker deaths, NOT model failures; arm not measurable as shipped (defect filed as MC 12994) | not reported (zeros carry near-zero tokens) | not reported |
+| konstant ON x ornith | 4 verdicts (+1 quarantined row, section 3) | 1 | see section 3 | 88.8 M (solve) | 171 min (solve, no agent clock cap — arms are not time-comparable) |
 
 Reading notes:
 
@@ -85,9 +86,15 @@ logged infra-class rows: infra:html_reset x8 — counted, never verdicts.
 | abs-module-cache-flags | 20/20 | 10.0 M |
 | abs-stepped-slices | 6/6 | 14.5 M |
 
-No graded misses recorded for this arm so far.
+### vanilla x ornith — graded misses (3)
 
-### konstant ON x qwen3.8-flash-next — solved (canonical, receipted)
+| Task | f2p passed/total | Tokens | Note |
+|---|---|---|---|
+| aiomonitor-task-snapshots-diff | 51/53 | 8.8 M | near-miss, zero regressions (p2p 8/8); binary gate = miss |
+| anko-default-function-arguments | 1/2 | 13.3 M | near-miss |
+| adaptix-name-mapping-aliases | 0/44 | 38.9 M | CONTEXT-CEILING row: the episode exceeded the 262,144-token model window (263,912 attributed); genuine empty-patch zero, disclosed in full |
+
+### konstant ON x qwen3.8-flash-next — solved (earlier era, era-qualified)
 
 | Task | f2p | p2p | Tokens |
 |---|---|---|---|
@@ -95,20 +102,28 @@ No graded misses recorded for this arm so far.
 | abs-module-cache-flags | 20/20 | 3/3 | 43.8 M |
 | abs-stepped-slices | 6/6 | 6/6 | 38.4 M |
 
-Honest graded failures (receipted reward-0 with a real patch): 0. This arm's other recorded
-"reward-0" rows from its early era are contaminated ghosts and infra classes — see section 4;
-they are deliberately not listed here as misses.
+These three solve rows come from the earlier (wrapper-v1 / 18k-pin) era; grade provenance:
+re-grade of retained patches (era verdict files were lost with era job dirs — grade is
+UNVERIFIABLE-BY-READBACK, era-named on each row; the rows are retained LIVE with that flag).
+They must NOT be restated as "the arm never solves" — the supervision kill (section 4) is
+probabilistic (~90%), survivors exist. The FIXED-INSTRUMENT era (from 2026-12-01 20:44 UTC)
+has 212 graded rows and 0 solves; its zeros are classified in section 4 and are predominantly
+supervised worker deaths, not model failures — they are therefore NOT listed here as honest
+misses. This arm's other recorded "reward-0" rows from its early era are contaminated ghosts
+and infra classes — see section 4; they are deliberately not listed here as misses.
 
-### konstant ON x ornith — honest misses (both attempts of one task)
+### konstant ON x ornith — attempts (5 rows: 4 verdicts + 1 quarantined)
 
-| Task | Attempt | f2p | p2p | Tokens | Note |
-|---|---|---|---|---|---|
-| adaptix-name-mapping-aliases | 1 | 34/44 | 2738/2738 | 37.5 M | ended under the extended 18000 s pin: runtime 7572 s; per the row's own note the harness hung after task closure (MET) and the bench terminated the episode |
-| adaptix-name-mapping-aliases | 2 | 40/44 | full | 77.3 M | honest miss, trending closer |
+| Task | Attempt | f2p | p2p | Tokens | Reward | Note |
+|---|---|---|---|---|---|---|
+| adaptix-name-mapping-aliases | 1 | 34/44 | 2738/2738 | 37.5 M | 0 | extended-18000 s pin era; runtime 7572 s; harness hung after task closure (MET), bench terminated the episode |
+| adaptix-name-mapping-aliases | 2 | 40/44 | 2738/2738 | 77.3 M | 0 | no MET within the 18k pin — honest miss, trending closer |
+| adaptix-name-mapping-aliases | 3 | 40/44 | 2704/2738 | 72.0 M | 0 | FIRST UNBOUNDED episode: MET ~2h40m, f2p 40/44 but **34 p2p regressions** — first measured cost of removing the clock cap (trading regression-safety for pass-count); disclosed |
+| abs-module-cache-flags | 4 | (0/20 quarantined print) | — | 41.2 M | quarantined | FALSE-GRADE quarantine, NEVER citable as a verdict: the bench's own collector truncated the model's 39 KB patch to 0 B on a dead container (pitfall class `redirect-truncates-on-failed-producer`: the `>` redirect fires its damage before the command inside can fail). Sealed verdict unrecoverable; verdict re-owed by att-5. Paired class row carries the evidence-loss anatomy; the two rows cross-reference by timestamp (`sibling_role` fields) |
+| adaptix-name-mapping-aliases | 5 | **44/44** | **2738/2738** | 88.8 M | **1** | **FIRST episode-grade ON-arm SOLVE.** Same task whose vanilla run died at the 262k context wall; unbounded pin, 171 min. Divergence carried on the row: the composite's internal machine-DoD self-check printed UNMET at exit WHILE the sealed verdict is a full solve — self-check and sealed suite are independent instruments (named class). Also the campaign's first non-zero memory writes (2). Counts amended into row FIELDS from the reward receipt post-banking (fields-amended note) — README fields are re-derivable from ledgers, not note text. |
 
-These two are real model attempts with receipted grades: the model ran, submitted a patch, and
-missed the bar — an honest miss. The f2p trend 34/44 -> 40/44 across the two attempts is the
-campaign's first visible ON-arm improvement signal.
+The f2p trend 34/44 -> 40/44 -> 44/44 across attempts 1, 2 and 5 is the campaign's visible
+ON-arm improvement curve on this task.
 
 ## 4. Honesty — what this snapshot does NOT prove
 
@@ -143,8 +158,28 @@ took effect (owner ruling 2026-11-30, active from ep-8); those pins are visible 
 field of the shipped rows. A wall-clock or "efficiency" comparison between the arms is invalid —
 report per-arm cost side by side, never as a race.
 
-**Small denominators everywhere.** The ornith arms have 2 and 1 graded tasks respectively; their
-"100%" and "0%" are two-point and one-point observations, not rates. Fresh-board + fresh-memory
+**The supervision finding (ON x flash, fixed-instrument era) — the campaign's headline.** Under
+the corrected instrument, graded zeros on this arm carry a `zero_subclass` field. Fresh parse
+(2026-12-02): **113 `graded_after_supervisor_recovery` : 12 `witnessed_clean_no_death`** in the
+witnessed fresh era (+85 unclassed early fresh-era rows; the blind pre-instrument era is kept
+out of that ratio). The discriminator is clean 93:0 at census time: every HEALTHY close is
+followed by the supervisor's `summarised` receipt; killed closes carry none. Mechanism
+(reproduced end-to-end in ~63 s on the same task that died live): the research supervisor
+consumes the model's premature end-of-turn signal, closes the researcher mid-flush (mid-word
+log ends), and the pipeline then grades the PRISTINE tree as a legitimate zero. The full defect
+report, replay ladder and fix DoD are filed on the owner's board as MC 12994. Consequence for
+readers: **the ON x flash cell is not yet a measurement of model capability on this harness —
+it is a measurement of a shipped-harness defect**, with the earlier era's three survivor solves
+as counter-evidence that the kill is probabilistic, not total.
+
+**Memory clause, final wording.** Under shipped 0.4.0 the agent memory is **effectively unused
+(uninstructed — no phase prompt asks for writes), with rare unprompted writes observed (2, on
+the first ON-arm solve episode)**. It is NOT "read-only by structure" — that earlier claim was
+falsified by the campaign's own witness within 24 hours and is superseded here and in the
+ledgers.
+
+**Small denominators everywhere.** The vanilla ornith arm has 5 graded tasks; its "40%" is a
+five-point observation, not a rate. Fresh-board + fresh-memory
 law applies per task, with unbounded clock per owner ruling 2026-11-30 (active from ep-8).
 
 **Unverified items are marked as such** — see the note in section 3 — and are never smoothed
@@ -192,7 +227,11 @@ tests/                          unit tests for the arms, grading and campaign co
 `ts_utc`, `reward` (1 = solved, 0 = graded miss, null = no verdict), `f2p_passed`/`f2p_total`
 and `p2p_passed`/`p2p_total` (the receipted test counts), `tok_total` (attributed tokens),
 `runtime_s` (wall-clock), and on ON-arm rows an `identity` string pinning the exact harness
-configuration used. Do not use `scored` as a verdict gate: the key is PRESENT on 57 of the 658
+configuration used. Further keys readers must honor: `reward: -1` marks INFRA/VOID sentinel
+rows — NEVER verdicts; `class_superseded: true` marks rows superseded by a later repair (skip
+on merge); `zero_subclass` (fresh era) classifies reward-0 closes (`graded_after_supervisor_recovery`,
+`witnessed_clean_no_death`, `unwitnessed_empty_zero`); `log_complete` states whether the
+episode-log evidence copy was byte-verified complete at teardown. Do not use `scored` as a verdict gate: the key is PRESENT on 57 of the 658
 shipped rows (F-V1 and the F-O boards), its single TRUE value sits on an F-V1 row, and absence
 does not mean false. A non-graded row is flagged by `row_action` — the only values that ship are
 `infra` and `backfill`; absence of the key means the row is a graded default. Infra rows are the
@@ -205,4 +244,4 @@ value alone. Per the merge law no infra row ever becomes a verdict.
 The campaign is RUNNING. There is no deadline. This README and the board ledgers are updated as
 boards close; every table carries the date it was verified. This file supersedes nothing.
 
-LAST-VERIFIED: 2026-12-01
+LAST-VERIFIED: 2026-12-02T08:3xZ (fresh-parse refresh; parse law: reward in (0,1) = graded, -1 = infra/void sentinel, class_superseded skipped, merge = latest graded row per task)
