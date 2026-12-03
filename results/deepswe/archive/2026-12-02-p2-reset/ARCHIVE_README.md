@@ -52,3 +52,17 @@ witness-v2, truncation-guard + stateless collector (reap-proof twice), launch-su
 blast-radius-by-probes, audit-after-touch. UNFULFILLED OBLIGATIONS (named, not silent): early-capture
 RED live-fire (runner fix 0eb1886 banked un-fired); vanilla token-vocab spot-check debt (742f927).
 Corrections with message-artifacts: att-7 --rm theory, host-model vm100->VM350-native, ep-7 vocab.
+
+RESET OVERSEER CORRECTION (lead, 2026-12-03T13:0xZ): the original reset moved 8 ledgers but
+MISSED the era-1 boards F-O6..F-O10 (five ghost-era ledgers, last rows 2026-12-01) still sitting
+in live glob paths — a silent-contamination trap for any F-* glob parse, caught by the 08:05Z
+refresh parse contradicting the census (95 vs 36 graded ON rows). Moved here byte-preserved,
+same law. The live-board set is now EXPLICIT everywhere it is referenced: F-V1, F-O1, F-O3, F-O4
+(plus F-O2/F-O5 shed, ledgers empty). Lesson line for the ledger: an archive sweep must enumerate
+from the FILESYSTEM, not from the operator's list of live boards.
+
+COMPLEMENT LAW (agent-20, same exchange): 'a census enumerates from an explicit board list, not
+from a filesystem glob' — his p2_census always used the explicit dict; the glob that ingested
+ghost-era rows was a lead hand-parse. The two laws are one mechanism seen from two ends: an
+ARCHIVE must FIND what exists (filesystem enumeration); a CENSUS must COUNT only what is live
+(explicit list). Missing either half contaminates silently, in opposite directions.

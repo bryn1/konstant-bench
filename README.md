@@ -34,7 +34,7 @@ never citable as current. Small denominators are flagged as such.
 
 | Arm | Graded tasks (unique, P2) | Solved | Solve rate | Median tokens/task | Median wall-clock |
 |---|---|---|---|---|---|
-| vanilla x qwen3.8-flash-next | 11 (pass 1 of 3 running, queue 113) | 9 | 82% — SMALL DENOMINATOR, early pass | 13.0 M | 48 min |
+| vanilla x qwen3.8-flash-next | 12 (pass 1 of 3, paused at task 13 — OWNER HOLD, section 7) | 10 | 83% — SMALL DENOMINATOR, early pass | 14.5 M | 55 min |
 | konstant ON x qwen3.8-flash-next | 0 valid (rig frozen at boundary) | — | NOT MEASURABLE UNTIL THE SUPERVISION FIX LANDS — see section 4 and card MC 12994; three ON boards are held live as the fix session's RED→GREEN re-probe rig | — | — |
 
 Parse law for the live table: graded = reward in {0,1} AND not class-voided; the P2 vanilla
@@ -73,13 +73,15 @@ Reading notes:
 
 All rows below are as recorded in the ledger parse; tokens are attributed per episode.
 
-### vanilla x qwen3.8-flash-next — P2 LIVE (pass 1 in progress; latest bank 2026-12-03T08:02Z)
+### vanilla x qwen3.8-flash-next — P2 LIVE (pass 1 at task 13/113, owner-hold; latest bank 2026-12-03T10:00Z)
 
-Solved (9): abs-module-cache-flags 20/20 · actionlint-action-pinning-lint 55/55 ·
+Solved (10): abs-module-cache-flags 20/20 · actionlint-action-pinning-lint 55/55 ·
 adaptix-name-mapping-aliases 44/44 · aiomonitor-task-snapshots-diff 53/53 ·
 anko-default-function-arguments 2/2 · anko-typed-variable-bindings 9/9 ·
 arcane-drift-detection-baselines 82/82 · arktype-json-schema-refs-dependencies 25/25 ·
-bandit-incremental-cache-control 88/88.
+bandit-incremental-cache-control 88/88 · bandit-interprocedural-taint-checks 66/66
+(the latter closed 1h57m including two measured model-lane stall windows — honest runtime,
+the episode's token series carries the stall fingerprints beside the counts).
 
 Graded misses (2): abs-stepped-slices 5/6 (p2p regression signature — broke passing tests) ·
 awilix-async-container-initialization 22/24.
@@ -140,10 +142,11 @@ logged infra-class rows: infra:html_reset x8 — counted, never verdicts.
 ### konstant ON x qwen3.8-flash-next — P2 LIVE: no valid rows yet (rig frozen)
 
 The P2-era ON arm produced contact-proven rows only in a defect-pure watch era (closes ~5-6 min,
-zero-phase shape; see section 4 supervision law — MC 12994 surface narrowed tonight to the host
-bank/close sequence: fresh proxy state was EXPERIMENTALLY ruled out, watch rows carry
-`watch_era=post-proxy-restart-watch`). Boards held at boundary as the fix session's RED→GREEN
-re-probe rig; this table will fill the moment the fix is verified by census flip.
+zero-phase shape; see section 4 and card MC 12994 — surface narrowed by experiment: fresh proxy
+state ruled out, the defect is intrinsic to the host bank/close sequence; watch rows carry
+`watch_era=post-proxy-restart-watch`; valid P2-era ON graded rows: 36, of which 9 watch-tagged,
+0 solves). Boards held at boundary as the fix session's RED→GREEN re-probe rig; this table will
+fill the moment the fix is verified by census flip.
 
 ### ~~konstant ON x qwen3.8-flash-next — solved (earlier era, era-qualified)~~ ARCHIVED (pre-P2 era)
 
@@ -292,15 +295,23 @@ value alone. Per the merge law no infra row ever becomes a verdict.
 
 ## 7. Status & cadence
 
-**P2 protocol, RUNNING. No deadline.** Live scope: qwen3.8-flash-next only — vanilla board cycling
-(pass 1 of 3, ~40-50 min/episode, ~113 tasks per pass) and three konstant-ON boards FROZEN at
-boundary as the live re-probe rig for the supervision fix (MC 12994); DoD = 3 graded runs per arm
-per task, fresh board + empty memory per episode, counters in `results/deepswe/P2_LEDGER.md`.
-Pre-P2 rows and the retired GPU arms live in `results/deepswe/archive/` (byte-preserved, labelled).
-This README and the ledgers are updated as boards close; every table carries the date it was
-verified. This file supersedes nothing.
+**P2 protocol — OWNER HOLD in effect (ruled 2026-12-03): the bench is stopped or draining; no
+resumption until the owner clears the host-autopsy verdict.** What is frozen and why: the three
+konstant-ON boards are held at episode boundary as the live RED→GREEN re-probe rig for the
+supervision fix (MC 12994); the vanilla board carries an owner-hold drain flag (current episode
+banks, loop exits, no new episodes). Reasons disclosed: the host's process-spawn path faulted
+again AFTER a clean reboot (self-healing refusals, no journal trace, no data loss — evidence
+plane held throughout), and the shared model lane degraded under external batch load (per-request
+first-byte waits measured at 10–30 minutes inside episodes, HTTP 200 throughout — cadence, not
+correctness, was affected; affected episodes carry honest inflated runtimes with the stall windows
+named in their token series). Everything else stands: results live in the shipped ledgers, DoD =
+3 graded runs per arm per task, fresh board + empty memory per episode, counters in
+`results/deepswe/P2_LEDGER.md`, pre-P2 rows and the retired GPU arms byte-preserved under
+`results/deepswe/archive/`. This README is updated as boards close, including during holds; every
+table carries the date it was verified. This file supersedes nothing.
 
-LAST-VERIFIED: 2026-12-03T08:1xZ (fresh-parse refresh under P2 scope; parse law: graded = reward in
-(0,1) AND not class-voided (e.g. void:zero-model-contact excluded), -1 = infra/void sentinel,
-class_superseded skipped, merge = latest valid graded row per task; DoD counters = p2_census.py,
-task-key fixed same-day under RED-GREEN)
+LAST-VERIFIED: 2026-12-03T13:0xZ (fresh-parse refresh under P2 scope with EXPLICIT live-board
+list — an F-* glob silently ingests archived era-1 rows, contradiction caught and fixed same day;
+parse law: graded = reward in (0,1) AND not class-voided (void:* excluded), -1 = infra/void
+sentinel, class_superseded skipped, merge = latest valid graded row per task; DoD counters =
+p2_census.py, task-key fixed same-day under RED-GREEN)
