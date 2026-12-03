@@ -25,16 +25,32 @@ canonical correction (section 4); nothing here is estimated.
 
 ## 2. RESULTS SO FAR
 
-**Mid-campaign snapshot — 2026-12-02 08:2x UTC, updated continuously.** The campaign is RUNNING; these
-are partial denominators, not final scores.
+**P2-protocol snapshot — 2026-12-03 08:1x UTC, updated continuously.** The live campaign restarted
+2026-12-02T19:58Z under the owner's P2 ruling (scope banner above). The live table counts P2-era
+rows only; everything before the reset is ARCHIVED record, published below for transparency but
+never citable as current. Small denominators are flagged as such.
 
-| Arm | Graded tasks (unique) | Solved | Solve rate | Median tokens/task (per graded task, latest graded row) | Median wall-clock |
+### Live (P2 protocol)
+
+| Arm | Graded tasks (unique, P2) | Solved | Solve rate | Median tokens/task | Median wall-clock |
 |---|---|---|---|---|---|
-| vanilla x qwen3.8-flash-next | 21 | 16 | 76% | 11.6 M | 69 min (range 36-123 min) |
-| ~~vanilla x ornith~~ ARCHIVED | 5 | 2 | 40% | 13.3 M | 32 min |
-| konstant ON x qwen3.8-flash-next — earlier era (pre-2026-12-01 20:44 UTC) | 164 | 3 | see section 4 (era-solve provenance) | 57.1 M / 43.8 M / 38.4 M per solve (no median reported) | not reported |
-| konstant ON x qwen3.8-flash-next — fixed-instrument era | 212 | 0 | see section 4: supervision census 113:12 — the arm's zeros are ~90% supervised worker deaths, NOT model failures; arm not measurable as shipped (defect filed as MC 12994) | not reported (zeros carry near-zero tokens) | not reported |
-| ~~konstant ON x ornith~~ ARCHIVED | 4 verdicts (+1 quarantined row, section 3) | 1 | see section 3 | 88.8 M (solve) | 171 min (solve, no agent clock cap — arms are not time-comparable) |
+| vanilla x qwen3.8-flash-next | 11 (pass 1 of 3 running, queue 113) | 9 | 82% — SMALL DENOMINATOR, early pass | 13.0 M | 48 min |
+| konstant ON x qwen3.8-flash-next | 0 valid (rig frozen at boundary) | — | NOT MEASURABLE UNTIL THE SUPERVISION FIX LANDS — see section 4 and card MC 12994; three ON boards are held live as the fix session's RED→GREEN re-probe rig | — | — |
+
+Parse law for the live table: graded = reward in {0,1} AND not class-voided; the P2 vanilla
+ledger's first two closes (20:07/20:17Z) are `void:zero-model-contact` (dead proxy window,
+grade not produced by model contact) and are EXCLUDED — kept-not-deleted in the ledger with
+their void annotation; DoD counter: 0 of 113 tasks at 3-per-arm yet (the ON arm awaits its fix).
+
+### Archived record (pre-P2, byte-preserved in `results/deepswe/archive/2026-12-02-p2-reset/`)
+
+| Arm (ARCHIVED) | Graded tasks | Solved | Notes |
+|---|---|---|---|
+| vanilla x qwen3.8-flash-next (2026-11-30→12-02 era) | 21 | 16 | 76%; median 11.6 M tok / 69 min (range 36-123) |
+| konstant ON x qwen3.8-flash-next — earlier era (pre-2026-12-01 20:44 UTC) | 164 | 3 | section 4 (era-solve provenance; re-grade receipts, UNVERIFIABLE-BY-READBACK flag) |
+| konstant ON x qwen3.8-flash-next — fixed-instrument era | 212 | 0 | section 4: supervision census 113:12 — zeros are ~90% supervised worker deaths, NOT model failures; arm not measurable as shipped (defect filed as MC 12994) |
+| vanilla x ornith (GPU arm, retired 2026-12-02) | 5 | 2 | 40%; near-miss detail in section 3 archived subsection |
+| konstant ON x ornith (GPU arm, retired 2026-12-02) | 4 verdicts + 1 quarantined | 1 | 88.8 M / 171 min solve; arms not time-comparable; detail in section 3 archived subsection |
 
 Reading notes:
 
@@ -57,7 +73,21 @@ Reading notes:
 
 All rows below are as recorded in the ledger parse; tokens are attributed per episode.
 
-### vanilla x qwen3.8-flash-next — solved (16 listed)
+### vanilla x qwen3.8-flash-next — P2 LIVE (pass 1 in progress; latest bank 2026-12-03T08:02Z)
+
+Solved (9): abs-module-cache-flags 20/20 · actionlint-action-pinning-lint 55/55 ·
+adaptix-name-mapping-aliases 44/44 · aiomonitor-task-snapshots-diff 53/53 ·
+anko-default-function-arguments 2/2 · anko-typed-variable-bindings 9/9 ·
+arcane-drift-detection-baselines 82/82 · arktype-json-schema-refs-dependencies 25/25 ·
+bandit-incremental-cache-control 88/88.
+
+Graded misses (2): abs-stepped-slices 5/6 (p2p regression signature — broke passing tests) ·
+awilix-async-container-initialization 22/24.
+
+Free comparative datum: anko-default-function-arguments — the exact task the retired GPU arm
+missed 1/2 twice — is solved clean on flash-next; same task, different model, opposite shape.
+
+### ~~vanilla x qwen3.8-flash-next — solved (16 listed)~~ ARCHIVED (pre-P2 era)
 
 | Task | f2p passed/total | Tokens |
 |---|---|---|
@@ -78,7 +108,7 @@ All rows below are as recorded in the ledger parse; tokens are attributed per ep
 | dateutil-rfc5545-timezone-interop | 67/67 | 10.8 M |
 | drizzle-orm-window-function-builders | 130/130 | 19.0 M |
 
-### vanilla x qwen3.8-flash-next — graded misses
+### ~~vanilla x qwen3.8-flash-next — graded misses~~ ARCHIVED (pre-P2 era)
 
 | Task | f2p passed/total | Tokens |
 |---|---|---|
@@ -107,7 +137,15 @@ logged infra-class rows: infra:html_reset x8 — counted, never verdicts.
 | anko-default-function-arguments | 1/2 | 13.3 M | near-miss |
 | adaptix-name-mapping-aliases | 0/44 | 38.9 M | CONTEXT-CEILING row: the episode exceeded the 262,144-token model window (263,912 attributed); genuine empty-patch zero, disclosed in full |
 
-### konstant ON x qwen3.8-flash-next — solved (earlier era, era-qualified)
+### konstant ON x qwen3.8-flash-next — P2 LIVE: no valid rows yet (rig frozen)
+
+The P2-era ON arm produced contact-proven rows only in a defect-pure watch era (closes ~5-6 min,
+zero-phase shape; see section 4 supervision law — MC 12994 surface narrowed tonight to the host
+bank/close sequence: fresh proxy state was EXPERIMENTALLY ruled out, watch rows carry
+`watch_era=post-proxy-restart-watch`). Boards held at boundary as the fix session's RED→GREEN
+re-probe rig; this table will fill the moment the fix is verified by census flip.
+
+### ~~konstant ON x qwen3.8-flash-next — solved (earlier era, era-qualified)~~ ARCHIVED (pre-P2 era)
 
 | Task | f2p | p2p | Tokens |
 |---|---|---|---|
@@ -254,7 +292,15 @@ value alone. Per the merge law no infra row ever becomes a verdict.
 
 ## 7. Status & cadence
 
-The campaign is RUNNING. There is no deadline. This README and the board ledgers are updated as
-boards close; every table carries the date it was verified. This file supersedes nothing.
+**P2 protocol, RUNNING. No deadline.** Live scope: qwen3.8-flash-next only — vanilla board cycling
+(pass 1 of 3, ~40-50 min/episode, ~113 tasks per pass) and three konstant-ON boards FROZEN at
+boundary as the live re-probe rig for the supervision fix (MC 12994); DoD = 3 graded runs per arm
+per task, fresh board + empty memory per episode, counters in `results/deepswe/P2_LEDGER.md`.
+Pre-P2 rows and the retired GPU arms live in `results/deepswe/archive/` (byte-preserved, labelled).
+This README and the ledgers are updated as boards close; every table carries the date it was
+verified. This file supersedes nothing.
 
-LAST-VERIFIED: 2026-12-02T08:3xZ (fresh-parse refresh; parse law: reward in (0,1) = graded, -1 = infra/void sentinel, class_superseded skipped, merge = latest graded row per task)
+LAST-VERIFIED: 2026-12-03T08:1xZ (fresh-parse refresh under P2 scope; parse law: graded = reward in
+(0,1) AND not class-voided (e.g. void:zero-model-contact excluded), -1 = infra/void sentinel,
+class_superseded skipped, merge = latest valid graded row per task; DoD counters = p2_census.py,
+task-key fixed same-day under RED-GREEN)
