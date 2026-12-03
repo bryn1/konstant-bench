@@ -1,0 +1,1 @@
+{"board": "MANV3", "task": "abs-stepped-slices", "attempt": 1, "ts_utc": "2026-12-03T14:29:09+00:00", "reward": 0, "f2p_total": 6, "f2p_passed": 4, "p2p_total": 6, "p2p_passed": 5, "f2p": 0.6666666666666666, "p2p": 0.8333333333333334, "partial": 0.75, "attributed_requests": 107, "tok_in": 10726035, "tok_out": 100358, "tok_total": 10826393, "runtime_s": 3005}

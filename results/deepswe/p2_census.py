@@ -1,0 +1,112 @@
+#!/usr/bin/env python3
+"""P2 census + ledger printer (owner P2 reset 2026-12-02).
+Parses LIVE ledgers (boards/{F-O1,F-O3,F-O4,F-V1}/rows.jsonl), writes/refreshes
+P2_LEDGER.md (task x arm x graded-count x solves) and prints a census line.
+DoD: 3 graded per arm per task (ON arms merge across the trio). class-rows excluded
+(the parse law, ARCHIVE_README). RED-proving duty (lead ruling 21:4xZ): a print whose
+header count contradicts its table prints LEDGER-CENSUS-RED, never a silent ride.
+Run at every census; safe anytime rewrites P2_LEDGER.md each run; census line to stdout."""
+import json, os, subprocess, time
+from collections import defaultdict
+R = os.environ.get("P2_CENSUS_R") or os.path.dirname(os.path.abspath(__file__))  # test-hook
+ARMS = {"F-V1": "van", "F-O1": "on", "F-O3": "on", "F-O4": "on"}
+def driver_state(b):
+    """Driver-dead class guard (lead named-debt 22:1xZ): death leaves NO rows — the silent
+    shape. Loop-pid probe + no-close>45min AND no in-flight job dir = DEAD-WARN."""
+    p = os.path.join(R, "boards", b, ".on.lock", "pid")
+    alive = None
+    try:
+        alive = os.path.isdir("/proc/" + open(p).read().strip())
+    except OSError:
+        try:  # F-V1 driver has no .on.lock: probe by pattern (pgrep -f, no self-match risk:
+            out = subprocess.run(["pgrep", "-f", f"board_pass.sh {b} "], capture_output=True, text=True).stdout.split()
+            alive = bool(out)
+        except Exception:
+            alive = None
+    return alive
+g = defaultdict(lambda: defaultdict(int)); s = defaultdict(lambda: defaultdict(int))
+tot = defaultdict(int); n_gr = defaultdict(int); ts_last = {}; n_on_inelig = 0; n_sr = defaultdict(int)
+for b, arm in ARMS.items():
+    p = os.path.join(R, "boards", b, "rows.jsonl")
+    if not os.path.exists(p):
+        continue
+    for l in open(p):
+        if not l.strip():
+            continue
+        r = json.loads(l); tot[arm] += 1; ts_last[arm] = r["ts_utc"]
+        if r.get("class"):
+            continue
+        t = r["task"]
+        # OWNER ELIGIBILITY LAW 2026-12-03: an ON row counts only if the FULL pipeline ran
+        # (board lifecycle, phases in sequence, subagents, memory, close WITH summarised
+        # receipt); implementable proxy = full_pipeline marker. Healthy ON episodes measure
+        # HOURS; minute-scale zero-phase closes are void:premature-close specimens.
+        if arm == "on" and not r.get("full_pipeline"):
+            n_on_inelig += 1
+            continue
+        n_gr[arm] += 1
+        g[t][arm] += 1
+        if r.get("reward") == 1:
+            s[t][arm] += 1
+            n_sr[arm] += 1   # solved ROWS (rewards counted per row)
+# solved TASKS under the latest-merge law (same task solved twice = one task solved):
+solved_tasks = {arm: 0 for arm in ("on", "van")}
+per_task_latest = {}
+for b, arm in ARMS.items():
+    p2 = os.path.join(R, "boards", b, "rows.jsonl")
+    if not os.path.exists(p2):
+        continue
+    for l in open(p2):
+        if not l.strip():
+            continue
+        r = json.loads(l)
+        if r.get("class"):
+            continue
+        if arm == "on" and not r.get("full_pipeline"):
+            continue
+        k = (arm, r["task"])
+        if k not in per_task_latest or r["ts_utc"] > per_task_latest[k]["ts_utc"]:
+            per_task_latest[k] = r
+for (arm, _t), r in per_task_latest.items():
+    if r.get("reward") == 1:
+        solved_tasks[arm] += 1
+tasks = sorted(g.keys())
+n_graded = sum(v for a in g.values() for v in a.values())
+table_sum = sum(g[t][a] for t in tasks for a in ("on", "van"))
+red = "" if n_graded == table_sum else "  LEDGER-CENSUS-RED: table/total mismatch"
+lines = ["# P2_LEDGER — flash-next, arms ON(trio)/VAN, DoD 3 graded per arm per task",
+         f"(generated {max(ts_last.values()) if ts_last else 'never'} by p2_census.py; class rows (infra/void/superseded) EXCLUDED from graded counts per parse law; ON-graded-valid counts ONLY full-pipeline rows (owner eligibility law 2026-12-03: 'the only konstant on that should be measured' = board+workflows+subagents+memory+receipt, healthy hours; minute-scale = void:premature-close specimen — ON graded-valid stays 0 until the close fix lands; NOTE: attributed_requests is counted AT BANK TIME — post-bank token arrivals land in _tokens but not the row (VOID annotations + watch-era carry the provenance)",
+         "| task | on-graded | on-solved | van-graded | van-solved |", "|---|---|---|---|---|"]
+for t in tasks:
+    lines.append(f"| {t} | {g[t]['on']} | {s[t]['on']} | {g[t]['van']} | {s[t]['van']} |")
+done = [t for t in tasks if g[t]['on'] >= 3 and g[t]['van'] >= 3]
+lines.append(f"\nGRADED rows: ON {n_gr['on']} / VAN {n_gr['van']} (tasks {len(tasks)}, DoD-complete {len(done)})"
+             f" | class rows (excluded): ON {tot['on'] - n_gr['on'] - n_on_inelig}"
+             f" (+{n_on_inelig} ineligible-full-pipeline, graded-shape but gate-excluded) / VAN {tot['van'] - n_gr['van']}{red}")
+open(os.path.join(R, "P2_LEDGER.md"), "w").write("\n".join(lines) + "\n")
+hb = []
+for b in ARMS:
+    bd = os.path.join(R, "boards", b)
+    frozen = os.path.exists(os.path.join(bd, "ABORT"))
+    alive = driver_state(b)
+    last_ts = None
+    rp = os.path.join(bd, "rows.jsonl")
+    if os.path.exists(rp):
+        with open(rp) as f:
+            for l in f:
+                if l.strip():
+                    last_ts = json.loads(l)["ts_utc"]
+    jd = os.path.join(bd, "jobs")
+    inflight = os.path.isdir(jd) and (time.time() - os.path.getmtime(jd) < 3600)
+    warn = ""
+    if not frozen and alive is False and not inflight:
+        warn = " DEAD-WARN(no close, no in-flight job)"
+    hb.append(f"{b}:driver:{'held' if frozen else ('alive' if alive else 'dead')}{warn}")
+print("HEARTBEAT:", " ".join(hb))
+z=[l.split()[3] for l in os.popen("ss -ltn 2>/dev/null").read().splitlines() if any(":"+str(x)+" " in l+" " for x in (8890,8891,8892,8893,8894,8895,8896,8898,8899))]
+print("PORT-AUDIT:", "ZOMBIE:"+",".join(z) if z else "ONLY-8897-or-none (bench-era ports 8890-8899 excl 8897 clear)")
+print("P2 CENSUS:", dict(tot), "graded ON", n_gr["on"], "VAN", n_gr["van"],
+      "(ON ineligible-full-pipeline:", n_on_inelig, ")",
+      "solved-rows ON", n_sr["on"], "VAN", n_sr["van"],
+      "| solved-tasks(latest-merge) ON", solved_tasks["on"], "VAN", solved_tasks["van"],
+      "tasks", len(tasks), "DoD-complete", len(done), red or "GREEN")

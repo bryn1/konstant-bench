@@ -1,0 +1,1 @@
+{"board": "MANV4", "task": "actionlint-action-pinning-lint", "attempt": 1, "ts_utc": "2026-12-03T15:20:10+00:00", "reward": 0, "f2p_total": 55, "f2p_passed": 55, "p2p_total": 145, "p2p_passed": 144, "f2p": 1.0, "p2p": 0.993103448275862, "partial": 0.995, "attributed_requests": 118, "tok_in": 12615119, "tok_out": 95895, "tok_total": 12711014, "runtime_s": 3019}

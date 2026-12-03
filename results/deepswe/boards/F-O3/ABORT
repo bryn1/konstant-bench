@@ -1,0 +1,1 @@
+R1 WATCH VERDICT = DEFECT-PURE (fresh proxy did not restore close-path; lead condition-2 freeze). Loops STOP at boundary; boards held for the fix session's RED->GREEN re-probe. Watch rows carry watch_era annotations. Queues canonical on disk.

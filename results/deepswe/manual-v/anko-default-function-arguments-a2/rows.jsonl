@@ -1,0 +1,1 @@
+{"board": "MANV7", "task": "anko-default-function-arguments", "attempt": 1, "ts_utc": "2026-12-03T18:32:17+00:00", "reward": 1, "f2p_total": 2, "f2p_passed": 2, "p2p_total": 119, "p2p_passed": 119, "f2p": 1.0, "p2p": 1.0, "partial": 1.0, "attributed_requests": 139, "tok_in": 19404821, "tok_out": 133323, "tok_total": 19538144, "runtime_s": 4286}

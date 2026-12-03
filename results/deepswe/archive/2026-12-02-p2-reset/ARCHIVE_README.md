@@ -66,3 +66,13 @@ from a filesystem glob' — his p2_census always used the explicit dict; the glo
 ghost-era rows was a lead hand-parse. The two laws are one mechanism seen from two ends: an
 ARCHIVE must FIND what exists (filesystem enumeration); a CENSUS must COUNT only what is live
 (explicit list). Missing either half contaminates silently, in opposite directions.
+
+PRUNE BATCH 3 (owner ruling 2026-12-03, verbatim: 'I want everything other than the current run
+benchmark Goal to be pruned... lessons from the actual runs can be saved into the main chromadb';
+scope-clarification ruling: prune working plane, keep the registered evidence set): previous-run
+WORKING DATA deleted (old campaign dirs era-1 ledgers logs pids ensure-scripts old board episode
+transcripts canary + GPU-era job dirs). PRESERVED here byte-preserved additionally: O-V1 rows
+(archived-record cited by the public README archived tables). Lessons corpus: LEARNINGS_FLASH.md
+(40) + LEARNINGS_GPU.md (33) + themed ChromaDB entries (fleet memory) — already banked pre-prune.
+Evidence set kept live: reset archive, MON specimens, ON frozen-board ledgers + ABORTs, the sole
+summarised receipt, probe verdict pack, canonical F-V1 ledger, manual walk dirs.
