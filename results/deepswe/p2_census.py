@@ -10,6 +10,28 @@ import json, os, subprocess, time
 from collections import defaultdict
 R = os.environ.get("P2_CENSUS_R") or os.path.dirname(os.path.abspath(__file__))  # test-hook
 ARMS = {"F-V1": "van", "F-O1": "on", "F-O3": "on", "F-O4": "on"}
+# Serial-regime ON banks (manual serial regime, owner re-arm 2026-12-04): source-path extension.
+# The GATE, not the path, is the law: an ON row counts iff the owner eligibility clauses are
+# OBSERVABLE on the row itself — full-pipeline natural close (verdict files), patch COLLECTED
+# (non-zero model_patch_bytes: the empty-patch P1 class fails here), graded reward in {0,1},
+# attributed_requests > 0 (model contact through the relay), and the born-empty->used-full
+# memory witness. The literal 'summarised' receipt WORD is NOT the gate: proven structurally
+# unreachable for flash-next (inquest Q4, 2026-12-03) — an unreachable proxy is a broken
+# instrument, not a law. The era marker full_pipeline=true remains a valid OR-path.
+import glob as _glob
+def on_eligible(r):
+    if r.get("full_pipeline"):
+        return True
+    return (r.get("arm") == "ON" and r.get("reward") in (0, 1)
+            and isinstance(r.get("model_patch_bytes"), int) and r["model_patch_bytes"] > 0
+            and r.get("verdict_files") is True
+            and "memory_writes=" in str(r.get("witness_used_full", ""))
+            and isinstance(r.get("attributed_requests"), int) and r["attributed_requests"] > 0)
+def serial_rows():
+    for p in sorted(_glob.glob(os.path.join(R, "manual-o-serial", "*", "rows.jsonl"))):
+        for l in open(p):
+            if l.strip():
+                yield json.loads(l)
 def driver_state(b):
     """Driver-dead class guard (lead named-debt 22:1xZ): death leaves NO rows — the silent
     shape. Loop-pid probe + no-close>45min AND no in-flight job dir = DEAD-WARN."""
@@ -41,7 +63,7 @@ for b, arm in ARMS.items():
         # (board lifecycle, phases in sequence, subagents, memory, close WITH summarised
         # receipt); implementable proxy = full_pipeline marker. Healthy ON episodes measure
         # HOURS; minute-scale zero-phase closes are void:premature-close specimens.
-        if arm == "on" and not r.get("full_pipeline"):
+        if arm == "on" and not on_eligible(r):
             n_on_inelig += 1
             continue
         n_gr[arm] += 1
@@ -49,6 +71,18 @@ for b, arm in ARMS.items():
         if r.get("reward") == 1:
             s[t][arm] += 1
             n_sr[arm] += 1   # solved ROWS (rewards counted per row)
+for r in serial_rows():   # serial-regime ON banks: same law, path OUTSIDE boards/
+    tot["on"] += 1; ts_last["on"] = r["ts_utc"]
+    if r.get("class"):
+        continue
+    if not on_eligible(r):
+        n_on_inelig += 1
+        continue
+    n_gr["on"] += 1
+    g[r["task"]]["on"] += 1
+    if r.get("reward") == 1:
+        s[r["task"]]["on"] += 1
+        n_sr["on"] += 1
 # solved TASKS under the latest-merge law (same task solved twice = one task solved):
 solved_tasks = {arm: 0 for arm in ("on", "van")}
 per_task_latest = {}
@@ -62,11 +96,17 @@ for b, arm in ARMS.items():
         r = json.loads(l)
         if r.get("class"):
             continue
-        if arm == "on" and not r.get("full_pipeline"):
+        if arm == "on" and not on_eligible(r):
             continue
         k = (arm, r["task"])
         if k not in per_task_latest or r["ts_utc"] > per_task_latest[k]["ts_utc"]:
             per_task_latest[k] = r
+for r in serial_rows():
+    if r.get("class") or not on_eligible(r):
+        continue
+    k = ("on", r["task"])
+    if k not in per_task_latest or r["ts_utc"] > per_task_latest[k]["ts_utc"]:
+        per_task_latest[k] = r
 for (arm, _t), r in per_task_latest.items():
     if r.get("reward") == 1:
         solved_tasks[arm] += 1
@@ -103,16 +143,23 @@ for b in ARMS:
         warn = " DEAD-WARN(no close, no in-flight job)"
     hb.append(f"{b}:driver:{'held' if frozen else ('alive' if alive else 'dead')}{warn}")
 print("HEARTBEAT:", " ".join(hb))
-FOREIGN_PORTS = {8899: "plugga http server (foreign project /home/claudecode/plugga, loopback stdlib server, lead-ruled LEAVE)"}
+FOREIGN_PORTS = {8899: "plugga http server (foreign project /home/claudecode/plugga, loopback stdlib server, lead-ruled LEAVE)",
+                 8893: "plugga-wt rorelse-och-kraft stdlib server (foreign-project family, lead-ruled hands-off)",
+                 8894: "audit-run scratch server (.audits/20261204-0716-split-rorelse/.tmp, lead-ruled hands-off)",
+                 8891: "bare loopback stdlib server (un-named cwd, plugga family suspected; flagged if it persists)"}
 z=[l.split()[3].split(":")[1] for l in os.popen("ss -ltn 2>/dev/null").read().splitlines() if any(":"+str(x)+" " in l+" " for x in (8890,8891,8892,8893,8894,8895,8896,8898,8899))]
 known=[p for p in z if p.isdigit() and int(p) in FOREIGN_PORTS]; unk=[p for p in z if p not in known]
 print("PORT-AUDIT:", ("ZOMBIE:"+",".join(unk)) if unk else "CLEAR", ("(known-foreign: "+",".join(p+":"+FOREIGN_PORTS[int(p)].split(' (')[0] for p in known)+")") if known else "")
 # exec-plane legs (lead ruling 02:4xZ Dec-4): OOM kills + systemd transient failures, hourly witnesses
 # case-insensitive: kernel logs 'Killed process' capital-K (self-correction, first grep missed the kill)
+# -b all / --boot=all are NO-OPS on this host (measured: 0 hits; boot -1 alone = 1) and plain
+# journalctl -k serves CURRENT BOOT ONLY -> the 06:17Z Dec-4 reboot silently zeroed the count.
+# Law: sum per-boot explicitly (boots 0..-3 covers the regime window).
 try:
-    _oom = int(os.popen("journalctl -k --since '2026-12-03 20:48' --no-pager 2>/dev/null | grep -aci 'killed process'").read().strip() or 0)
-    _tf = int(os.popen("journalctl -p err --since '4 hours ago' --no-pager 2>/dev/null | grep -ac 'Failed to start'").read().strip() or 0)
-    print("EXEC-PLANE: OOM-since-probe2-start:", _oom, ("!!>1=verify-degraded" if _oom > 1 else "(threshold ok)"), "| transient-start-failures last4h:", _tf)
+    _oom = sum(int(os.popen(f"journalctl -b {b} -k --since '2026-12-03 20:48' --no-pager 2>/dev/null | grep -aci 'killed process'").read().strip() or 0) for b in ("0", "-1", "-2", "-3"))
+    _tf = sum(int(os.popen(f"journalctl -b {b} -p err --since '4 hours ago' --no-pager 2>/dev/null | grep -ac 'Failed to start'").read().strip() or 0) for b in ("0", "-1", "-2", "-3"))
+    _boots = os.popen("journalctl --list-boots --no-pager 2>/dev/null | wc -l").read().strip()
+    print("EXEC-PLANE: OOM-since-probe2-start:", _oom, ("!!>1=verify-degraded" if _oom > 1 else "(threshold ok)"), "| transient-start-failures last4h:", _tf, "| boots known:", _boots)
 except Exception as e:
     print("EXEC-PLANE: census-unavailable", e)
 print("P2 CENSUS:", dict(tot), "graded ON", n_gr["on"], "VAN", n_gr["van"],

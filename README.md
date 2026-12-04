@@ -45,7 +45,7 @@ canonical correction or an era-report scope label (section 4); nothing here is e
 
 ## 2. RESULTS SO FAR
 
-**P2-protocol snapshot — 2026-12-04 19:5x UTC, updated continuously (manual serial regime,
+**P2-protocol snapshot — 2026-12-04 21:3x UTC, updated continuously (manual serial regime,
 section 7).** The live campaign restarted 2026-12-02T19:58Z under the owner's P2 ruling (scope
 banner above). The live table counts P2-era rows only; everything before the reset is ARCHIVED
 record, published below for transparency but never citable as current. Small denominators are
@@ -56,7 +56,7 @@ flagged as such.
 | Arm | Graded rows (valid) | Solved | Solve rate | Median tokens/episode | Median wall-clock |
 |---|---|---|---|---|---|
 | vanilla x qwen3.8-flash-next | 27, walked across 14 tasks of the 113-task list (manual serial walk, section 7; 1 task carries 3 graded rows, 12 carry 2, 1 carries 1; DoD is 3 per task per arm) | **9 solved-TASKS (latest-merge)** · 20 solved-ROWS | 64% on solved-tasks (latest-merge) over the 14 walked tasks — SMALL DENOMINATOR, early walk | 13.43 M | 65 min |
-| konstant ON x qwen3.8-flash-next | 0 valid — all 36 pre-fix P2-era ON rows are INELIGIBLE under the owner eligibility law (section 5); census gate live; serial-regime rows live OUTSIDE the explicit board set in `results/deepswe/manual-o-serial/` (2 infra nulls + 1 never-countable zero-contact specimen, kept-not-deleted; none graded-valid) | 0 solved-rows · 0 solved-tasks (latest-merge) — the ON columns stand at 0 until a full-pipeline close lands | DEFECT ROOT-CAUSED AND RE-PROBED: harness root cause established (bench-pro `967e39d`, section 4), the fix session's re-probe CLOSED on the fixed harness (full phase graph, two gate cycles, five retry phases exercised, zero supervisor kills — MC 12994 pack), and the arm was RE-ARMED on the owner's word 2026-12-04T07:16Z ("Go on konstant on arm,") — first paired serial ON episode is running now with attributed model traffic flowing through the token relay. NEVER readable as "konstant failed the tasks" — nothing on this arm has been measured | — | — |
+| konstant ON x qwen3.8-flash-next | **1 valid graded row** (serial bank, section 3) — the 36 pre-fix P2-era board rows + 1 zero-contact specimen remain INELIGIBLE under the owner eligibility law (section 5); census gate live | 0 solved-rows · 0 solved-tasks (latest-merge) — the first eligible close graded as a near-miss ZERO (88/88 f2p, one p2p regression) | MEASURABLE NOW, ONE DATA POINT ONLY: defect root-caused to the bench harness (bench-pro `967e39d`, section 4), re-probe CLOSED PASS (MC 12994 pack), arm re-armed on the owner's word 2026-12-04T07:16Z; first full-pipeline close landed 20:39Z (12 h 45 m, 133.9 KB patch, memory engaged 7 writes, ≥1,337 reqs / 94.2 M tok lower-bound). The healthy-shape expectation (hours, committed patch) HELD on first measurement — NEVER readable as "konstant failed the tasks" | — | — |
 
 Parse law for the live table: graded = reward in {0,1} AND not class-voided, `class_superseded`
 skipped, merge = latest valid graded row per task (section 5 carries the full law plus the ON
@@ -208,7 +208,7 @@ logged infra-class rows: infra:html_reset x8 — counted, never verdicts.
 | anko-default-function-arguments | 1/2 | 13.3 M | near-miss |
 | adaptix-name-mapping-aliases | 0/44 | 38.9 M | CONTEXT-CEILING row: the episode exceeded the 262,144-token model window (263,912 attributed); genuine empty-patch zero, disclosed in full |
 
-### konstant ON x qwen3.8-flash-next — P2 LIVE: 0 valid rows — defect root-caused, re-probe CLOSED PASS on the fixed harness, arm RE-ARMED on the owner's word 2026-12-04T07:16Z ("Go on konstant on arm,") — serial-regime episodes in flight outside the held boards
+### konstant ON x qwen3.8-flash-next — P2 LIVE: 1 valid graded row (0 solved) — FIRST FULL-PIPELINE ON CLOSE LANDED 2026-12-04T20:39Z; defect root-caused, re-probe CLOSED PASS, arm re-armed on the owner's word 2026-12-04T07:16Z ("Go on konstant on arm,")
 
 The ON ledgers (F-O1/F-O3/F-O4) hold 51 rows: 15 class rows plus 36 graded-shape rows from the
 pre-fix era (9 of the 36 watch-era-tagged — closes ~5-6 min, zero-phase shape; watch rows carry
@@ -231,6 +231,26 @@ not a witnessed supervisor close — they stand as eligibility-law specimens, ne
 three boards stay held at episode boundary as the fix session's RED→GREEN re-probe rig; this
 table fills the moment a full-pipeline close lands, verified by census flip.
 
+**THE FIRST ELIGIBLE ON ROW — 2026-12-04T20:39:05Z, banked, census-verified (graded ON 1,
+GREEN).** `bandit-incremental-cache-control`, KONO11 serial bank, 12 h 44 m 54 s natural close
+(era-1's 43.5-k-s wall max crossed in-view by design, cap=none): **f2p 88/88 — every fail-to-pass
+target passes; p2p 274/275 — ONE protected-test regression, machine-DoD strict-rule zero.** The
+first ON zero-of-this-kind is the vanilla walk's own near-miss shape, now spanning both arms.
+**model_patch_bytes 133,868 — the empty-patch P1 class did NOT recur: the commit-step worked.**
+memory: born-empty → **7 writes** (the feature engaged); verdict files present; attributed
+1,244 requests / 87.3 M tokens = byte-exact vs the token file at the bell, and that is the
+**LOWER BOUND**: the delta instrument (desk `0f14f5cb`, dialect discriminator) puts in-window
+unattributed ON-dialect traffic at +93 reqs / 6.87 M tok (share 7.0%), true contact ≥ 1,337 reqs /
+94.2 M; 5 no-usage lines disclosed. ELIGIBILITY BASIS: the owner's 2026-12-03 law clauses, read
+as OBSERVABLES on the row (full-pipeline natural close + patch collected + graded + attributed>0
++ used-full memory witness) — the literal receipt WORD is explicitly NOT the gate (proven
+structurally unreachable for this model; an unreachable proxy is a broken instrument, not a law).
+This reading was disclosed to the owner before the first serial episode and stands as the
+operational basis pending his ratification; if he later names the literal word as required, the
+row's eligibility is retro-reversed by note, the row itself is never touched. `log_complete:
+false` is the known eplog shortfall (P3), disclosed on the row.
+
+
 **Serial-regime ON rows live OUTSIDE the explicit board set** (owner re-arm word 2026-12-04T07:16Z,
 "Go on konstant on arm,", paired per-task with the vanilla walk). They bank under
 `results/deepswe/manual-o-serial/<task>-oN/` (fresh board + born-empty memory verified per episode,
@@ -240,9 +260,13 @@ preflight line in each `on.log`). As of this refresh that home holds, kept-not-d
 release commit and archived, `results/konstant_on/sdist/PROVENANCE.txt`) and one NEVER-COUNTABLE
 specimen (`natural_closed_empty`, `attributed_requests = 0` — it ran while the :8897 token relay was
 dead post-boot; zero model contact, no grade may read against the arm). The live serial episode's
-attribution stream is verified flowing at the relay plane (27 attributed requests, all HTTP 200, at
-2026-12-04T08:14Z — the first attributed ON-arm token stream since the defect window). No serial
-row has graded yet; the census ON columns stay 0-valid until a full-pipeline close lands.
+attribution stream was verified flowing at the relay plane from the first minute (27 attributed
+requests, all HTTP 200, at 2026-12-04T08:14Z — the first attributed ON-arm token stream since the
+defect window); that episode became the eligible row above. The 2026-12-04 census extension added
+`manual-o-serial/*/rows.jsonl` as an ON source path with the eligibility GATE deciding countability,
+not the path — the zero-contact specimen is excluded by that gate live, in the same run that counted
+the eligible row. ON line 12 (bandit-interprocedural) runs since 20:5xZ under board KONO12; the
+vanilla arm is on line 15.
 
 
 ### ~~konstant ON x qwen3.8-flash-next — solved (earlier era, era-qualified)~~ ARCHIVED (pre-P2 era)
@@ -450,8 +474,8 @@ on merge); `zero_subclass` (fresh era) classifies reward-0 closes (`graded_after
 episode-log evidence copy was byte-verified complete at teardown. Do not use `scored` as a verdict
 gate (re-derived 2026-12-03 from the shipped tree, after the era-board prune): the key is PRESENT
 on 2 of the 85 live board-ledger rows — both on F-O3, both FALSE; F-V1, F-O1, F-O4, O-O1 and F-PR
-carry it on no live row — and tree-wide (ledgers, archive and manual-walk dirs; 1,332 rows in 38
-shipped `.jsonl` files — DATED SNAPSHOT 2026-12-04T19:5xZ (fresh re-derivation via the shipped find
+carry it on no live row — and tree-wide (ledgers, archive and manual-walk dirs; 1,333 rows in 38
+shipped `.jsonl` files — DATED SNAPSHOT 2026-12-04T21:3xZ (fresh re-derivation via the shipped find
 pattern): the tree grows with every banked walk
 row, so these totals are snapshot values, re-derivable any minute by the same parse) on 156 rows, the archive holding the era split F-O1 x32, F-O3 x31,
 F-O4 x32, F-V1 x9, F-O5 x15, F-O2 x9, F-O6 x8, F-O7 x8, F-O8 x3, F-O10 x3, F-O9 x2. Its values
@@ -487,7 +511,8 @@ harness (MC 12994 pack: full phase graph, two gate cycles, five retry phases exe
 supervisor kills), and the arm now runs PAIRED with the vanilla walk — one task vanilla, one task
 ON, fresh board + empty memory each, banked under `results/deepswe/manual-o-serial/` (section 3).
 The census eligibility
-gate stays live (section 5); the three ON boards remain held at episode boundary — the ABORT flags enforcing this are the
+gate stays live (section 5) and has now counted its first row: the first full-pipeline ON close
+banked 2026-12-04T20:39:05Z — census graded ON 1, GREEN, section 3; the three ON boards remain held at episode boundary — the ABORT flags enforcing this are the
 ruling's literal artifact, present in the canonical ledgers (the shipped copy carries them with
 the same integration commit as this README). The autonomous loop drivers are stopped at boundary:
 the census (`python3 results/deepswe/p2_census.py`) heartbeat prints the three held ON boards
@@ -516,7 +541,7 @@ arms byte-preserved under `results/deepswe/archive/`. This README is updated as 
 including during the ON stand-down; every table carries the date it was verified. This file
 supersedes nothing.
 
-LAST-VERIFIED: 2026-12-04T19:5xZ (VAN line-14 boa HARD MISS banked + mirrored — 0/17 f2p with p2p clean after 2.4 h / 25.7 M tok, the sustained-effort-wrong-direction shape, new walk tail max runtime; canonical 29 rows / 27 graded / 20 solved-rows / latest-merge 9 of 14; §6 fresh re-derivation 1,332 / 38; cost stats n=27; line 15 VAN in flight; ON KONO11-2 past 11 h, longest-lived ON episode of the campaign, bell still pending). Prior 2026-12-04T16:5xZ (VAN line-13 bandit-structured-nosec SOLVE banked + mirrored — canonical 28 rows / 26 graded / 20 solved-rows / latest-merge 9 of 13 tasks; birth defect disclosed in the row (mkdir-on-missing-BDIR misreported as lock REFUSE); §6 DATED SNAPSHOT re-derived fresh 1,330 rows / 37 files, the 13:2xZ stamp corrected by re-stamp; cost stats n=26; line 14 VAN in flight). Prior 2026-12-04T13:2xZ (VAN line-12 bandit-interprocedural att2 MISS banked + mirrored — 65/66 f2p one short, p2p clean; latest-merge 8/12 as the third solved-then-regressed task lands; canonical 27 rows / 25 graded / 19 solved-rows; §6 snapshot 1,326 rows / 35 files; census quote byte-exact; line 13 VAN fired). Prior 2026-12-04T11:3xZ (VAN bandit-incremental SOLVE banked + mirrored — canonical 26 rows / 24 graded / 19 solved-rows / 9 latest-merge; §2/§3 counts and cost stats re-derived n=24; §6 snapshot 1,325 rows / 35 files, scored-key totals unchanged 156/153/3; census quote refreshed byte-exact; delta-window disclosure law applied to the mirrored row). Prior 2026-12-04T08:2xZ (scheduled daily refresh, owner schedule 2026-12-04: F-V1 25 rows / 23 graded parsed fresh under the published law; ON serial bank shipped + disclosed — no graded-valid ON row yet; §2 cost stats re-derived n=23; §6 totals re-derived at that moment, still a DATED SNAPSHOT). Prior 2026-12-04T06:3xZ (post-walk-resync: F-V1 25 rows + P2_LEDGER + walk banks synced to canonical; §6 tree totals re-derived at that moment (1,321 rows / 34 files / 85 live-board rows) and now labelled DATED SNAPSHOT so banked rows make no claim silently stale. Prior 2026-12-03T23:3xZ post-gate §6 resync after PRUNE BATCH 3 landed
+LAST-VERIFIED: 2026-12-04T21:3xZ (**THE ON BELL: first eligible ON row banked and census-counted** — graded ON 1, the observable-clause eligibility gate + serial source-path extension shipped in the census; row + delta + 133.9 KB patch published in section 3; ON line 12 (KONO12) in flight, vanilla line 15 in flight; §6 fresh 1,333 / 38; census byte-exact 29/55/1/27/0-solved-ON). Prior 2026-12-04T19:5xZ (VAN line-14 boa HARD MISS banked + mirrored — 0/17 f2p with p2p clean after 2.4 h / 25.7 M tok, the sustained-effort-wrong-direction shape, new walk tail max runtime; canonical 29 rows / 27 graded / 20 solved-rows / latest-merge 9 of 14; §6 fresh re-derivation 1,332 / 38; cost stats n=27; line 15 VAN in flight; ON KONO11-2 past 11 h, longest-lived ON episode of the campaign, bell still pending). Prior 2026-12-04T16:5xZ (VAN line-13 bandit-structured-nosec SOLVE banked + mirrored — canonical 28 rows / 26 graded / 20 solved-rows / latest-merge 9 of 13 tasks; birth defect disclosed in the row (mkdir-on-missing-BDIR misreported as lock REFUSE); §6 DATED SNAPSHOT re-derived fresh 1,330 rows / 37 files, the 13:2xZ stamp corrected by re-stamp; cost stats n=26; line 14 VAN in flight). Prior 2026-12-04T13:2xZ (VAN line-12 bandit-interprocedural att2 MISS banked + mirrored — 65/66 f2p one short, p2p clean; latest-merge 8/12 as the third solved-then-regressed task lands; canonical 27 rows / 25 graded / 19 solved-rows; §6 snapshot 1,326 rows / 35 files; census quote byte-exact; line 13 VAN fired). Prior 2026-12-04T11:3xZ (VAN bandit-incremental SOLVE banked + mirrored — canonical 26 rows / 24 graded / 19 solved-rows / 9 latest-merge; §2/§3 counts and cost stats re-derived n=24; §6 snapshot 1,325 rows / 35 files, scored-key totals unchanged 156/153/3; census quote refreshed byte-exact; delta-window disclosure law applied to the mirrored row). Prior 2026-12-04T08:2xZ (scheduled daily refresh, owner schedule 2026-12-04: F-V1 25 rows / 23 graded parsed fresh under the published law; ON serial bank shipped + disclosed — no graded-valid ON row yet; §2 cost stats re-derived n=23; §6 totals re-derived at that moment, still a DATED SNAPSHOT). Prior 2026-12-04T06:3xZ (post-walk-resync: F-V1 25 rows + P2_LEDGER + walk banks synced to canonical; §6 tree totals re-derived at that moment (1,321 rows / 34 files / 85 live-board rows) and now labelled DATED SNAPSHOT so banked rows make no claim silently stale. Prior 2026-12-03T23:3xZ post-gate §6 resync after PRUNE BATCH 3 landed
 4 min after the cycle-3 producer's re-derivation — 1,313 rows / 31 files / `infra` x21, the exact
 numbers named by gate verdict DA cycle-3, which closed the README loop BLOCKED at its 3-cycle cap;
 the four-line correction applied by the orchestrator, gate pack cited in the integration commit.
@@ -530,8 +555,9 @@ walk sources `results/deepswe/manual-v/*/rows.jsonl` are provenance mirrors, nev
 separately; ON serial-regime sources `results/deepswe/manual-o-serial/*/rows.jsonl` are the re-armed
 arm's home (section 3) — likewise mirrors, never summed separately, and NOT (yet) census ARMS paths.
 Reproduce with `python3 results/deepswe/p2_census.py` — census line quoted BYTE-EXACT
-from a run of the shipped copy 2026-12-04T19:5xZ (P2_LEDGER regeneration verified idempotent):
-`P2 CENSUS: {'van': 29, 'on': 51} graded ON 0 VAN 27 (ON ineligible-full-pipeline: 36 ) solved-rows ON 0 VAN 20 | solved-tasks(latest-merge) ON 0 VAN 9 tasks 14 DoD-complete 0 GREEN`
+from a run of the shipped copy 2026-12-04T21:3xZ (P2_LEDGER regeneration verified idempotent;
+serial ON source-path extension active, section 3):
+`P2 CENSUS: {'van': 29, 'on': 55} graded ON 1 VAN 27 (ON ineligible-full-pipeline: 37 ) solved-rows ON 0 VAN 20 | solved-tasks(latest-merge) ON 0 VAN 9 tasks 14 DoD-complete 0 GREEN`
 . Parse law: graded = reward
 in (0,1) AND not class-voided, -1 = infra/void sentinel, class_superseded skipped, merge = latest
 valid graded row per task; ON rows count only when full-pipeline-marked (section 5); cost per

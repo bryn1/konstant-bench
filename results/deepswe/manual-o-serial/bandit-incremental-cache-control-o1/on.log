@@ -27,3 +27,12 @@ IN-USE-WITNESS: image-ids+containers+pinned-campaign-images identical before/aft
 TRIO-OK overlay_bandit-incremental-cache-control agent=public verifier=no-network tag=deepswe__bandit-incremental-cache-control-KONO11-2
 PRE-PROVISION-OK role-tokens bandit-incremental-cache-control
 born-empty: memory_writes=0 jobs=0 runs=0
+[KONO11] W6B-RED bandit-incremental-cache-control (disclosed)
+used-full: memory_writes=7 jobs=0 trail=0
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            BuildKit is currently disabled; enable it by removing the DOCKER_BUILDKIT=0
+            environment-variable.
+
+PRUNE-RAN at 88%
+IN-USE-WITNESS: image-ids+containers+pinned-campaign-images identical before/after = 1; free now 109G
+[KONO11] ON-pass complete at episode 3 2026-12-04T20:39:24Z
