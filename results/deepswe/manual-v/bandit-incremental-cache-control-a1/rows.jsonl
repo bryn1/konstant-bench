@@ -1,0 +1,1 @@
+{"board": "MANV12", "task": "bandit-incremental-cache-control", "attempt": 1, "ts_utc": "2026-12-04T11:24:27+00:00", "reward": 1, "f2p_total": 88, "f2p_passed": 88, "p2p_total": 275, "p2p_passed": 275, "f2p": 1.0, "p2p": 1.0, "partial": 1.0, "attributed_requests": 138, "tok_in": 18936154, "tok_out": 130431, "tok_total": 19066585, "runtime_s": 5657}
