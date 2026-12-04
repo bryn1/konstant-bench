@@ -136,7 +136,12 @@ actionlint-action-pinning-lint (attempt 2 passed every f2p target 55/55 while br
 p2p tests — the binary gate makes that a miss), awilix-async-container-initialization (attempt 2
 solved clean, attempt 3 landed one f2p target short at 23/24), and bandit-interprocedural-taint-checks
 (attempt 1 solved, attempt 2 missed one f2p target at 65/66 with p2p untouched — the near-miss
-shape this model shows repeatedly, disclosed as such). The void attempt-1 rows of
+shape this model shows repeatedly, disclosed as such). On the three flips, INFERRED — stated as
+inference, not measurement: all three near-misses landed on the MANUAL re-try of a task the
+autonomous era had solved; the manual regime differs by construction in fresh worktree + empty
+memory per episode (no era carryover), a plausible difficulty delta that no instrument here has
+isolated — the honest reading is that the flips are what the latest-merge law is FOR, and the
+3-run DoD exists precisely so a single lucky run cannot stand as a solve. The void attempt-1 rows of
 abs-module-cache-flags and abs-stepped-slices (dead proxy window) are kept-not-deleted and excluded
 above. ORDER PROVENANCE, disclosed: arktype att2 and awilix att3 banked out of canonical order (an
 off-by-one in the lead's walk skipped line 9 and it was fired next — caught by the purpose-built
