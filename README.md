@@ -45,7 +45,7 @@ canonical correction or an era-report scope label (section 4); nothing here is e
 
 ## 2. RESULTS SO FAR
 
-**P2-protocol snapshot — 2026-12-03 19:4x UTC, updated continuously (manual serial regime,
+**P2-protocol snapshot — 2026-12-04 08:2x UTC, updated continuously (manual serial regime,
 section 7).** The live campaign restarted 2026-12-02T19:58Z under the owner's P2 ruling (scope
 banner above). The live table counts P2-era rows only; everything before the reset is ARCHIVED
 record, published below for transparency but never citable as current. Small denominators are
@@ -55,8 +55,8 @@ flagged as such.
 
 | Arm | Graded rows (valid) | Solved | Solve rate | Median tokens/episode | Median wall-clock |
 |---|---|---|---|---|---|
-| vanilla x qwen3.8-flash-next | 19, walked across 12 tasks of the 113-task list (manual serial walk, section 7; 7 tasks carry 2 graded rows, 5 carry 1; DoD is 3 per task) | **9 solved-TASKS (latest-merge)** · 15 solved-ROWS | 75% on solved-tasks (latest-merge) over the 12 walked tasks — SMALL DENOMINATOR, early walk | 12.7 M | 50 min |
-| konstant ON x qwen3.8-flash-next | 0 valid — all 36 pre-fix P2-era ON rows are INELIGIBLE under the owner eligibility law (section 5); census gate live | 0 solved-rows · 0 solved-tasks (latest-merge) — the ON columns stand at 0 until a full-pipeline close lands | NOT MEASURABLE WHILE THE RE-PROBE IS PENDING: defect open (MC 12994), root cause IDENTIFIED IN THE BENCH HARNESS (bench-pro `967e39d`, section 4), re-probe on the fixed harness pending, gate live, ON arm re-armed on a full-pipeline close — NEVER readable as "konstant failed the tasks". Three ON boards held at episode boundary as the fix session's RED→GREEN re-probe rig | — | — |
+| vanilla x qwen3.8-flash-next | 23, walked across 12 tasks of the 113-task list (manual serial walk, section 7; 1 task carries 3 graded rows, 9 carry 2, 2 carry 1; DoD is 3 per task per arm) | **9 solved-TASKS (latest-merge)** · 18 solved-ROWS | 75% on solved-tasks (latest-merge) over the 12 walked tasks — SMALL DENOMINATOR, early walk | 12.95 M | 55 min |
+| konstant ON x qwen3.8-flash-next | 0 valid — all 36 pre-fix P2-era ON rows are INELIGIBLE under the owner eligibility law (section 5); census gate live; serial-regime rows live OUTSIDE the explicit board set in `results/deepswe/manual-o-serial/` (2 infra nulls + 1 never-countable zero-contact specimen, kept-not-deleted; none graded-valid) | 0 solved-rows · 0 solved-tasks (latest-merge) — the ON columns stand at 0 until a full-pipeline close lands | DEFECT ROOT-CAUSED AND RE-PROBED: harness root cause established (bench-pro `967e39d`, section 4), the fix session's re-probe CLOSED on the fixed harness (full phase graph, two gate cycles, five retry phases exercised, zero supervisor kills — MC 12994 pack), and the arm was RE-ARMED on the owner's word 2026-12-04T07:16Z ("Go on konstant on arm,") — first paired serial ON episode is running now with attributed model traffic flowing through the token relay. NEVER readable as "konstant failed the tasks" — nothing on this arm has been measured | — | — |
 
 Parse law for the live table: graded = reward in {0,1} AND not class-voided, `class_superseded`
 skipped, merge = latest valid graded row per task (section 5 carries the full law plus the ON
@@ -64,14 +64,15 @@ eligibility gate). The P2 vanilla ledger's first two closes (20:07/20:17Z) are
 `void:zero-model-contact` (dead proxy window, grade not produced by model contact) and are
 EXCLUDED — kept-not-deleted in the ledger with their void annotation. Solved counts are always
 one of two NAMED aggregates — solved-rows vs solved-tasks (latest-merge) — never a bare
-"solved"; they differ right now precisely because one task solved on attempt 1 and regressed on
-attempt 2 (section 3). DoD counter: 0 of 113 tasks at 3-per-arm yet (the ON arm awaits its fix).
+"solved"; they differ right now precisely because two tasks solved mid-series and regressed on a
+later attempt — actionlint on attempt 2, awilix on attempt 3 (section 3). DoD counter: 0 of 113
+tasks at 3-per-arm yet (the ON arm's first serial-bank episodes are in flight, section 7).
 
-**Cost per episode (new disclosure, owner ask 2026-12-03).** Over the 19 valid graded vanilla
+**Cost per episode (new disclosure, owner ask 2026-12-03).** Over the 23 valid graded vanilla
 episodes (void-class rows excluded — they carry no model contact; nulls skipped, none inside the
-graded set): attributed tokens median **12.71 M**, range **8.74 M – 31.41 M**; wall-clock median
-**50 min (3,005 s)**, range **37 min (2,244 s) – 117 min (7,025 s)**. The long tail carries
-measured model-lane stall windows (section 7), named in the episode's own token series. n = 19 is
+graded set): attributed tokens median **12.95 M**, range **8.74 M – 31.41 M**; wall-clock median
+**55 min (3,308 s)**, range **37 min (2,244 s) – 139 min (8,339 s)**. The long tail carries
+measured model-lane stall windows (section 7), named in the episode's own token series. n = 23 is
 a small denominator: these are walk statistics, not a stable cost rate. The ON arm publishes no
 cost figures — no eligible episode exists to measure (section 5).
 
@@ -107,7 +108,7 @@ Reading notes:
 
 All rows below are as recorded in the ledger parse; tokens are attributed per episode.
 
-### vanilla x qwen3.8-flash-next — P2 LIVE (manual serial walk, section 7; latest bank 2026-12-03T19:16:58Z; canonical ledger 21 rows = 2 void-class + 19 valid graded; 7 of the graded rows are mirrored from the manual walk's fresh run dirs, boards MANV2–MANV8, each with its `manual_regime` provenance note and canonical attempt renumbering)
+### vanilla x qwen3.8-flash-next — P2 LIVE (manual serial walk, section 7; latest bank 2026-12-04T03:03:38Z; canonical ledger 25 rows = 2 void-class + 23 valid graded; 11 of the graded rows are mirrored from the manual walk's fresh run dirs, boards MANV2–MANV11, each with its `manual_regime` provenance note and canonical attempt renumbering)
 
 Each walked task with its graded attempts in bank order (✓ = reward 1, ✗ = graded miss;
 f2p passed/total, p2p carried where it decided or near-decided the row) and the latest-merge
@@ -123,16 +124,22 @@ verdict:
 | anko-default-function-arguments | att1 ✓ 2/2 (p2p 119/119) · att2 ✓ 2/2 (p2p 119/119) | SOLVED |
 | anko-typed-variable-bindings | att1 ✓ 9/9 (p2p 94/94) · att2 ✓ 9/9 (p2p 94/94) | SOLVED |
 | arcane-drift-detection-baselines | att1 ✓ 82/82 (p2p 2/2) | SOLVED |
-| arktype-json-schema-refs-dependencies | att1 ✓ 25/25 (p2p 1679/1679) | SOLVED |
-| awilix-async-container-initialization | att1 ✗ 22/24 (p2p 162/162) | MISS |
+| arktype-json-schema-refs-dependencies | att1 ✓ 25/25 (p2p 1679/1679) · att2 ✓ 25/25 (p2p 1679/1679) | SOLVED |
+| awilix-async-container-initialization | att1 ✗ 22/24 (p2p 162/162) · att2 ✓ 24/24 (p2p 162/162) · att3 ✗ 23/24 f2p (p2p 162/162 — one f2p target short) | MISS — solved-then-regressed |
 | bandit-incremental-cache-control | att1 ✓ 88/88 (p2p 275/275) | SOLVED |
 | bandit-interprocedural-taint-checks | att1 ✓ 66/66 (p2p 293/293) | SOLVED |
 
 Aggregates, named as the law requires: solved-tasks (latest-merge) **9 of 12**; solved-rows
-**15 of 19** graded rows. The two differ exactly on actionlint-action-pinning-lint: attempt 2
-passed every f2p target (55/55) while breaking 1 of 145 p2p tests — the binary gate makes that
-a miss, disclosed as such. The void attempt-1 rows of abs-module-cache-flags and
-abs-stepped-slices (dead proxy window) are kept-not-deleted and excluded above.
+**18 of 23** graded rows. The two aggregates differ on exactly two solved-then-regressed tasks:
+actionlint-action-pinning-lint (attempt 2 passed every f2p target 55/55 while breaking 1 of 145
+p2p tests — the binary gate makes that a miss) and awilix-async-container-initialization (attempt 2
+solved clean, attempt 3 landed one f2p target short at 23/24). The void attempt-1 rows of
+abs-module-cache-flags and abs-stepped-slices (dead proxy window) are kept-not-deleted and excluded
+above. ORDER PROVENANCE, disclosed: arktype att2 and awilix att3 banked out of canonical order (an
+off-by-one in the lead's walk skipped line 9 and it was fired next — caught by the purpose-built
+order-audit instrument, GREEN again since; an ORDER gap is invisible to every set-based instrument,
+so the instrument now walks the canonical list line-by-line). awilix att3 met the VAN-side DoD
+(3 graded rows) but NOT the task DoD — DoD = 3 graded per task PER ARM; the ON side is pending.
 bandit-interprocedural-taint-checks closed 1h57m including two measured model-lane stall
 windows — honest runtime, the episode's token series carries the stall fingerprints beside the
 counts.
@@ -191,7 +198,7 @@ logged infra-class rows: infra:html_reset x8 — counted, never verdicts.
 | anko-default-function-arguments | 1/2 | 13.3 M | near-miss |
 | adaptix-name-mapping-aliases | 0/44 | 38.9 M | CONTEXT-CEILING row: the episode exceeded the 262,144-token model window (263,912 attributed); genuine empty-patch zero, disclosed in full |
 
-### konstant ON x qwen3.8-flash-next — P2 LIVE: 0 valid rows — defect open, root cause identified in the bench harness, re-probe pending, ON arm re-armed on a full-pipeline close (owner ruling 2026-12-03)
+### konstant ON x qwen3.8-flash-next — P2 LIVE: 0 valid rows — defect root-caused, re-probe CLOSED PASS on the fixed harness, arm RE-ARMED on the owner's word 2026-12-04T07:16Z ("Go on konstant on arm,") — serial-regime episodes in flight outside the held boards
 
 The ON ledgers (F-O1/F-O3/F-O4) hold 51 rows: 15 class rows plus 36 graded-shape rows from the
 pre-fix era (9 of the 36 watch-era-tagged — closes ~5-6 min, zero-phase shape; watch rows carry
@@ -213,6 +220,20 @@ while the bench monitor was broken (section 4): their early closes are harness c
 not a witnessed supervisor close — they stand as eligibility-law specimens, never attempts. The
 three boards stay held at episode boundary as the fix session's RED→GREEN re-probe rig; this
 table fills the moment a full-pipeline close lands, verified by census flip.
+
+**Serial-regime ON rows live OUTSIDE the explicit board set** (owner re-arm word 2026-12-04T07:16Z,
+"Go on konstant on arm,", paired per-task with the vanilla walk). They bank under
+`results/deepswe/manual-o-serial/<task>-oN/` (fresh board + born-empty memory verified per episode,
+preflight line in each `on.log`). As of this refresh that home holds, kept-not-deleted: two
+`infra:container` nulls (a pinned-wheel path and a `/tmp` payload deleted as collateral of the
+2026-12-03 prune and the 2026-12-04 06:17Z boot — both instrument pins now rebuilt from the pinned
+release commit and archived, `results/konstant_on/sdist/PROVENANCE.txt`) and one NEVER-COUNTABLE
+specimen (`natural_closed_empty`, `attributed_requests = 0` — it ran while the :8897 token relay was
+dead post-boot; zero model contact, no grade may read against the arm). The live serial episode's
+attribution stream is verified flowing at the relay plane (27 attributed requests, all HTTP 200, at
+2026-12-04T08:14Z — the first attributed ON-arm token stream since the defect window). No serial
+row has graded yet; the census ON columns stay 0-valid until a full-pipeline close lands.
+
 
 ### ~~konstant ON x qwen3.8-flash-next — solved (earlier era, era-qualified)~~ ARCHIVED (pre-P2 era)
 
@@ -419,11 +440,13 @@ on merge); `zero_subclass` (fresh era) classifies reward-0 closes (`graded_after
 episode-log evidence copy was byte-verified complete at teardown. Do not use `scored` as a verdict
 gate (re-derived 2026-12-03 from the shipped tree, after the era-board prune): the key is PRESENT
 on 2 of the 85 live board-ledger rows — both on F-O3, both FALSE; F-V1, F-O1, F-O4, O-O1 and F-PR
-carry it on no live row — and tree-wide (ledgers, archive and manual-walk dirs; 1,321 rows in 34
-shipped `.jsonl` files — DATED SNAPSHOT 2026-12-04T06:3xZ: the tree grows with every banked walk
-row, so these totals are snapshot values, re-derivable any minute by the same parse) on 154 rows, the archive holding the era split F-O1 x32, F-O3 x31,
+carry it on no live row — and tree-wide (ledgers, archive and manual-walk dirs; 1,324 rows in 35
+shipped `.jsonl` files — DATED SNAPSHOT 2026-12-04T08:2xZ: the tree grows with every banked walk
+row, so these totals are snapshot values, re-derivable any minute by the same parse) on 156 rows, the archive holding the era split F-O1 x32, F-O3 x31,
 F-O4 x32, F-V1 x9, F-O5 x15, F-O2 x9, F-O6 x8, F-O7 x8, F-O8 x3, F-O10 x3, F-O9 x2. Its values
-are FALSE 151 and TRUE 3, all three TRUEs inside the era archive — the F-O5 pair
+are FALSE 153 and TRUE 3 (the +2 delta since the 06:3xZ snapshot is the two serial-era
+`class: infra:container` rows — flagged by the CLASS key, not `row_action`, a different flag
+universe; see section 3), all three TRUEs inside the era archive — the F-O5 pair
 (`opa-template-string-reconstruction` att 8, `optique-conditional-option-dependencies` att 10)
 plus the archived pre-reset F-V1 row (`adaptix-name-mapping-aliases` att 1);
 absence does not mean false. A non-graded row is flagged by `row_action` — across the shipped tree
@@ -445,16 +468,30 @@ bank, next task. Each episode is a fresh run directory with fresh workspace + em
 (`results/deepswe/manual-v/`, ON side `manual-o/`), and its result is mirrored into the canonical
 board ledger with per-row provenance notes and attempt renumbering (section 6). Under this regime
 the vanilla arm's blanket owner-hold is LIFTED — the walk is live: latest bank
-2026-12-03T19:16:58Z, 12 tasks walked (7 with two graded rows, 5 with one; DoD is 3 per task per
-arm). The konstant-ON arm STANDS DOWN: defect open (MC 12994), root cause identified in the bench
-harness (bench-pro `967e39d`, section 4), re-probe on the fixed harness pending, census eligibility
-gate live (section 5), arm re-armed on a full-pipeline close; the three ON boards remain held at episode
-boundary as the fix session's RED→GREEN re-probe rig — the ABORT flags enforcing this are the
+2026-12-04T03:03:38Z, 12 tasks walked (1 with three graded rows, 9 with two, 2 with one; DoD is 3
+per task per arm). The konstant-ON arm was STOOD DOWN at the regime ruling, then RE-ARMED by the
+owner's word 2026-12-04T07:16Z ("Go on konstant on arm,"): root cause identified in the bench
+harness (bench-pro `967e39d`, section 4), the fix session's re-probe CLOSED PASS on the fixed
+harness (MC 12994 pack: full phase graph, two gate cycles, five retry phases exercised, zero
+supervisor kills), and the arm now runs PAIRED with the vanilla walk — one task vanilla, one task
+ON, fresh board + empty memory each, banked under `results/deepswe/manual-o-serial/` (section 3).
+The census eligibility
+gate stays live (section 5); the three ON boards remain held at episode boundary — the ABORT flags enforcing this are the
 ruling's literal artifact, present in the canonical ledgers (the shipped copy carries them with
 the same integration commit as this README). The autonomous loop drivers are stopped at boundary:
 the census (`python3 results/deepswe/p2_census.py`) heartbeat prints the three held ON boards
 `driver:held` and F-V1 `DEAD-WARN(no close, no in-flight job)` — under the manual regime F-V1 has
 no autonomous driver, so that warning is the expected reading, not a fault.
+
+HOST EVENTS, disclosed: the host rebooted cleanly at 2026-12-04T06:17Z (orderly shutdown 06:15:51Z,
+cause unattributed at the journal plane — an open question to the owner; the desk's boot-scope
+census counts four boot edges inside the era, the earlier ones 2026-12-02T18:17Z and
+2026-12-03T12:22Z — cumulative censuses must name their boot scope, or a boot silently zeroes the
+counters). The boot killed the :8897 token relay and the `/tmp` instrument payload; the relay was
+manually revived (bridge-bind, upstream Lane E, attribution root unchanged) and both pins — the
+pinned wheel and the source payload — were rebuilt from the pinned release commit with provenance
+recorded, never from the owner's dirty working tree. Four retired-era cron ensure lines were
+commented out (wave-3 retirement; retirement is not done until the cron entries die).
 
 The two disclosures filed under the hold STAND — the regime change does not retract them: the
 host's process-spawn path faulted again AFTER a clean reboot (self-healing refusals, no journal
@@ -468,7 +505,7 @@ arms byte-preserved under `results/deepswe/archive/`. This README is updated as 
 including during the ON stand-down; every table carries the date it was verified. This file
 supersedes nothing.
 
-LAST-VERIFIED: 2026-12-04T06:3xZ (post-walk-resync: F-V1 25 rows + P2_LEDGER + walk banks synced to canonical; §6 tree totals re-derived at this moment (1,321 rows / 34 files / 85 live-board rows) and now labelled DATED SNAPSHOT so banked rows make no claim silently stale. Prior 2026-12-03T23:3xZ post-gate §6 resync after PRUNE BATCH 3 landed
+LAST-VERIFIED: 2026-12-04T08:2xZ (scheduled daily refresh, owner schedule 2026-12-04: F-V1 25 rows / 23 graded parsed fresh under the published law; ON serial bank shipped + disclosed — no graded-valid ON row yet; §2 cost stats re-derived n=23; §6 totals re-derived at this moment, still a DATED SNAPSHOT). Prior 2026-12-04T06:3xZ (post-walk-resync: F-V1 25 rows + P2_LEDGER + walk banks synced to canonical; §6 tree totals re-derived at that moment (1,321 rows / 34 files / 85 live-board rows) and now labelled DATED SNAPSHOT so banked rows make no claim silently stale. Prior 2026-12-03T23:3xZ post-gate §6 resync after PRUNE BATCH 3 landed
 4 min after the cycle-3 producer's re-derivation — 1,313 rows / 31 files / `infra` x21, the exact
 numbers named by gate verdict DA cycle-3, which closed the README loop BLOCKED at its 3-cycle cap;
 the four-line correction applied by the orchestrator, gate pack cited in the integration commit.
@@ -479,9 +516,11 @@ EXPLICIT live-board set: vanilla
 = `results/deepswe/boards/F-V1/rows.jsonl`, ON = F-O1/F-O3/F-O4 rows.jsonl — an F-* glob silently
 ingests archived era-1 rows, contradiction caught 2026-12-03 and the list fixed same-day; manual
 walk sources `results/deepswe/manual-v/*/rows.jsonl` are provenance mirrors, never summed
-separately. Reproduce with `python3 results/deepswe/p2_census.py` — census line quoted BYTE-EXACT
-from a run of the shipped copy 2026-12-03T22:3xZ (P2_LEDGER regeneration verified idempotent):
-`P2 CENSUS: {'van': 21, 'on': 51} graded ON 0 VAN 19 (ON ineligible-full-pipeline: 36 ) solved-rows ON 0 VAN 15 | solved-tasks(latest-merge) ON 0 VAN 9 tasks 12 DoD-complete 0 GREEN`
+separately; ON serial-regime sources `results/deepswe/manual-o-serial/*/rows.jsonl` are the re-armed
+arm's home (section 3) — likewise mirrors, never summed separately, and NOT (yet) census ARMS paths.
+Reproduce with `python3 results/deepswe/p2_census.py` — census line quoted BYTE-EXACT
+from a run of the shipped copy 2026-12-04T08:1xZ (P2_LEDGER regeneration verified idempotent):
+`P2 CENSUS: {'van': 25, 'on': 51} graded ON 0 VAN 23 (ON ineligible-full-pipeline: 36 ) solved-rows ON 0 VAN 18 | solved-tasks(latest-merge) ON 0 VAN 9 tasks 12 DoD-complete 0 GREEN`
 . Parse law: graded = reward
 in (0,1) AND not class-voided, -1 = infra/void sentinel, class_superseded skipped, merge = latest
 valid graded row per task; ON rows count only when full-pipeline-marked (section 5); cost per
