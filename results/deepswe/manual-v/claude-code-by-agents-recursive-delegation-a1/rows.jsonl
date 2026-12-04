@@ -1,0 +1,1 @@
+{"board": "MANV17", "task": "claude-code-by-agents-recursive-delegation", "attempt": 1, "ts_utc": "2026-12-04T23:32:17+00:00", "reward": 1, "f2p_total": 7, "f2p_passed": 7, "p2p_total": 31, "p2p_passed": 31, "f2p": 1.0, "p2p": 1.0, "partial": 1.0, "attributed_requests": 61, "tok_in": 5468197, "tok_out": 80011, "tok_total": 5548208, "runtime_s": 2486}
