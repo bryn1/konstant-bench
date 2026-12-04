@@ -103,8 +103,18 @@ for b in ARMS:
         warn = " DEAD-WARN(no close, no in-flight job)"
     hb.append(f"{b}:driver:{'held' if frozen else ('alive' if alive else 'dead')}{warn}")
 print("HEARTBEAT:", " ".join(hb))
-z=[l.split()[3] for l in os.popen("ss -ltn 2>/dev/null").read().splitlines() if any(":"+str(x)+" " in l+" " for x in (8890,8891,8892,8893,8894,8895,8896,8898,8899))]
-print("PORT-AUDIT:", "ZOMBIE:"+",".join(z) if z else "ONLY-8897-or-none (bench-era ports 8890-8899 excl 8897 clear)")
+FOREIGN_PORTS = {8899: "plugga http server (foreign project /home/claudecode/plugga, loopback stdlib server, lead-ruled LEAVE)"}
+z=[l.split()[3].split(":")[1] for l in os.popen("ss -ltn 2>/dev/null").read().splitlines() if any(":"+str(x)+" " in l+" " for x in (8890,8891,8892,8893,8894,8895,8896,8898,8899))]
+known=[p for p in z if p.isdigit() and int(p) in FOREIGN_PORTS]; unk=[p for p in z if p not in known]
+print("PORT-AUDIT:", ("ZOMBIE:"+",".join(unk)) if unk else "CLEAR", ("(known-foreign: "+",".join(p+":"+FOREIGN_PORTS[int(p)].split(' (')[0] for p in known)+")") if known else "")
+# exec-plane legs (lead ruling 02:4xZ Dec-4): OOM kills + systemd transient failures, hourly witnesses
+# case-insensitive: kernel logs 'Killed process' capital-K (self-correction, first grep missed the kill)
+try:
+    _oom = int(os.popen("journalctl -k --since '2026-12-03 20:48' --no-pager 2>/dev/null | grep -aci 'killed process'").read().strip() or 0)
+    _tf = int(os.popen("journalctl -p err --since '4 hours ago' --no-pager 2>/dev/null | grep -ac 'Failed to start'").read().strip() or 0)
+    print("EXEC-PLANE: OOM-since-probe2-start:", _oom, ("!!>1=verify-degraded" if _oom > 1 else "(threshold ok)"), "| transient-start-failures last4h:", _tf)
+except Exception as e:
+    print("EXEC-PLANE: census-unavailable", e)
 print("P2 CENSUS:", dict(tot), "graded ON", n_gr["on"], "VAN", n_gr["van"],
       "(ON ineligible-full-pipeline:", n_on_inelig, ")",
       "solved-rows ON", n_sr["on"], "VAN", n_sr["van"],

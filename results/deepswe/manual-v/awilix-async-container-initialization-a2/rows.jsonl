@@ -1,0 +1,1 @@
+{"board": "MANV10", "task": "awilix-async-container-initialization", "attempt": 1, "ts_utc": "2026-12-03T22:37:29+00:00", "reward": 1, "f2p_total": 24, "f2p_passed": 24, "p2p_total": 162, "p2p_passed": 162, "f2p": 1.0, "p2p": 1.0, "partial": 1.0, "attributed_requests": 86, "tok_in": 8960847, "tok_out": 115369, "tok_total": 9076216, "runtime_s": 6752}

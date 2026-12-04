@@ -418,9 +418,10 @@ on merge); `zero_subclass` (fresh era) classifies reward-0 closes (`graded_after
 `witnessed_clean_no_death`, `unwitnessed_empty_zero`); `log_complete` states whether the
 episode-log evidence copy was byte-verified complete at teardown. Do not use `scored` as a verdict
 gate (re-derived 2026-12-03 from the shipped tree, after the era-board prune): the key is PRESENT
-on 2 of the 81 live board-ledger rows — both on F-O3, both FALSE; F-V1, F-O1, F-O4, O-O1 and F-PR
-carry it on no live row — and tree-wide (ledgers, archive and manual-walk dirs; 1,313 rows in 31
-shipped `.jsonl` files) on 154 rows, the archive holding the era split F-O1 x32, F-O3 x31,
+on 2 of the 85 live board-ledger rows — both on F-O3, both FALSE; F-V1, F-O1, F-O4, O-O1 and F-PR
+carry it on no live row — and tree-wide (ledgers, archive and manual-walk dirs; 1,321 rows in 34
+shipped `.jsonl` files — DATED SNAPSHOT 2026-12-04T06:3xZ: the tree grows with every banked walk
+row, so these totals are snapshot values, re-derivable any minute by the same parse) on 154 rows, the archive holding the era split F-O1 x32, F-O3 x31,
 F-O4 x32, F-V1 x9, F-O5 x15, F-O2 x9, F-O6 x8, F-O7 x8, F-O8 x3, F-O10 x3, F-O9 x2. Its values
 are FALSE 151 and TRUE 3, all three TRUEs inside the era archive — the F-O5 pair
 (`opa-template-string-reconstruction` att 8, `optique-conditional-option-dependencies` att 10)
@@ -467,7 +468,7 @@ arms byte-preserved under `results/deepswe/archive/`. This README is updated as 
 including during the ON stand-down; every table carries the date it was verified. This file
 supersedes nothing.
 
-LAST-VERIFIED: 2026-12-03T23:3xZ (post-gate section-6 inventory resync after PRUNE BATCH 3 landed
+LAST-VERIFIED: 2026-12-04T06:3xZ (post-walk-resync: F-V1 25 rows + P2_LEDGER + walk banks synced to canonical; §6 tree totals re-derived at this moment (1,321 rows / 34 files / 85 live-board rows) and now labelled DATED SNAPSHOT so banked rows make no claim silently stale. Prior 2026-12-03T23:3xZ post-gate §6 resync after PRUNE BATCH 3 landed
 4 min after the cycle-3 producer's re-derivation — 1,313 rows / 31 files / `infra` x21, the exact
 numbers named by gate verdict DA cycle-3, which closed the README loop BLOCKED at its 3-cycle cap;
 the four-line correction applied by the orchestrator, gate pack cited in the integration commit.
