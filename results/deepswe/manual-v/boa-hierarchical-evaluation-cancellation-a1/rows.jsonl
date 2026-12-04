@@ -1,0 +1,1 @@
+{"board": "MANV14", "task": "boa-hierarchical-evaluation-cancellation", "attempt": 1, "ts_utc": "2026-12-04T19:17:17+00:00", "reward": 0, "f2p_total": 17, "f2p_passed": 0, "p2p_total": 7, "p2p_passed": 7, "f2p": 0.0, "p2p": 1.0, "partial": 0.2916666666666667, "attributed_requests": 167, "tok_in": 25544882, "tok_out": 139621, "tok_total": 25684503, "runtime_s": 8642}
