@@ -1,0 +1,1 @@
+{"board": "MANV18", "task": "cliffy-config-file-parsing", "attempt": 1, "ts_utc": "2026-12-05T00:54:02+00:00", "reward": 0, "f2p_total": 37, "f2p_passed": 36, "p2p_total": 451, "p2p_passed": 451, "f2p": 0.972972972972973, "p2p": 1.0, "partial": 0.9979508196721312, "attributed_requests": 133, "tok_in": 12859802, "tok_out": 74461, "tok_total": 12934263, "runtime_s": 3377}
