@@ -1,0 +1,1 @@
+{"board": "MANV26", "task": "dynamodb-toolbox-lazy-recursive-schemas", "attempt": 1, "ts_utc": "2026-12-05T18:22:22+00:00", "reward": 0, "f2p_total": 37, "f2p_passed": 0, "p2p_total": 1267, "p2p_passed": 1267, "f2p": 0.0, "p2p": 1.0, "partial": 0.9716257668711656, "attributed_requests": 184, "tok_in": 27107164, "tok_out": 119756, "tok_total": 27226920, "runtime_s": 6417}

@@ -1,0 +1,1 @@
+{"board": "MANV28", "task": "eicrud-keyset-pagination-cursor", "attempt": 1, "ts_utc": "2026-12-05T18:03:16+00:00", "reward": 0, "f2p_total": 14, "f2p_passed": 0, "p2p_total": 168, "p2p_passed": 160, "f2p": 0.0, "p2p": 0.9523809523809523, "partial": 0.8791208791208791, "attributed_requests": 156, "tok_in": 17553693, "tok_out": 86086, "tok_total": 17639779, "runtime_s": 4789}
