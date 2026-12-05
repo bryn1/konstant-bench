@@ -1,0 +1,1 @@
+{"board": "MANV23", "task": "dateutil-rfc5545-timezone-interop", "attempt": 1, "ts_utc": "2026-12-05T12:35:14+00:00", "reward": 1, "f2p_total": 67, "f2p_passed": 67, "p2p_total": 2035, "p2p_passed": 2035, "f2p": 1.0, "p2p": 1.0, "partial": 1.0, "attributed_requests": 124, "tok_in": 11733550, "tok_out": 84509, "tok_total": 11818059, "runtime_s": 3268}
