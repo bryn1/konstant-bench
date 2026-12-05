@@ -19,13 +19,19 @@ ARMS = {"F-V1": "van", "F-O1": "on", "F-O3": "on", "F-O4": "on"}
 # unreachable for flash-next (inquest Q4, 2026-12-03) — an unreachable proxy is a broken
 # instrument, not a law. The era marker full_pipeline=true remains a valid OR-path.
 import glob as _glob
+import re as _re
 def on_eligible(r):
     if r.get("full_pipeline"):
         return True
+    # owner law: "...with board, workflows, subagents AND MEMORY" — the memory clause means
+    # ENGAGED (writes > 0), not merely a witness line present (KONO12-1, 2026-12-05: ran 5.6 h,
+    # 455 attributed, but memory_writes=0 + patch 0 bytes = natural_closed_empty; two law
+    # clauses unmet -> ineligible, disclosed as ON-attempt shape #2, never silently skipped).
+    m = _re.search(r"memory_writes=(\d+)", str(r.get("witness_used_full", "")))
     return (r.get("arm") == "ON" and r.get("reward") in (0, 1)
             and isinstance(r.get("model_patch_bytes"), int) and r["model_patch_bytes"] > 0
             and r.get("verdict_files") is True
-            and "memory_writes=" in str(r.get("witness_used_full", ""))
+            and bool(m) and int(m.group(1)) > 0
             and isinstance(r.get("attributed_requests"), int) and r["attributed_requests"] > 0)
 def serial_rows():
     for p in sorted(_glob.glob(os.path.join(R, "manual-o-serial", "*", "rows.jsonl"))):

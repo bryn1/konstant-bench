@@ -45,7 +45,7 @@ canonical correction or an era-report scope label (section 4); nothing here is e
 
 ## 2. RESULTS SO FAR
 
-**P2-protocol snapshot — 2026-12-05 01:1x UTC, updated continuously (manual serial regime,
+**P2-protocol snapshot — 2026-12-05 07:5x UTC, updated continuously (manual serial regime,
 section 7).** The live campaign restarted 2026-12-02T19:58Z under the owner's P2 ruling (scope
 banner above). The live table counts P2-era rows only; everything before the reset is ARCHIVED
 record, published below for transparency but never citable as current. Small denominators are
@@ -55,8 +55,8 @@ flagged as such.
 
 | Arm | Graded rows (valid) | Solved | Solve rate | Median tokens/episode | Median wall-clock |
 |---|---|---|---|---|---|
-| vanilla x qwen3.8-flash-next | 31, walked across 18 tasks of the 113-task list (manual serial walk, section 7; 1 task carries 3 graded rows, 11 carry 2, 6 carry 1; DoD is 3 per task per arm) | **12 solved-TASKS (latest-merge)** · 23 solved-ROWS | 67% on solved-tasks (latest-merge) over the 18 walked tasks — SMALL DENOMINATOR, early walk | 12.93 M | 65 min |
-| konstant ON x qwen3.8-flash-next | **1 valid graded row** (serial bank, section 3) — the 36 pre-fix P2-era board rows + 1 zero-contact specimen remain INELIGIBLE under the owner eligibility law (section 5); census gate live | 0 solved-rows · 0 solved-tasks (latest-merge) — the first eligible close graded as a near-miss ZERO (88/88 f2p, one p2p regression) | MEASURABLE NOW, ONE DATA POINT ONLY: defect root-caused to the bench harness (bench-pro `967e39d`, section 4), re-probe CLOSED PASS (MC 12994 pack), arm re-armed on the owner's word 2026-12-04T07:16Z; first full-pipeline close landed 20:39Z (12 h 45 m, 133.9 KB patch, memory engaged 7 writes, ≥1,337 reqs / 94.2 M tok lower-bound). The healthy-shape expectation (hours, committed patch) HELD on first measurement — NEVER readable as "konstant failed the tasks" | — | — |
+| vanilla x qwen3.8-flash-next | 32, walked across 19 tasks of the 113-task list (manual serial walk, section 7; 1 task carries 3 graded rows, 11 carry 2, 7 carry 1; DoD is 3 per task per arm) | **13 solved-TASKS (latest-merge)** · 24 solved-ROWS | 68% on solved-tasks (latest-merge) over the 19 walked tasks — SMALL DENOMINATOR, early walk | 12.82 M | 66 min |
+| konstant ON x qwen3.8-flash-next | **1 valid graded row** (serial bank, section 3) — the 36 pre-fix P2-era board rows + 2 never-countable serial rows (a zero-contact specimen; a no-commit `natural_closed_empty` close) remain INELIGIBLE under the owner eligibility law (section 5); census gate live | 0 solved-rows · 0 solved-tasks (latest-merge) — the first eligible close graded as a near-miss ZERO (88/88 f2p, one p2p regression) | MEASURABLE NOW, ONE DATA POINT ONLY: defect root-caused to the bench harness (bench-pro `967e39d`, section 4), re-probe CLOSED PASS (MC 12994 pack), arm re-armed on the owner's word 2026-12-04T07:16Z; first full-pipeline close landed 20:39Z (12 h 45 m, 133.9 KB patch, memory engaged 7 writes, ≥1,337 reqs / 94.2 M tok lower-bound). The healthy-shape expectation (hours, committed patch) HELD on first measurement; the arm's 2nd close (5.6 h, real traffic, ZERO commit + zero memory writes) is published as ineligible shape #2 — NEVER readable as "konstant failed the tasks" | — | — |
 
 Parse law for the live table: graded = reward in {0,1} AND not class-voided, `class_superseded`
 skipped, merge = latest valid graded row per task (section 5 carries the full law plus the ON
@@ -69,11 +69,11 @@ later attempt — actionlint on attempt 2, awilix on attempt 3, bandit-interproc
 on attempt 2 (section 3). DoD counter: 0 of 113
 tasks at 3-per-arm yet (the ON arm's first serial-bank episodes are in flight, section 7).
 
-**Cost per episode (new disclosure, owner ask 2026-12-03).** Over the 31 valid graded vanilla
+**Cost per episode (new disclosure, owner ask 2026-12-03).** Over the 32 valid graded vanilla
 episodes (void-class rows excluded — they carry no model contact; nulls skipped, none inside the
-graded set): attributed tokens median **12.93 M**, range **5.55 M – 31.41 M**; wall-clock median
-**65 min (3,901 s)**, range **37 min (2,244 s) – 144 min (8,642 s)**. The long tail carries
-measured model-lane stall windows (section 7), named in the episode's own token series. n = 31 is
+graded set): attributed tokens median **12.82 M**, range **5.55 M – 31.41 M**; wall-clock median
+**66 min (3,987 s)**, range **37 min (2,244 s) – 144 min (8,642 s)**. The long tail carries
+measured model-lane stall windows (section 7), named in the episode's own token series. n = 32 is
 a small denominator: these are walk statistics, not a stable cost rate. The ON arm publishes no
 cost figures — no eligible episode exists to measure (section 5).
 
@@ -109,7 +109,7 @@ Reading notes:
 
 All rows below are as recorded in the ledger parse; tokens are attributed per episode.
 
-### vanilla x qwen3.8-flash-next — P2 LIVE (manual serial walk, section 7; latest bank 2026-12-05T00:54:02Z; canonical ledger 33 rows = 2 void-class + 31 valid graded; 19 of the graded rows are mirrored from the manual walk's fresh run dirs, boards MANV2–MANV19 (MANV19 in flight), each with its `manual_regime` provenance note and canonical attempt renumbering)
+### vanilla x qwen3.8-flash-next — P2 LIVE (manual serial walk, section 7; latest bank 2026-12-05T02:10:30Z; canonical ledger 34 rows = 2 void-class + 32 valid graded; 20 of the graded rows are mirrored from the manual walk's fresh run dirs, boards MANV2–MANV20 (MANV20 in flight), each with its `manual_regime` provenance note and canonical attempt renumbering)
 
 Each walked task with its graded attempts in bank order (✓ = reward 1, ✗ = graded miss;
 f2p passed/total, p2p carried where it decided or near-decided the row) and the latest-merge
@@ -135,9 +135,14 @@ verdict:
 | clack-async-autocomplete-options | att1 ✓ 82/82 (p2p 643/643 — largest protected sweep of the walk) | SOLVED |
 | claude-code-by-agents-recursive-delegation | att1 ✓ 7/7 (p2p 31/31) — 41 min, smallest token bill of the walk (5.55 M); CONTRAST DATUM: the konstant-flavored genre solved by the no-pipeline arm at its cheapest — the ON arm's own episodes on this class will show whether pipeline overhead helps or hurts | SOLVED |
 | cliffy-config-file-parsing | att1 ✗ 36/37 f2p (p2p 451/451 clean — one target short on a FIRST canonical run, 56 min clean) | MISS |
+| csstree-shorthand-expansion-compression | att1 ✓ 79/79 (p2p 16,715/16,715 — the walk's largest protected sweep by two orders of magnitude) | SOLVED |
 
-Aggregates, named as the law requires: solved-tasks (latest-merge) **12 of 17**; solved-rows
-**23 of 30** graded rows. The two aggregates differ on exactly three solved-then-regressed tasks:
+Aggregates, named as the law requires: solved-tasks (latest-merge) **13 of 19**; solved-rows
+**24 of 32** graded rows. (ERROR-DISCLOSURE: this sentence missed the line-18 refresh — it read
+"12 of 17 / 23 of 30" for ~6.5 h when the true values were 12 of 18 / 23 of 31; caught at the
+line-19 refresh, corrected here, published-while-stale window named in LAST-VERIFIED. The machine
+counters never lied: the §2 table and census quote were correct throughout — only this prose
+lagged.) The two aggregates differ on exactly three solved-then-regressed tasks:
 actionlint-action-pinning-lint (attempt 2 passed every f2p target 55/55 while breaking 1 of 145
 p2p tests — the binary gate makes that a miss), awilix-async-container-initialization (attempt 2
 solved clean, attempt 3 landed one f2p target short at 23/24), and bandit-interprocedural-taint-checks
@@ -270,11 +275,22 @@ specimen (`natural_closed_empty`, `attributed_requests = 0` — it ran while the
 dead post-boot; zero model contact, no grade may read against the arm). The live serial episode's
 attribution stream was verified flowing at the relay plane from the first minute (27 attributed
 requests, all HTTP 200, at 2026-12-04T08:14Z — the first attributed ON-arm token stream since the
-defect window); that episode became the eligible row above. The 2026-12-04 census extension added
-`manual-o-serial/*/rows.jsonl` as an ON source path with the eligibility GATE deciding countability,
-not the path — the zero-contact specimen is excluded by that gate live, in the same run that counted
-the eligible row. ON line 12 (bandit-interprocedural) runs since 20:5xZ under board KONO12; the
-vanilla arm is on line 15.
+defect window); that episode became the eligible row above. ON serial episode #2
+(`bandit-interprocedural-taint-checks`, KONO12, closed 2026-12-05T02:38:37Z after 5 h 38 m):
+**INELIGIBLE, disclosed as ON-attempt SHAPE #2** — `zero_subclass: natural_closed_empty`: real
+full-pipeline traffic (455 attributed requests / 33.8 M tokens, all HTTP 200, honest 5.6-hour
+runtime) but the pipeline **committed NOTHING** (model_patch 0 bytes; f2p 0/66; p2p 293/293 clean
+because the repo was never touched) and **never engaged memory** (born-empty, 0 writes at close).
+Two of the owner's law clauses unmet → the census gate refuses it (ineligible 37→38, measured
+live — and the gate's memory clause was HARDENED at this row: witness PRESENT is no longer enough,
+writes > 0 required). This is the empty-patch P1 class RECURRING on the konstant side but a NEW
+subclass: the earlier specimen had zero model contact; this one spent 5.6 hours of REAL work and
+landed nothing — pointing at the pipeline's commit/last-mile step under no-op conditions, not at
+the model. Published as evidence, never counted, never deleted. The 2026-12-04 census extension
+added `manual-o-serial/*/rows.jsonl` as an ON source path with the eligibility GATE deciding
+countability, not the path (the zero-contact specimen and this no-commit close are both excluded by
+that gate live). ON line 13 (bandit-structured-nosec, the paired task) runs since 07:4xZ under
+board KONO13; the vanilla arm is on line 20.
 
 
 ### ~~konstant ON x qwen3.8-flash-next — solved (earlier era, era-qualified)~~ ARCHIVED (pre-P2 era)
@@ -482,8 +498,8 @@ on merge); `zero_subclass` (fresh era) classifies reward-0 closes (`graded_after
 episode-log evidence copy was byte-verified complete at teardown. Do not use `scored` as a verdict
 gate (re-derived 2026-12-03 from the shipped tree, after the era-board prune): the key is PRESENT
 on 2 of the 85 live board-ledger rows — both on F-O3, both FALSE; F-V1, F-O1, F-O4, O-O1 and F-PR
-carry it on no live row — and tree-wide (ledgers, archive and manual-walk dirs; 1,341 rows in 42
-shipped `.jsonl` files — DATED SNAPSHOT 2026-12-05T01:1xZ (fresh re-derivation via the shipped find
+carry it on no live row — and tree-wide (ledgers, archive and manual-walk dirs; 1,344 rows in 44
+shipped `.jsonl` files — DATED SNAPSHOT 2026-12-05T07:5xZ (fresh re-derivation via the shipped find
 pattern): the tree grows with every banked walk
 row, so these totals are snapshot values, re-derivable any minute by the same parse) on 156 rows, the archive holding the era split F-O1 x32, F-O3 x31,
 F-O4 x32, F-V1 x9, F-O5 x15, F-O2 x9, F-O6 x8, F-O7 x8, F-O8 x3, F-O10 x3, F-O9 x2. Its values
@@ -511,8 +527,8 @@ bank, next task. Each episode is a fresh run directory with fresh workspace + em
 (`results/deepswe/manual-v/`, ON side `manual-o/`), and its result is mirrored into the canonical
 board ledger with per-row provenance notes and attempt renumbering (section 6). Under this regime
 the vanilla arm's blanket owner-hold is LIFTED — the walk is live: latest bank
-2026-12-05T00:54:02Z, 18 tasks walked (1 with three graded rows, 11 with two, 6 with one; DoD is 3
-per task per arm; line 19 in flight). The konstant-ON arm was STOOD DOWN at the regime ruling, then RE-ARMED by the
+2026-12-05T02:10:30Z, 19 tasks walked (1 with three graded rows, 11 with two, 7 with one; DoD is 3
+per task per arm; line 20 in flight). The konstant-ON arm was STOOD DOWN at the regime ruling, then RE-ARMED by the
 owner's word 2026-12-04T07:16Z ("Go on konstant on arm,"): root cause identified in the bench
 harness (bench-pro `967e39d`, section 4), the fix session's re-probe CLOSED PASS on the fixed
 harness (MC 12994 pack: full phase graph, two gate cycles, five retry phases exercised, zero
@@ -549,7 +565,7 @@ arms byte-preserved under `results/deepswe/archive/`. This README is updated as 
 including during the ON stand-down; every table carries the date it was verified. This file
 supersedes nothing.
 
-LAST-VERIFIED: 2026-12-05T01:1xZ (VAN line-18 cliffy near-miss MISS banked + mirrored — 36/37 + p2p 451/451 clean; the one-test-short shape-class claim widened to 4 data points across both arms and first tries, small-n disclosed; canonical 33 rows / 31 graded / 23 solved-rows / latest-merge 12 of 18; §6 fresh 1,341 / 42; cost stats n=31; line 19 VAN (csstree-shorthand-expansion-compression) fired). Prior 2026-12-05T00:0xZ (VAN line-17 recursive-delegation SOLVE banked + mirrored — 7/7 + 31/31, smallest token bill of the walk, published as a genre-CONTRAST datum; canonical 32 rows / 30 graded / 23 solved-rows / latest-merge 12 of 17; §6 fresh 1,339 / 41; cost floor re-derived 5.55 M; a superlative error in my own mirror-note caught by self-check and fixed PRE-COMMIT — fastest stands at abs-module-cache-flags 2,244 s; line 18 VAN (cliffy-config-file-parsing) fired). Prior 2026-12-04T23:5xZ (VAN line-16 clack CLEAN-SWEEP SOLVE banked + mirrored — 82/82 + 643/643, the walk's largest protected sweep; canonical 31 rows / 29 graded / 22 solved-rows / latest-merge 11 of 16; §6 fresh 1,337 / 40; cost stats n=29; line 17 VAN (claude-code-by-agents-recursive-delegation) fired; ON KONO12 on KONO11-shaped multi-hour trajectory). Prior 2026-12-04T21:4xZ (VAN line-15 cattrs CLEAN-SWEEP SOLVE banked + mirrored — 69/69 + 7/7, 76 min; canonical 30 rows / 28 graded / 21 solved-rows / latest-merge 10 of 15; §6 fresh 1,335 / 39; cost stats n=28; per-task distribution corrected to 1×3 + 11×2 + 3×1 by re-count before publish; line 16 VAN (clack-async-autocomplete) fired). Prior 2026-12-04T21:3xZ (**THE ON BELL: first eligible ON row banked and census-counted** — graded ON 1, the observable-clause eligibility gate + serial source-path extension shipped in the census; row + delta + 133.9 KB patch published in section 3; ON line 12 (KONO12) in flight, vanilla line 15 in flight; §6 fresh 1,333 / 38; census byte-exact 29/55/1/27/0-solved-ON). Prior 2026-12-04T19:5xZ (VAN line-14 boa HARD MISS banked + mirrored — 0/17 f2p with p2p clean after 2.4 h / 25.7 M tok, the sustained-effort-wrong-direction shape, new walk tail max runtime; canonical 29 rows / 27 graded / 20 solved-rows / latest-merge 9 of 14; §6 fresh re-derivation 1,332 / 38; cost stats n=27; line 15 VAN in flight; ON KONO11-2 past 11 h, longest-lived ON episode of the campaign, bell still pending). Prior 2026-12-04T16:5xZ (VAN line-13 bandit-structured-nosec SOLVE banked + mirrored — canonical 28 rows / 26 graded / 20 solved-rows / latest-merge 9 of 13 tasks; birth defect disclosed in the row (mkdir-on-missing-BDIR misreported as lock REFUSE); §6 DATED SNAPSHOT re-derived fresh 1,330 rows / 37 files, the 13:2xZ stamp corrected by re-stamp; cost stats n=26; line 14 VAN in flight). Prior 2026-12-04T13:2xZ (VAN line-12 bandit-interprocedural att2 MISS banked + mirrored — 65/66 f2p one short, p2p clean; latest-merge 8/12 as the third solved-then-regressed task lands; canonical 27 rows / 25 graded / 19 solved-rows; §6 snapshot 1,326 rows / 35 files; census quote byte-exact; line 13 VAN fired). Prior 2026-12-04T11:3xZ (VAN bandit-incremental SOLVE banked + mirrored — canonical 26 rows / 24 graded / 19 solved-rows / 9 latest-merge; §2/§3 counts and cost stats re-derived n=24; §6 snapshot 1,325 rows / 35 files, scored-key totals unchanged 156/153/3; census quote refreshed byte-exact; delta-window disclosure law applied to the mirrored row). Prior 2026-12-04T08:2xZ (scheduled daily refresh, owner schedule 2026-12-04: F-V1 25 rows / 23 graded parsed fresh under the published law; ON serial bank shipped + disclosed — no graded-valid ON row yet; §2 cost stats re-derived n=23; §6 totals re-derived at that moment, still a DATED SNAPSHOT). Prior 2026-12-04T06:3xZ (post-walk-resync: F-V1 25 rows + P2_LEDGER + walk banks synced to canonical; §6 tree totals re-derived at that moment (1,321 rows / 34 files / 85 live-board rows) and now labelled DATED SNAPSHOT so banked rows make no claim silently stale. Prior 2026-12-03T23:3xZ post-gate §6 resync after PRUNE BATCH 3 landed
+LAST-VERIFIED: 2026-12-05T07:5xZ (VAN line-19 csstree SOLVE banked + mirrored — 79/79 + 16,715/16,715 protected, the walk's largest sweep; canonical 34 rows / 32 graded / 24 solved-rows / latest-merge 13 of 19; **ON serial episode #2 closed INELIGIBLE as shape #2 — natural_closed_empty: 5.6 h real traffic, zero commit, zero memory writes — published, gate-refused, gate's memory clause hardened (writes>0) RED-proven live**; AGGREGATE-PROSE ERROR-DISCLOSURE: the §3 aggregates sentence missed the line-18 refresh and read stale "12 of 17 / 23 of 30" for ~6.5 h while machine counters (census quote, §2 table) stayed correct — corrected to 13 of 19 / 24 of 32, window named; §6 fresh 1,344 / 44; ON line 13 KONO13 + VAN line 20 MANV20 in flight). Prior 2026-12-05T01:1xZ (VAN line-18 cliffy near-miss MISS banked + mirrored — 36/37 + p2p 451/451 clean; the one-test-short shape-class claim widened to 4 data points across both arms and first tries, small-n disclosed; canonical 33 rows / 31 graded / 23 solved-rows / latest-merge 12 of 18; §6 fresh 1,341 / 42; cost stats n=31; line 19 VAN (csstree-shorthand-expansion-compression) fired). Prior 2026-12-05T00:0xZ (VAN line-17 recursive-delegation SOLVE banked + mirrored — 7/7 + 31/31, smallest token bill of the walk, published as a genre-CONTRAST datum; canonical 32 rows / 30 graded / 23 solved-rows / latest-merge 12 of 17; §6 fresh 1,339 / 41; cost floor re-derived 5.55 M; a superlative error in my own mirror-note caught by self-check and fixed PRE-COMMIT — fastest stands at abs-module-cache-flags 2,244 s; line 18 VAN (cliffy-config-file-parsing) fired). Prior 2026-12-04T23:5xZ (VAN line-16 clack CLEAN-SWEEP SOLVE banked + mirrored — 82/82 + 643/643, the walk's largest protected sweep; canonical 31 rows / 29 graded / 22 solved-rows / latest-merge 11 of 16; §6 fresh 1,337 / 40; cost stats n=29; line 17 VAN (claude-code-by-agents-recursive-delegation) fired; ON KONO12 on KONO11-shaped multi-hour trajectory). Prior 2026-12-04T21:4xZ (VAN line-15 cattrs CLEAN-SWEEP SOLVE banked + mirrored — 69/69 + 7/7, 76 min; canonical 30 rows / 28 graded / 21 solved-rows / latest-merge 10 of 15; §6 fresh 1,335 / 39; cost stats n=28; per-task distribution corrected to 1×3 + 11×2 + 3×1 by re-count before publish; line 16 VAN (clack-async-autocomplete) fired). Prior 2026-12-04T21:3xZ (**THE ON BELL: first eligible ON row banked and census-counted** — graded ON 1, the observable-clause eligibility gate + serial source-path extension shipped in the census; row + delta + 133.9 KB patch published in section 3; ON line 12 (KONO12) in flight, vanilla line 15 in flight; §6 fresh 1,333 / 38; census byte-exact 29/55/1/27/0-solved-ON). Prior 2026-12-04T19:5xZ (VAN line-14 boa HARD MISS banked + mirrored — 0/17 f2p with p2p clean after 2.4 h / 25.7 M tok, the sustained-effort-wrong-direction shape, new walk tail max runtime; canonical 29 rows / 27 graded / 20 solved-rows / latest-merge 9 of 14; §6 fresh re-derivation 1,332 / 38; cost stats n=27; line 15 VAN in flight; ON KONO11-2 past 11 h, longest-lived ON episode of the campaign, bell still pending). Prior 2026-12-04T16:5xZ (VAN line-13 bandit-structured-nosec SOLVE banked + mirrored — canonical 28 rows / 26 graded / 20 solved-rows / latest-merge 9 of 13 tasks; birth defect disclosed in the row (mkdir-on-missing-BDIR misreported as lock REFUSE); §6 DATED SNAPSHOT re-derived fresh 1,330 rows / 37 files, the 13:2xZ stamp corrected by re-stamp; cost stats n=26; line 14 VAN in flight). Prior 2026-12-04T13:2xZ (VAN line-12 bandit-interprocedural att2 MISS banked + mirrored — 65/66 f2p one short, p2p clean; latest-merge 8/12 as the third solved-then-regressed task lands; canonical 27 rows / 25 graded / 19 solved-rows; §6 snapshot 1,326 rows / 35 files; census quote byte-exact; line 13 VAN fired). Prior 2026-12-04T11:3xZ (VAN bandit-incremental SOLVE banked + mirrored — canonical 26 rows / 24 graded / 19 solved-rows / 9 latest-merge; §2/§3 counts and cost stats re-derived n=24; §6 snapshot 1,325 rows / 35 files, scored-key totals unchanged 156/153/3; census quote refreshed byte-exact; delta-window disclosure law applied to the mirrored row). Prior 2026-12-04T08:2xZ (scheduled daily refresh, owner schedule 2026-12-04: F-V1 25 rows / 23 graded parsed fresh under the published law; ON serial bank shipped + disclosed — no graded-valid ON row yet; §2 cost stats re-derived n=23; §6 totals re-derived at that moment, still a DATED SNAPSHOT). Prior 2026-12-04T06:3xZ (post-walk-resync: F-V1 25 rows + P2_LEDGER + walk banks synced to canonical; §6 tree totals re-derived at that moment (1,321 rows / 34 files / 85 live-board rows) and now labelled DATED SNAPSHOT so banked rows make no claim silently stale. Prior 2026-12-03T23:3xZ post-gate §6 resync after PRUNE BATCH 3 landed
 4 min after the cycle-3 producer's re-derivation — 1,313 rows / 31 files / `infra` x21, the exact
 numbers named by gate verdict DA cycle-3, which closed the README loop BLOCKED at its 3-cycle cap;
 the four-line correction applied by the orchestrator, gate pack cited in the integration commit.
@@ -563,9 +579,9 @@ walk sources `results/deepswe/manual-v/*/rows.jsonl` are provenance mirrors, nev
 separately; ON serial-regime sources `results/deepswe/manual-o-serial/*/rows.jsonl` are the re-armed
 arm's home (section 3) — likewise mirrors, never summed separately, and NOT (yet) census ARMS paths.
 Reproduce with `python3 results/deepswe/p2_census.py` — census line quoted BYTE-EXACT
-from a run of the shipped copy 2026-12-05T01:1xZ (P2_LEDGER regeneration verified idempotent;
+from a run of the shipped copy 2026-12-05T07:5xZ (P2_LEDGER regeneration verified idempotent;
 serial ON source-path extension active, section 3):
-`P2 CENSUS: {'van': 33, 'on': 55} graded ON 1 VAN 31 (ON ineligible-full-pipeline: 37 ) solved-rows ON 0 VAN 23 | solved-tasks(latest-merge) ON 0 VAN 12 tasks 18 DoD-complete 0 GREEN`
+`P2 CENSUS: {'van': 34, 'on': 56} graded ON 1 VAN 32 (ON ineligible-full-pipeline: 38 ) solved-rows ON 0 VAN 24 | solved-tasks(latest-merge) ON 0 VAN 13 tasks 19 DoD-complete 0 GREEN`
 . Parse law: graded = reward
 in (0,1) AND not class-voided, -1 = infra/void sentinel, class_superseded skipped, merge = latest
 valid graded row per task; ON rows count only when full-pipeline-marked (section 5); cost per
