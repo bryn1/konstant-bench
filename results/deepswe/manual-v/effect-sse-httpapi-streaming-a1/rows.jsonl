@@ -1,0 +1,1 @@
+{"board": "MANV27", "task": "effect-sse-httpapi-streaming", "attempt": 1, "ts_utc": "2026-12-05T18:33:05+00:00", "reward": 0, "f2p_total": 47, "f2p_passed": 0, "p2p_total": 70, "p2p_passed": 70, "f2p": 0.0, "p2p": 1.0, "partial": 0.5982905982905983, "attributed_requests": 182, "tok_in": 28629629, "tok_out": 139491, "tok_total": 28769120, "runtime_s": 7060}
