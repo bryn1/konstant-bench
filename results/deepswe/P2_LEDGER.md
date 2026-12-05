@@ -1,5 +1,5 @@
 # P2_LEDGER — flash-next, arms ON(trio)/VAN, DoD 3 graded per arm per task
-(generated 2026-12-05T15:42:19+00:00 by p2_census.py; class rows (infra/void/superseded) EXCLUDED from graded counts per parse law; ON-graded-valid counts ONLY full-pipeline rows (owner eligibility law 2026-12-03: 'the only konstant on that should be measured' = board+workflows+subagents+memory+receipt, healthy hours; minute-scale = void:premature-close specimen — ON graded-valid stays 0 until the close fix lands; NOTE: attributed_requests is counted AT BANK TIME — post-bank token arrivals land in _tokens but not the row (VOID annotations + watch-era carry the provenance)
+(generated 2026-12-05T16:26:50+00:00 by p2_census.py; class rows (infra/void/superseded) EXCLUDED from graded counts per parse law; ON-graded-valid counts ONLY full-pipeline rows (owner eligibility law 2026-12-03: 'the only konstant on that should be measured' = board+workflows+subagents+memory+receipt, healthy hours; minute-scale = void:premature-close specimen — ON graded-valid stays 0 until the close fix lands; NOTE: attributed_requests is counted AT BANK TIME — post-bank token arrivals land in _tokens but not the row (VOID annotations + watch-era carry the provenance)
 | task | on-graded | on-solved | van-graded | van-solved |
 |---|---|---|---|---|
 | abs-module-cache-flags | 0 | 0 | 2 | 2 |
@@ -24,5 +24,6 @@
 | dasel-html-document-format | 0 | 0 | 1 | 1 |
 | dateutil-rfc5545-timezone-interop | 0 | 0 | 1 | 1 |
 | drizzle-orm-window-function-builders | 0 | 0 | 1 | 1 |
+| dynamodb-toolbox-conditional-attribute-requirements | 0 | 0 | 1 | 1 |
 
-GRADED rows: ON 2 / VAN 35 (tasks 22, DoD-complete 0) | class rows (excluded): ON 18 (+39 ineligible-full-pipeline, graded-shape but gate-excluded) / VAN 4
+GRADED rows: ON 2 / VAN 36 (tasks 23, DoD-complete 0) | class rows (excluded): ON 19 (+39 ineligible-full-pipeline, graded-shape but gate-excluded) / VAN 4
