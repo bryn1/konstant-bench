@@ -1,0 +1,1 @@
+{"board": "MANV32", "task": "fastapi-implicit-head-options", "attempt": 1, "ts_utc": "2026-12-05T22:23:06+00:00", "reward": 1, "f2p_total": 43, "f2p_passed": 43, "p2p_total": 3134, "p2p_passed": 3134, "f2p": 1.0, "p2p": 1.0, "partial": 1.0, "attributed_requests": 148, "tok_in": 18454659, "tok_out": 130154, "tok_total": 18584813, "runtime_s": 6113}

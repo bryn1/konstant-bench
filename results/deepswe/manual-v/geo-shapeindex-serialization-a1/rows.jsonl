@@ -1,0 +1,1 @@
+{"board": "MANV34", "task": "geo-shapeindex-serialization", "attempt": 1, "ts_utc": "2026-12-05T22:34:17+00:00", "reward": 0, "f2p_total": 24, "f2p_passed": 0, "p2p_total": 599, "p2p_passed": 599, "f2p": 0.0, "p2p": 1.0, "partial": 0.9614767255216693, "attributed_requests": 171, "tok_in": 27558222, "tok_out": 153323, "tok_total": 27711545, "runtime_s": 6784}
