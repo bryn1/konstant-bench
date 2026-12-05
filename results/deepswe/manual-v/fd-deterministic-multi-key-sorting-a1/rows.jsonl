@@ -1,0 +1,1 @@
+{"board": "MANV33", "task": "fd-deterministic-multi-key-sorting", "attempt": 1, "ts_utc": "2026-12-05T21:34:06+00:00", "reward": 1, "f2p_total": 43, "f2p_passed": 43, "p2p_total": 109, "p2p_passed": 109, "f2p": 1.0, "p2p": 1.0, "partial": 1.0, "attributed_requests": 95, "tok_in": 10824093, "tok_out": 82110, "tok_total": 10906203, "runtime_s": 3174}
