@@ -310,6 +310,12 @@ preserved (`log_complete: false`), so the run-level root cause stays UNATTRIBUTE
 and specifically never a near-miss (the near-miss class requires a produced suite one test short;
 this suite produced nothing) — it publishes as its own class under the shape-class law. Eligibility
 basis carries the ratification-pending note per law (the owner "rec eligibility" ask stands open).
+**Patch handling law (born at this row):** the agent's 79,887 B patch was NOT pushed to this public
+repo — the fleet pre-push secret scanner HIT on a secret-SHAPED assignment inside agent-authored
+code (line 466, `value = ...` — benign fixture code, not a credential). Policy: model evidence is
+never rewritten for shipping convenience; the patch is banked canonically beside the row and
+published by hash — SHA-256 `c26b367e2eef5540285bd9c6…` (full in the bank note), size 79,887 B.
+The KONO11 patch remains shipped in-repo as the pre-policy exception (scanned clean).
 
 The 2026-12-04 census extension
 added `manual-o-serial/*/rows.jsonl` as an ON source path with the eligibility GATE deciding
