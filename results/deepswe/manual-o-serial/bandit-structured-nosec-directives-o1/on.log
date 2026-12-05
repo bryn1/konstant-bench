@@ -1,0 +1,19 @@
+[KONO13] ON-episode 1 start bandit-structured-nosec-directives tag=deepswe__bandit-structured-nosec-directives-KONO13-1 cap=nones
+TRIO-OK overlay_bandit-structured-nosec-directives agent=public verifier=no-network tag=deepswe__bandit-structured-nosec-directives-KONO13-1
+PRE-PROVISION-OK role-tokens bandit-structured-nosec-directives
+born-empty: memory_writes=0 jobs=0 runs=0
+[KONO13] W6B-RED bandit-structured-nosec-directives (disclosed)
+used-full: memory_writes=0 jobs=0 trail=0
+[KONO13] MEMORY-UNUSED FINDING bandit-structured-nosec-directives (episode never engaged the feature the DoD measures)
+[KONO13] PATCH-ABSENT-OR-EMPTY bandit-structured-nosec-directives (named; container alive, diff empty = model truly committed nothing)
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            BuildKit is currently disabled; enable it by removing the DOCKER_BUILDKIT=0
+            environment-variable.
+
+PRUNE-RAN at 88%
+IN-USE-WITNESS: image-ids+containers+pinned-campaign-images identical before/after = 1; free now 103G
+[KONO13] ON-pass complete at episode 2 2026-12-05T08:07:41Z
+[KONO13] ON-episode 2 start bandit-structured-nosec-directives tag=deepswe__bandit-structured-nosec-directives-KONO13-2 cap=nones
+TRIO-OK overlay_bandit-structured-nosec-directives agent=public verifier=no-network tag=deepswe__bandit-structured-nosec-directives-KONO13-2
+PRE-PROVISION-OK role-tokens bandit-structured-nosec-directives
+born-empty: memory_writes=0 jobs=0 runs=0
