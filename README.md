@@ -279,7 +279,10 @@ defect window); that episode became the eligible row above. ON serial episode #2
 (`bandit-interprocedural-taint-checks`, KONO12, closed 2026-12-05T02:38:37Z after 5 h 38 m):
 **INELIGIBLE, disclosed as ON-attempt SHAPE #2** — `zero_subclass: natural_closed_empty`: real
 full-pipeline traffic (455 attributed requests / 33.8 M tokens, all HTTP 200, honest 5.6-hour
-runtime) but the pipeline **committed NOTHING** (model_patch 0 bytes; f2p 0/66; p2p 293/293 clean
+runtime; last attributed request 4 minutes before close — the close ran on LIVE model path, so the
+zero-shape is pipeline behavior, NOT relay-loss artifact: the death-window concern was adjudicated
+against the wire evidence, recorded as a post_note on the row) but the pipeline **committed
+NOTHING** (model_patch 0 bytes; f2p 0/66; p2p 293/293 clean
 because the repo was never touched) and **never engaged memory** (born-empty, 0 writes at close).
 Two of the owner's law clauses unmet → the census gate refuses it (ineligible 37→38, measured
 live — and the gate's memory clause was HARDENED at this row: witness PRESENT is no longer enough,
@@ -539,17 +542,23 @@ The census eligibility
 gate stays live (section 5) and has now counted its first row: the first full-pipeline ON close
 banked 2026-12-04T20:39:05Z — census graded ON 1, GREEN, section 3.
 **BENCH-RELAY DEATH, 2026-12-05 (harness incident, disclosed):** the :8897 attribution relay died
-silently inside the 02:10–07:44Z window (cause UNATTRIBUTED — no OOM, no kill entry in the
-journal; the process simply stopped serving). Two episodes were born over a dead relay and could
+silently between **02:34:22Z (last attributed request observed on the wire, KONO12's stream) and
+07:44Z (first zero-token birth, KONO13-ep1)** — cause UNATTRIBUTED (no OOM, no kill entry in the
+journal; the process simply stopped serving). Two episodes were born over the dead relay and could
 never reach the model — VAN dasel (7 min, zero contact, graded an untouched tree) and ON KONO13 ep1
-(12 min, zero contact, `natural_closed_empty`). Handling per mirror law: the VAN row is
+(12 min, zero contact, `natural_closed_empty`; post-noted as ARTIFACT-OF-RELAY-LOSS, never readable
+against the arm). Handling per mirror law: the VAN row is
 **VOID-classed** (the VAN arm has no eligibility gate — an unclassed zero-contact row would count,
 flip the task, and credit a harness defect to the model; the class key keeps it out of every
 aggregate, kept-not-deleted); the ON row was refused by the eligibility gate automatically
 (ineligible 38→39, measured live). Relay restored 08:08Z; both arms re-fired with
 **token-file birth proof** (first attributed lines within minutes — relay liveness verified at
-the episode plane, not the port plane); dasel re-episode MANV21 + KONO13 ep2 in flight. The relay
-has no keepalive yet — named open bench-side gap (P2, this campaign's own instrument). The three
+the episode plane, not the port plane). **Keepalive now installed** (owner-desk-noded cron shape,
+every 5 min, flock-guarded, exact known-good argv, retirement law pre-baked — enumerated by SCRIPT
+PATH at campaign end): its RED duty ran on a dead twin and CAUGHT A REAL BUG in the probe's own
+detection grep on the way (state-vs-port order in `ss` output) — fixed, RED+GREEN re-proven, relay
+healthy throughout. The desk's hourly port-audit gained a matching RELAY leg
+(LISTEN-state + newest-token-age). The three
 ON boards remain held at episode boundary — the ABORT flags enforcing this are the
 ruling's literal artifact, present in the canonical ledgers (the shipped copy carries them with
 the same integration commit as this README). The autonomous loop drivers are stopped at boundary:
