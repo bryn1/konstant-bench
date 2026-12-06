@@ -1,0 +1,1 @@
+{"board": "MANV51", "task": "katex-multicolumn-array-spans", "attempt": 1, "ts_utc": "2026-12-06T08:59:08+00:00", "reward": 1, "f2p_total": 94, "f2p_passed": 94, "p2p_total": 599, "p2p_passed": 599, "f2p": 1.0, "p2p": 1.0, "partial": 1.0, "attributed_requests": 122, "tok_in": 14697315, "tok_out": 111386, "tok_total": 14808701, "runtime_s": 4492}
