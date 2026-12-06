@@ -1,0 +1,1 @@
+{"board": "MANV47", "task": "httpx-streaming-json-iteration", "attempt": 1, "ts_utc": "2026-12-06T06:16:00+00:00", "reward": 1, "f2p_total": 108, "f2p_passed": 108, "p2p_total": 1404, "p2p_passed": 1404, "f2p": 1.0, "p2p": 1.0, "partial": 1.0, "attributed_requests": 64, "tok_in": 4552746, "tok_out": 76821, "tok_total": 4629567, "runtime_s": 4001}
