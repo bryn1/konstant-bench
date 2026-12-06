@@ -1,0 +1,1 @@
+{"board": "MANV42", "task": "helm-array-merge-strategies", "attempt": 1, "ts_utc": "2026-12-06T04:26:04+00:00", "reward": 1, "f2p_total": 47, "f2p_passed": 47, "p2p_total": 12, "p2p_passed": 12, "f2p": 1.0, "p2p": 1.0, "partial": 1.0, "attributed_requests": 166, "tok_in": 21421609, "tok_out": 129809, "tok_total": 21551418, "runtime_s": 5219}

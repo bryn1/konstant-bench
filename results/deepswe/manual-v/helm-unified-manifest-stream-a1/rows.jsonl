@@ -1,0 +1,1 @@
+{"board": "MANV43", "task": "helm-unified-manifest-stream", "attempt": 1, "ts_utc": "2026-12-06T05:00:51+00:00", "reward": 1, "f2p_total": 5, "f2p_passed": 5, "p2p_total": 2, "p2p_passed": 2, "f2p": 1.0, "p2p": 1.0, "partial": 1.0, "attributed_requests": 107, "tok_in": 9391407, "tok_out": 69175, "tok_total": 9460582, "runtime_s": 3514}
