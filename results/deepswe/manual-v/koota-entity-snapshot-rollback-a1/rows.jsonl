@@ -1,0 +1,1 @@
+{"board": "MANV59", "task": "koota-entity-snapshot-rollback", "attempt": 1, "ts_utc": "2026-12-06T14:01:14+00:00", "reward": 1, "f2p_total": 84, "f2p_passed": 84, "p2p_total": 47, "p2p_passed": 47, "f2p": 1.0, "p2p": 1.0, "partial": 1.0, "attributed_requests": 124, "tok_in": 13328838, "tok_out": 95125, "tok_total": 13423963, "runtime_s": 3191}
