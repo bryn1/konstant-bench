@@ -1,0 +1,1 @@
+{"board": "MANV55", "task": "kombu-single-active-consumer-priority", "attempt": 1, "ts_utc": "2026-12-06T12:10:14+00:00", "reward": 1, "f2p_total": 85, "f2p_passed": 85, "p2p_total": 1421, "p2p_passed": 1421, "f2p": 1.0, "p2p": 1.0, "partial": 1.0, "attributed_requests": 137, "tok_in": 16060989, "tok_out": 103919, "tok_total": 16164908, "runtime_s": 4277}
