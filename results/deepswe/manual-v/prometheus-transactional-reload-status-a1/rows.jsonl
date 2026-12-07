@@ -1,0 +1,1 @@
+{"board": "MANV85", "task": "prometheus-transactional-reload-status", "attempt": 1, "ts_utc": "2026-12-07T11:15:20+00:00", "reward": 1, "f2p_total": 15, "f2p_passed": 15, "p2p_total": 82, "p2p_passed": 82, "f2p": 1.0, "p2p": 1.0, "partial": 1.0, "attributed_requests": 153, "tok_in": 17611690, "tok_out": 83553, "tok_total": 17695243, "runtime_s": 4218}
