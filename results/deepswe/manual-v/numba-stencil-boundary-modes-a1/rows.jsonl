@@ -1,0 +1,1 @@
+{"board": "MANV69", "task": "numba-stencil-boundary-modes", "attempt": 1, "ts_utc": "2026-12-07T02:42:40+00:00", "reward": 1, "f2p_total": 29, "f2p_passed": 29, "p2p_total": 827, "p2p_passed": 827, "f2p": 1.0, "p2p": 1.0, "partial": 1.0, "attributed_requests": 195, "tok_in": 33671551, "tok_out": 155000, "tok_total": 33826551, "runtime_s": 9435}
