@@ -1,0 +1,1 @@
+{"board": "MANV90", "task": "query-persist-restored-query-state", "attempt": 1, "ts_utc": "2026-12-07T16:56:39+00:00", "reward": 1, "f2p_total": 8, "f2p_passed": 8, "p2p_total": 42, "p2p_passed": 42, "f2p": 1.0, "p2p": 1.0, "partial": 1.0, "attributed_requests": 155, "tok_in": 21752249, "tok_out": 103952, "tok_total": 21856201, "runtime_s": 5422}
