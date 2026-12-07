@@ -1,0 +1,1 @@
+{"board": "MANV96", "task": "skrub-duration-encoding", "attempt": 1, "ts_utc": "2026-12-07T21:20:29+00:00", "reward": 1, "f2p_total": 130, "f2p_passed": 130, "p2p_total": 2784, "p2p_passed": 2784, "f2p": 1.0, "p2p": 1.0, "partial": 1.0, "attributed_requests": 151, "tok_in": 18776104, "tok_out": 83464, "tok_total": 18859568, "runtime_s": 5511}
