@@ -1,5 +1,5 @@
 # P2_LEDGER — flash-next, arms ON(trio)/VAN, DoD 3 graded per arm per task
-(generated 2026-12-08T15:09:27+00:00 by p2_census.py; class rows (infra/void/superseded) EXCLUDED from graded counts per parse law; ON-graded-valid counts ONLY full-pipeline rows (owner eligibility law 2026-12-03: 'the only konstant on that should be measured' = board+workflows+subagents+memory+receipt, healthy hours; minute-scale = void:premature-close specimen — ON graded-valid stays 0 until the close fix lands; NOTE: attributed_requests is counted AT BANK TIME — post-bank token arrivals land in _tokens but not the row (VOID annotations + watch-era carry the provenance)
+(generated 2026-12-08T16:18:46+00:00 by p2_census.py; class rows (infra/void/superseded) EXCLUDED from graded counts per parse law; ON-graded-valid counts ONLY full-pipeline rows (owner eligibility law 2026-12-03: 'the only konstant on that should be measured' = board+workflows+subagents+memory+receipt, healthy hours; minute-scale = void:premature-close specimen — ON graded-valid stays 0 until the close fix lands; NOTE: attributed_requests is counted AT BANK TIME — post-bank token arrivals land in _tokens but not the row (VOID annotations + watch-era carry the provenance)
 | task | on-graded | on-solved | van-graded | van-solved |
 |---|---|---|---|---|
 | abs-module-cache-flags | 1 | 1 | 2 | 2 |
@@ -106,5 +106,6 @@
 | tomlkit-toml-table-converters | 0 | 0 | 1 | 0 |
 | true-myth-iterable-collection-combinators | 0 | 0 | 1 | 1 |
 | ts-pattern-match-each | 0 | 0 | 1 | 1 |
+| updo-policy-alerting | 0 | 0 | 1 | 0 |
 
-GRADED rows: ON 3 / VAN 117 (tasks 104, DoD-complete 0) | class rows (excluded): ON 19 (+39 ineligible-full-pipeline, graded-shape but gate-excluded) / VAN 9
+GRADED rows: ON 3 / VAN 118 (tasks 105, DoD-complete 0) | class rows (excluded): ON 19 (+39 ineligible-full-pipeline, graded-shape but gate-excluded) / VAN 9
