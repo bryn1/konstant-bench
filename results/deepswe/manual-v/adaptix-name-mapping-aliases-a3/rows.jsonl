@@ -1,0 +1,1 @@
+{"board": "MANV127", "task": "adaptix-name-mapping-aliases", "attempt": 1, "ts_utc": "2026-12-09T10:39:07+00:00", "reward": 1, "f2p_total": 44, "f2p_passed": 44, "p2p_total": 2738, "p2p_passed": 2738, "f2p": 1.0, "p2p": 1.0, "partial": 1.0, "attributed_requests": 177, "tok_in": 24970931, "tok_out": 113250, "tok_total": 25084181, "runtime_s": 10158}
