@@ -670,6 +670,7 @@ the vanilla arm's blanket owner-hold is LIFTED — the walk is live: latest grad
 2026-12-09T04:19:46Z, **113 of 113 graded tasks walked — PASS 1 COMPLETE** (pool empty at the milestone; passes 2–3 re-walk the canonical queue) — 60+ banked (1 with three graded rows, 11 with two, 101 with one; DoD is 3
 per task per arm; **owner parallel grant in force since 17:3xZ — "You may run 3x vanilla benches in
 parallel"**;
+**EXEC-PLANE OOM EVENT NAMED (desk-journaled, integrity-checked): 2026-12-09T01:03:46Z a memory-cgroup kill took an engine.test Go-test binary (8.16 GB RSS) between the yaegi/wazero closes — best-evidence it was wazero's FIRST grading attempt (snapshot tests are memory-heavy); BOTH final verification records are post-kill, complete and sound (yaegi 96/96 + reward.json; wazero 80/80, the OOM-looking greps in its run.log are test NAMES, desk-checked line-by-line) — no grading lost; OOM ledger 2 of 4 host boots, threshold-crossing disclosed**;
 the wall at lines 24–26 is TASK-SPECIFIC not monotone — band lines 27–98 fresh-recounted: 37-for-72 green**).
 The konstant-ON arm was STOOD DOWN at the regime ruling, then RE-ARMED by the
 owner's word 2026-12-04T07:16Z ("Go on konstant on arm,"): root cause identified in the bench
