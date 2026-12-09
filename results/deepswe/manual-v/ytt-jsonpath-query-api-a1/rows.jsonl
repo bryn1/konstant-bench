@@ -1,0 +1,1 @@
+{"board": "MANV121", "task": "ytt-jsonpath-query-api", "attempt": 1, "ts_utc": "2026-12-09T03:02:44+00:00", "reward": 1, "f2p_total": 103, "f2p_passed": 103, "p2p_total": 1, "p2p_passed": 1, "f2p": 1.0, "p2p": 1.0, "partial": 1.0, "attributed_requests": 116, "tok_in": 12893959, "tok_out": 82076, "tok_total": 12976035, "runtime_s": 5252}
