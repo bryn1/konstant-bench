@@ -1,0 +1,1 @@
+{"board": "MANV118", "task": "wazero-multi-module-snapshots", "attempt": 1, "ts_utc": "2026-12-09T01:06:29+00:00", "reward": 1, "f2p_total": 78, "f2p_passed": 78, "p2p_total": 2, "p2p_passed": 2, "f2p": 1.0, "p2p": 1.0, "partial": 1.0, "attributed_requests": 117, "tok_in": 12002644, "tok_out": 135977, "tok_total": 12138621, "runtime_s": 10109}
