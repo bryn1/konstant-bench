@@ -1,0 +1,1 @@
+{"board": "MANV128", "task": "aiomonitor-task-snapshots-diff", "attempt": 1, "ts_utc": "2026-12-09T09:55:12+00:00", "reward": 1, "f2p_total": 53, "f2p_passed": 53, "p2p_total": 8, "p2p_passed": 8, "f2p": 1.0, "p2p": 1.0, "partial": 1.0, "attributed_requests": 86, "tok_in": 7978199, "tok_out": 88406, "tok_total": 8066605, "runtime_s": 7135}
