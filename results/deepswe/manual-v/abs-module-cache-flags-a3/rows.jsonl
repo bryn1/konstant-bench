@@ -1,0 +1,1 @@
+{"board": "MANV122", "task": "abs-module-cache-flags", "attempt": 1, "ts_utc": "2026-12-09T06:54:24+00:00", "reward": 1, "f2p_total": 20, "f2p_passed": 20, "p2p_total": 3, "p2p_passed": 3, "f2p": 1.0, "p2p": 1.0, "partial": 1.0, "attributed_requests": 108, "tok_in": 9057183, "tok_out": 79939, "tok_total": 9137122, "runtime_s": 6650}
