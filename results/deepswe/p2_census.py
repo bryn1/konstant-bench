@@ -9,7 +9,8 @@ Run at every census; safe anytime rewrites P2_LEDGER.md each run; census line to
 import json, os, subprocess, time
 from collections import defaultdict
 R = os.environ.get("P2_CENSUS_R") or os.path.dirname(os.path.abspath(__file__))  # test-hook
-ARMS = {"F-V1": "van", "F-O1": "on", "F-O3": "on", "F-O4": "on"}
+ARMS = {"F-V1": "van", "F-O1": "on", "F-O3": "on", "F-O4": "on",
+       "F-N1": "on", "F-N2": "on", "F-N3": "on"}  # era-N boards (v0.8.0 ON re-arm, MC 13192/93/94)
 # Serial-regime ON banks (manual serial regime, owner re-arm 2026-12-04): source-path extension.
 # The GATE, not the path, is the law: an ON row counts iff the owner eligibility clauses are
 # OBSERVABLE on the row itself — full-pipeline natural close (verdict files), patch COLLECTED
@@ -156,6 +157,51 @@ FOREIGN_PORTS = {8899: "plugga http server (foreign project /home/claudecode/plu
 z=[l.split()[3].split(":")[1] for l in os.popen("ss -ltn 2>/dev/null").read().splitlines() if any(":"+str(x)+" " in l+" " for x in (8890,8891,8892,8893,8894,8895,8896,8898,8899))]
 known=[p for p in z if p.isdigit() and int(p) in FOREIGN_PORTS]; unk=[p for p in z if p not in known]
 print("PORT-AUDIT:", ("ZOMBIE:"+",".join(unk)) if unk else "CLEAR", ("(known-foreign: "+",".join(p+":"+FOREIGN_PORTS[int(p)].split(' (')[0] for p in known)+")") if known else "")
+# RUN-AUDIT leg (brokenness-investigation public a158292, Dec-5): the grader's missing-equals-FAILED
+# conversion makes 'suite never ran' (import-collision rc=100) indistinguishable from 'model missed'
+# in row numbers alone — KONO13-ep3's total-zero was a NEVER-RAN, KONO11's lone p2p miss a never-ran id.
+# Signature detectable FROM ROWS: f2p 0/N AND p2p 0/M with both totals > 0 => CHECK-rc before reading
+# as model behavior. (all-f2p-zero-with-clean-p2p stays a legitimate miss shape — NOT flagged;
+# a missing-from-report id inside a partial suite is NOT row-detectable — junit needed; disclosed.)
+try:
+    _zero = []
+    for _p in (_glob.glob(os.path.join(R, "manual-o-serial", "*", "rows.jsonl"))
+               + _glob.glob(os.path.join(R, "manual-v", "*", "rows.jsonl"))):
+        for _l in open(_p):
+            if not _l.strip(): continue
+            _r = json.loads(_l)
+            if _r.get("reward") is not None and _r.get("reward") >= 0 \
+               and (_r.get("f2p_total") or 0) > 0 and (_r.get("p2p_total") or 0) > 0 \
+               and _r.get("f2p_passed") == 0 and _r.get("p2p_passed") == 0:
+                _zero.append(f"{_r.get('board')}/{os.path.basename(os.path.dirname(_p))[:24]}")
+    print("RUN-AUDIT:", ("BOTH-ZERO rows (CHECK verifier rc before model-shape read): " + ", ".join(_zero)) if _zero else "no both-zero graded rows")
+except Exception as _e:
+    print("RUN-AUDIT: leg-unavailable", _e)
+# RELAY leg (added 08:4xZ Dec-5 after the silent :8897 death 02:10-07:44Z passed UNNOTICED by a
+# CLEAR port-audit: watching for what-listens cannot see what-died — 'a static log is not proof
+# of life' applied to my own instrument). Relay LISTEN + newest token-file age = aliveness pair.
+try:
+    _relay = "UP" if "8897" in os.popen("ss -ltn 2>/dev/null").read() else "!!DOWN!!"
+    _bind = "?"
+    for _l in os.popen("ss -ltn 2>/dev/null").read().splitlines():
+        if ":8897 " in _l or _l.rstrip().endswith(":8897"):
+            _bind = _l.split()[3].rsplit(":", 1)[0]  # container-reachability: 172.17.0.1/0.0.0.0 ok, 127.0.0.1 = containers die
+    _tk = max((os.path.getmtime(os.path.join(t, f)) for t, _, fs in os.walk(os.path.join(R, "_tokens")) for f in fs), default=0)
+    _age = int(time.time() - _tk) if _tk else -1
+    print("RELAY: :8897", _relay, f"(bind {_bind})", "| newest token file age:", _age, "s", "(age is traffic-dependent; DOWN relay + live episode = die now; bind 127.0.0.1/::1 with live containers = unreachable-from-episode)")
+    # WORKER-ALIVE leg (lead lesson 10:3xZ Dec-5, ep3 near-void on a lagging instrument):
+    # for ON episodes the token-file birth LAGS ~30 min; the healthy probe is live workers
+    # (non-defunct bwrap) inside the episode container, not the file plane.
+    _wk = []
+    for cn in os.popen("docker ps --format '{{.Names}}' 2>/dev/null | grep -a KONO").read().split():
+        try:
+            n = int(os.popen(f"docker exec {cn} sh -c \"ps -eo stat,comm | grep bwrap | grep -vc '^Z'\" 2>/dev/null").read().strip() or 0)
+        except Exception:
+            n = -1
+        _wk.append(f"{cn}:{n}")
+    print("WORKERS:", ", ".join(_wk) if _wk else "no-KONO-container")
+except Exception as e:
+    print("RELAY: leg-unavailable", e)
 # exec-plane legs (lead ruling 02:4xZ Dec-4): OOM kills + systemd transient failures, hourly witnesses
 # case-insensitive: kernel logs 'Killed process' capital-K (self-correction, first grep missed the kill)
 # -b all / --boot=all are NO-OPS on this host (measured: 0 hits; boot -1 alone = 1) and plain

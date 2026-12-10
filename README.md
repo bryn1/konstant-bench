@@ -667,7 +667,7 @@ on merge); `zero_subclass` (fresh era) classifies reward-0 closes (`graded_after
 episode-log evidence copy was byte-verified complete at teardown. Do not use `scored` as a verdict
 gate (re-derived 2026-12-03 from the shipped tree, after the era-board prune): the key is PRESENT
 on 2 of the 85 live board-ledger rows — both on F-O3, both FALSE; F-V1, F-O1, F-O4, O-O1 and F-PR
-carry it on no live row — and tree-wide (ledgers, archive and manual-walk dirs; 1,610 rows in 174
+carry it on no live row — and tree-wide (ledgers, archive and manual-walk dirs; 1,617 rows in 177
 shipped `.jsonl` files — DATED SNAPSHOT 2026-12-05T08:2xZ (fresh re-derivation via the shipped find
 pattern): the tree grows with every banked walk
 row, so these totals are snapshot values, re-derivable any minute by the same parse) on 156 rows, the archive holding the era split F-O1 x32, F-O3 x31,
@@ -797,6 +797,8 @@ Reproduce with `python3 results/deepswe/p2_census.py` — census line quoted BYT
 from a run of the shipped copy 2026-12-10T08:2xZ (P2_LEDGER regeneration verified idempotent;
 serial ON source-path extension active, section 3):
 `P2 CENSUS: {'van': 165, 'on': 67} graded ON 8 VAN 151 (ON ineligible-full-pipeline: 39 ) solved-rows ON 3 VAN 85 | solved-tasks(latest-merge) ON 1 VAN 58 tasks 113 DoD-complete 1 GREEN`
+**Era-N LEDGERS SHIPPED 2026-12-10 (daily-refresh derivability fix):** the era-N boards F-N1/F-N2/F-N3 rows.jsonl now ship byte-identical from canonical beside F-O1/O3/O4, and p2_census.py itself ships under results/deepswe/ — running it against the shipped tree reproduces the published census line exactly (verified 2026-12-10). Ratification stays OPEN owner-side; the ledgers ship so the numbers are re-derivable, not so they read as ratified.
+
 **Era-N growth since the STATE CHANGE line (2026-12-09 restamp):** ON rows 61→64, graded 3→6, solved-rows 1→2, solved-TASKS (latest-merge) 1→0 — the latest-merge law demoing hard on real data: abs-module-cache-flags was solved twice (F-N1, F-N3) then MISSED on its third pass (F-N2, 03:05:06Z) — with latest-merge counting, the newest row governs and the task flips back to unsolved (solved-ROWS stay 2; the task's 3x DoD completes on this miss — first era-N task to reach 3 graded). Era-N's first task-miss (abs-stepped-slices, F-N1) also counted. Sibling-session plane: counted, not editorialized. VAN campaign numbers below are unaffected.
 **STATE CHANGE, named at the census (2026-12-08):** the ON delta (rows 60→61, graded 2→3, solved 0→1) is the **era-N v0.8.0 ON re-arm running LIVE under sibling session cards MC 13192/13193/13194** (children of this campaign's MC 12928; pass 1/3 board F-N1 launched 2026-12-07T13:1xZ, F-N2/F-N3 opened after the canary graded). The first era-N row (abs-module-cache-flags, SOLVED, 07:46:43Z) carries the full eligibility instruments (memory-engaged, patch-bytes 51,328, verdict files, 1,807 attributed) — counted eligible, ineligible stays 39. **This session's own ON arm remains STOPPED per the owner's 2026-12-05 order (I fire no ON episodes); the re-arm is the sibling session's owner-directed work under the same parent card — flagged to the owner on the card trail for ratification or veto.** VAN campaign numbers below are unaffected.
 . Parse law: graded = reward
