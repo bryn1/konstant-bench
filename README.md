@@ -665,7 +665,7 @@ on merge); `zero_subclass` (fresh era) classifies reward-0 closes (`graded_after
 episode-log evidence copy was byte-verified complete at teardown. Do not use `scored` as a verdict
 gate (re-derived 2026-12-03 from the shipped tree, after the era-board prune): the key is PRESENT
 on 2 of the 85 live board-ledger rows — both on F-O3, both FALSE; F-V1, F-O1, F-O4, O-O1 and F-PR
-carry it on no live row — and tree-wide (ledgers, archive and manual-walk dirs; 1,604 rows in 172
+carry it on no live row — and tree-wide (ledgers, archive and manual-walk dirs; 1,606 rows in 173
 shipped `.jsonl` files — DATED SNAPSHOT 2026-12-05T08:2xZ (fresh re-derivation via the shipped find
 pattern): the tree grows with every banked walk
 row, so these totals are snapshot values, re-derivable any minute by the same parse) on 156 rows, the archive holding the era split F-O1 x32, F-O3 x31,
