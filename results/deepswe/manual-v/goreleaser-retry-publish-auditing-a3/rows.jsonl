@@ -1,0 +1,1 @@
+{"board": "MANV176", "task": "goreleaser-retry-publish-auditing", "attempt": 1, "ts_utc": "2026-12-11T20:45:52+00:00", "reward": 0, "f2p_total": 29, "f2p_passed": 0, "p2p_total": 29, "p2p_passed": 29, "f2p": 0.0, "p2p": 1.0, "partial": 0.5, "attributed_requests": 46, "tok_in": 1050367, "tok_out": 25914, "tok_total": 1076281, "runtime_s": 9093}

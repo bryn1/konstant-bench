@@ -109,7 +109,7 @@ Reading notes:
 
 All rows below are as recorded in the ledger parse; tokens are attributed per episode.
 
-### vanilla x qwen3.8-flash-next — P2 LIVE (manual walk in a POOL OF THREE — owner parallel grant 2026-12-05T17:3xZ; latest bank 2026-12-11T10:19:2xZ; canonical ledger 189 rows = 11 void-classed (ten relay-window/zero-contact handling rows + one orphaned-episode sentinel) + 135 valid graded + 1 void-era row; **CANONICAL BOARD REBUILD 2026-12-09T15:0xZ, CORRECTED 16:5xZ: board = git HEAD + bank rows only; **my mid-day 'backfill' was ITSELF an error, corrected same day — see §6 head 16:5xZ**; flapping-window phantom lines (a 22:37 arktype row observed mid-cycle in the live file, ABSENT from every bank AND all git history) evidenced to `boards/F-V1_flapping_evidence_2026-12-09.jsonl` and REJECTED — the writer was not identified; board-plane reads now run on frozen snapshots**; boards MANV2–MANV134; live pool: **EMPTY — HARD PAUSE.** The resume leg died again (eps 172–174 = voids #28o/p/q, third deaths): ALL SIX recent tasks now PERMANENTLY HELD. Campaign cannot progress without one of the three owner decisions named in section 7's last entry (lane-side look / bench timeout raise = instrument change / era-N concurrency throttle). RESUME-WRONG RETRACTED: the 80 KB 'clear' test was above the real first-call size (~5–16 KB measured from trajectory) and timing luck, not recovery — annotate-don't-erase, corrected here same cycle — expr (3/3) AND geo (2/2) HELD OUT, owner-side look escalated; **desk fence agent DEAD 15:3xZ — campaign SOLO now, independent-recount-vs-census standing as the pair-check**; **first DoD-complete: abs-module (both-arm 3+3)**; konstant arm STOPPED per §2 for THIS session's firing plane; era-N v0.8.0 re-arm runs under sibling-session cards — §6; token-plane law: episode identity = timestamp windows, never file names; attributed = COMPLETED token lines, dangling lines named), each with its `manual_regime` provenance note and canonical attempt renumbering)
+### vanilla x qwen3.8-flash-next — P2 LIVE (manual walk in a POOL OF THREE — owner parallel grant 2026-12-05T17:3xZ; latest bank 2026-12-11T20:45:52Z; canonical ledger 192 rows = 11 void-classed (ten relay-window/zero-contact handling rows + one orphaned-episode sentinel) + 135 valid graded + 1 void-era row; **CANONICAL BOARD REBUILD 2026-12-09T15:0xZ, CORRECTED 16:5xZ: board = git HEAD + bank rows only; **my mid-day 'backfill' was ITSELF an error, corrected same day — see §6 head 16:5xZ**; flapping-window phantom lines (a 22:37 arktype row observed mid-cycle in the live file, ABSENT from every bank AND all git history) evidenced to `boards/F-V1_flapping_evidence_2026-12-09.jsonl` and REJECTED — the writer was not identified; board-plane reads now run on frozen snapshots**; boards MANV2–MANV134; live pool: **EMPTY — HARD PAUSE.** The resume leg died again (eps 172–174 = voids #28o/p/q, third deaths): ALL SIX recent tasks now PERMANENTLY HELD. Campaign cannot progress without one of the three owner decisions named in section 7's last entry (lane-side look / bench timeout raise = instrument change / era-N concurrency throttle). RESUME-WRONG RETRACTED: the 80 KB 'clear' test was above the real first-call size (~5–16 KB measured from trajectory) and timing luck, not recovery — annotate-don't-erase, corrected here same cycle — expr (3/3) AND geo (2/2) HELD OUT, owner-side look escalated; **desk fence agent DEAD 15:3xZ — campaign SOLO now, independent-recount-vs-census standing as the pair-check**; **first DoD-complete: abs-module (both-arm 3+3)**; konstant arm STOPPED per §2 for THIS session's firing plane; era-N v0.8.0 re-arm runs under sibling-session cards — §6; token-plane law: episode identity = timestamp windows, never file names; attributed = COMPLETED token lines, dangling lines named), each with its `manual_regime` provenance note and canonical attempt renumbering)
 
 Each walked task with its graded attempts in bank order (✓ = reward 1, ✗ = graded miss;
 f2p passed/total, p2p carried where it decided or near-decided the row) and the latest-merge
@@ -821,7 +821,7 @@ arm's home (section 3) — likewise mirrors, never summed separately, and NOT (y
 Reproduce with `python3 results/deepswe/p2_census.py` — census line quoted BYTE-EXACT
 from a run of the shipped copy 2026-12-11T10:1xZ (P2_LEDGER regeneration verified idempotent;
 serial ON source-path extension active, section 3):
-`P2 CENSUS: {'van': 189, 'on': 68} graded ON 9 VAN 155 (ON ineligible-full-pipeline: 39 ) solved-rows ON 4 VAN 87 | solved-tasks(latest-merge) ON 2 VAN 56 tasks 113 DoD-complete 1 GREEN`
+`P2 CENSUS: {'van': 192, 'on': 72} graded ON 10 VAN 158 (ON ineligible-full-pipeline: 42 ) solved-rows ON 4 VAN 87 | solved-tasks(latest-merge) ON 2 VAN 54 tasks 113 DoD-complete 1 GREEN`
 **Era-N LEDGERS SHIPPED 2026-12-10 (daily-refresh derivability fix):** the era-N boards F-N1/F-N2/F-N3 rows.jsonl now ship byte-identical from canonical beside F-O1/O3/O4, and p2_census.py itself ships under results/deepswe/ — running it against the shipped tree reproduces the published census line exactly (verified 2026-12-10). Ratification stays OPEN owner-side; the ledgers ship so the numbers are re-derivable, not so they read as ratified.
 
 **Era-N growth since the STATE CHANGE line (2026-12-09 restamp):** ON rows 61→64, graded 3→6, solved-rows 1→2, solved-TASKS (latest-merge) 1→0 — the latest-merge law demoing hard on real data: abs-module-cache-flags was solved twice (F-N1, F-N3) then MISSED on its third pass (F-N2, 03:05:06Z) — with latest-merge counting, the newest row governs and the task flips back to unsolved (solved-ROWS stay 2; the task's 3x DoD completes on this miss — first era-N task to reach 3 graded). Era-N's first task-miss (abs-stepped-slices, F-N1) also counted. Sibling-session plane: counted, not editorialized. VAN campaign numbers below are unaffected.
@@ -846,3 +846,43 @@ to its canonical-mirror role (held-with-ABORT applies to F-O1/F-O3/F-O4 only), s
 attribution re-grounded on the bench-harness root cause with the re-probe pending, and the
 scope-ruling quote restored to exact fidelity (source: archive
 `ARCHIVE_README.md`). Census heartbeat, quoted BYTE-EXACT from the same run: `HEARTBEAT: F-V1:driver:dead DEAD-WARN(no close, no in-flight job) F-O1:driver:held F-O3:driver:held F-O4:driver:held`.
+
+
+---
+
+## 2026-12-11T22:1xZ — chair-takeover bell (VAN +3 graded rows; three MISSES)
+
+**Chair change.** The vanilla bench goal was handed to a new session by owner instruction, verbatim:
+"session-cc8343d2-c1fa-48e9-a187-a938c628314d had a goal of vanilla bench, i want this session to take iver".
+The previous chair ended on `CONTEXT_WINDOW_EXCEEDED`: the re-served engine answers with a **262,144**-token
+window while the seat's compaction threshold sits at ~300,000 — recorded here because it is a campaign risk,
+not a session detail. Owner lane note, verbatim: "Work with engine and model has been done. Restarts and more.
+This is intended."
+
+**Bell result — three graded rows banked, all three MISSES (no solves):**
+
+| task | att | f2p | p2p | tok | runtime | verdict |
+|---|---|---|---|---|---|---|
+| go-git-worktree-merge-conflicts | 3 | 0/17 | 2/2 | 0.37 M | 2 h 28 m | MISS, thin-burn shape (31 attributed requests) |
+| goreleaser-retry-publish-auditing | 5 | 0/29 | 29/29 | 1.08 M | 2 h 31 m | MISS, protection-clean, low-output |
+| gql-incremental-graphql-delivery | 2 | 0/17 | 811/811 | 1.62 M | 2 h 13 m | MISS, protection-clean (811 p2p pristine), 0/17 f2p |
+
+All three episodes ran to natural close on the new engine with CARRIER-GREEN attribution and non-zero
+`attributed_requests` — i.e. **the zero-contact death class that froze the queue did not recur**: the first
+lane banked 2 h 28 m after firing and every lane was past the first-call window long before it ended.
+Two tasks left the latest-merge-solved column in this same census (**56 → 54**): go-git and goreleaser each
+carried a pass-1 green and their newest row is now a miss. That is the re-validation law working as designed,
+not a regression in the tooling — passes 2–3 exist precisely to test whether a green reproduces.
+
+**Pool state.** Frozen queue lifted at line 35; lanes 35–37 banked and drained, refill fired immediately per
+the standing parallel grant: happy-dom-abort-pending-body-reads (MANV178/n184), happy-dom-deterministic-intersectionobserver
+(MANV179/n185), helm-array-merge-strategies (MANV180/n186), all TRIO-OK, each a fresh board directory with the
+task name birth-proved against its directory. DoD now **158 of 339** graded rows.
+
+**Disclosures.** (1) My first two fires reused fire-journal files `manual/t152.txt`/`t153.txt` instead of fresh
+numbers; corrected from the third fire on (t157+), originals to be restored when those boards drained. (2) The
+canonical mirror renumbers `attempt` to keep the (task, attempt) join unique (go-git 1→3, goreleaser 1→5,
+gql 1→2); verdict fields copied verbatim and the renumber recorded in each row's `post_note`. (3) The board's
+`append` verb reported a false `APPEND CONFIRM FAILED` on this campaign's card while the note had in fact landed.
+(4) Disk reached 97 % / 28 G free; the era-N ladder owns it and reclaimed at the episode safe points (now ~31 G)
+— no second prune was added by this chair.

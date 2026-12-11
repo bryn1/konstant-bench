@@ -1,11 +1,11 @@
 # P2_LEDGER — flash-next, arms ON(trio)/VAN, DoD 3 graded per arm per task
-(generated 2026-12-11T08:01:50+00:00 by p2_census.py; class rows (infra/void/superseded) EXCLUDED from graded counts per parse law; ON-graded-valid counts ONLY full-pipeline rows (owner eligibility law 2026-12-03: 'the only konstant on that should be measured' = board+workflows+subagents+memory+receipt, healthy hours; minute-scale = void:premature-close specimen — ON graded-valid stays 0 until the close fix lands; NOTE: attributed_requests is counted AT BANK TIME — post-bank token arrivals land in _tokens but not the row (VOID annotations + watch-era carry the provenance)
+(generated 2026-12-11T20:44:17+00:00 by p2_census.py; class rows (infra/void/superseded) EXCLUDED from graded counts per parse law; ON-graded-valid counts ONLY full-pipeline rows (owner eligibility law 2026-12-03: 'the only konstant on that should be measured' = board+workflows+subagents+memory+receipt, healthy hours; minute-scale = void:premature-close specimen — ON graded-valid stays 0 until the close fix lands; NOTE: attributed_requests is counted AT BANK TIME — post-bank token arrivals land in _tokens but not the row (VOID annotations + watch-era carry the provenance)
 | task | on-graded | on-solved | van-graded | van-solved |
 |---|---|---|---|---|
 | abs-module-cache-flags | 3 | 2 | 3 | 3 |
 | abs-stepped-slices | 2 | 1 | 3 | 0 |
 | actionlint-action-pinning-lint | 1 | 0 | 3 | 2 |
-| adaptix-name-mapping-aliases | 0 | 0 | 3 | 3 |
+| adaptix-name-mapping-aliases | 1 | 0 | 3 | 3 |
 | aiomonitor-task-snapshots-diff | 1 | 1 | 3 | 3 |
 | anko-default-function-arguments | 0 | 0 | 3 | 2 |
 | anko-typed-variable-bindings | 0 | 0 | 2 | 2 |
@@ -36,9 +36,9 @@
 | geo-shapeindex-serialization | 0 | 0 | 1 | 0 |
 | go-critic-doc-link-checker | 0 | 0 | 1 | 0 |
 | go-genai-streamed-function-args | 0 | 0 | 1 | 1 |
-| go-git-worktree-merge-conflicts | 0 | 0 | 1 | 1 |
-| goreleaser-retry-publish-auditing | 0 | 0 | 1 | 1 |
-| gql-incremental-graphql-delivery | 0 | 0 | 1 | 0 |
+| go-git-worktree-merge-conflicts | 0 | 0 | 2 | 1 |
+| goreleaser-retry-publish-auditing | 0 | 0 | 2 | 1 |
+| gql-incremental-graphql-delivery | 0 | 0 | 2 | 0 |
 | happy-dom-abort-pending-body-reads | 0 | 0 | 1 | 1 |
 | happy-dom-deterministic-intersectionobserver | 0 | 0 | 1 | 0 |
 | helm-array-merge-strategies | 0 | 0 | 1 | 1 |
@@ -116,4 +116,4 @@
 | yjs-map-conflict-detection | 0 | 0 | 1 | 1 |
 | ytt-jsonpath-query-api | 0 | 0 | 1 | 1 |
 
-GRADED rows: ON 9 / VAN 155 (tasks 113, DoD-complete 1) | class rows (excluded): ON 20 (+39 ineligible-full-pipeline, graded-shape but gate-excluded) / VAN 33
+GRADED rows: ON 10 / VAN 158 (tasks 113, DoD-complete 1) | class rows (excluded): ON 20 (+42 ineligible-full-pipeline, graded-shape but gate-excluded) / VAN 34

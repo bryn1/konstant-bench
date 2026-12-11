@@ -1,0 +1,1 @@
+{"board": "MANV177", "task": "gql-incremental-graphql-delivery", "attempt": 1, "ts_utc": "2026-12-11T20:44:17+00:00", "reward": 0, "f2p_total": 17, "f2p_passed": 0, "p2p_total": 811, "p2p_passed": 811, "f2p": 0.0, "p2p": 1.0, "partial": 0.9794685990338164, "attributed_requests": 57, "tok_in": 1592404, "tok_out": 24835, "tok_total": 1617239, "runtime_s": 7965}
