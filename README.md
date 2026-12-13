@@ -821,7 +821,7 @@ arm's home (section 3) — likewise mirrors, never summed separately, and NOT (y
 Reproduce with `python3 results/deepswe/p2_census.py` — census line quoted BYTE-EXACT
 from a run of the shipped copy 2026-12-11T10:1xZ (P2_LEDGER regeneration verified idempotent;
 serial ON source-path extension active, section 3):
-`P2 CENSUS: {'van': 195, 'on': 76} graded ON 12 VAN 161 (ON ineligible-full-pipeline: 44 ) solved-rows ON 5 VAN 88 | solved-tasks(latest-merge) ON 3 VAN 53 tasks 113 DoD-complete 1 GREEN`
+`P2 CENSUS: {'van': 198, 'on': 76} graded ON 12 VAN 164 (ON ineligible-full-pipeline: 44 ) solved-rows ON 5 VAN 89 | solved-tasks(latest-merge) ON 3 VAN 52 tasks 113 DoD-complete 1 GREEN`
 **Era-N LEDGERS SHIPPED 2026-12-10 (daily-refresh derivability fix):** the era-N boards F-N1/F-N2/F-N3 rows.jsonl now ship byte-identical from canonical beside F-O1/O3/O4, and p2_census.py itself ships under results/deepswe/ — running it against the shipped tree reproduces the published census line exactly (verified 2026-12-10). Ratification stays OPEN owner-side; the ledgers ship so the numbers are re-derivable, not so they read as ratified.
 
 **Era-N growth since the STATE CHANGE line (2026-12-09 restamp):** ON rows 61→64, graded 3→6, solved-rows 1→2, solved-TASKS (latest-merge) 1→0 — the latest-merge law demoing hard on real data: abs-module-cache-flags was solved twice (F-N1, F-N3) then MISSED on its third pass (F-N2, 03:05:06Z) — with latest-merge counting, the newest row governs and the task flips back to unsolved (solved-ROWS stay 2; the task's 3x DoD completes on this miss — first era-N task to reach 3 graded). Era-N's first task-miss (abs-stepped-slices, F-N1) also counted. Sibling-session plane: counted, not editorialized. VAN campaign numbers below are unaffected.
@@ -890,3 +890,10 @@ gql 1→2); verdict fields copied verbatim and the renumber recorded in each row
 ## 2026-12-13T17:0xZ — bell: the vanilla arm is unblocked and solving again
 Owner ruling "a" widened the host firewall for the bench proxy port 8897 to the docker bridge pools (the same row the QGIZ arm already had for 8898). Root cause of a day of first-call deaths: episode containers are allocated per-episode compose bridges, and docker's allocation splits across the allowed source range (172.22.0.0/16 allowed, 192.168.64.0/20 silently dropped), so the SYN never reached the proxy and the client reported a ~130 s connection timeout with no server-side error. Red/green: 90.1 s timeout -> 0.01 s answer, measured from an episode-shaped container.
 Three graded rows banked on the repaired path: happy-dom-deterministic-intersectionobserver 0 (f2p 13/14, p2p 9/9, attr 52); happy-dom-abort-pending-body-reads 0 (f2p 0/14, p2p 165/165, attr 180); helm-array-merge-strategies **1** (f2p 47/47, p2p 12/12, attr 130). Latest-merge law moved one earlier solve out (solved-tasks 54 -> 53) — re-validation by newest row, not a regression.
+
+## 2026-12-13T20:2xZ — bell: one solve, two thin misses, graded 161 -> 164
+Solve: helm-unified-manifest-stream reward 1 (f2p 5/5, p2p 2/2, attr 166, 18.6 M tok).
+Misses: httpx-deterministic-cookie-store 0 (f2p 0/115, p2p 1281/1281, attr 30) and httpx-multipart-response-parsing 0 (f2p 0/122, p2p 1272/1272, attr 37).
+Both of the last two ran about three hours under 1 M tokens with barely any model engagement, yet left every pre-existing test intact — a behavioral shape worth reading as data, not an infra fault.
+Latest-merge law moved another earlier solve out (solved-tasks 53 -> 52).
+
