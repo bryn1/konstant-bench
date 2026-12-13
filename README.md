@@ -821,7 +821,7 @@ arm's home (section 3) — likewise mirrors, never summed separately, and NOT (y
 Reproduce with `python3 results/deepswe/p2_census.py` — census line quoted BYTE-EXACT
 from a run of the shipped copy 2026-12-11T10:1xZ (P2_LEDGER regeneration verified idempotent;
 serial ON source-path extension active, section 3):
-`P2 CENSUS: {'van': 200, 'on': 76} graded ON 12 VAN 166 (ON ineligible-full-pipeline: 44 ) solved-rows ON 5 VAN 89 | solved-tasks(latest-merge) ON 3 VAN 51 tasks 113 DoD-complete 1 GREEN`
+`P2 CENSUS: {'van': 202, 'on': 76} graded ON 12 VAN 168 (ON ineligible-full-pipeline: 44 ) solved-rows ON 5 VAN 89 | solved-tasks(latest-merge) ON 3 VAN 51 tasks 113 DoD-complete 1 GREEN`
 **Era-N LEDGERS SHIPPED 2026-12-10 (daily-refresh derivability fix):** the era-N boards F-N1/F-N2/F-N3 rows.jsonl now ship byte-identical from canonical beside F-O1/O3/O4, and p2_census.py itself ships under results/deepswe/ — running it against the shipped tree reproduces the published census line exactly (verified 2026-12-10). Ratification stays OPEN owner-side; the ledgers ship so the numbers are re-derivable, not so they read as ratified.
 
 **Era-N growth since the STATE CHANGE line (2026-12-09 restamp):** ON rows 61→64, graded 3→6, solved-rows 1→2, solved-TASKS (latest-merge) 1→0 — the latest-merge law demoing hard on real data: abs-module-cache-flags was solved twice (F-N1, F-N3) then MISSED on its third pass (F-N2, 03:05:06Z) — with latest-merge counting, the newest row governs and the task flips back to unsolved (solved-ROWS stay 2; the task's 3x DoD completes on this miss — first era-N task to reach 3 graded). Era-N's first task-miss (abs-stepped-slices, F-N1) also counted. Sibling-session plane: counted, not editorialized. VAN campaign numbers below are unaffected.
@@ -899,3 +899,7 @@ Latest-merge law moved another earlier solve out (solved-tasks 53 -> 52).
 
 ## 2026-12-13T21:4xZ — bell: two graded misses, one a clean natural-close partial
 ep200 httpx-streaming-json-iteration 0 (f2p 0/108, p2p 1404/1404, hit the 10800 s task-agent cap). ep201 igel-persist-feature-schema 0 (f2p 6/24 partial, p2p 2/2, natural close 4750 s) — the first non-capped miss of the era, so a clean behavioral datapoint.
+
+## 2026-12-13T23:3xZ — bell: three graded misses, all near-passes
+ep203 ipython-session-bundle-replay 0 (f2p 14/17, p2p 29/29, natural close 6054 s); ep202 ink-grid-box-layout 0 (f2p 22/25, p2p 49/49, hit the 10800 s task-agent cap at 10970 s).
+Together with ep201 (f2p 6/24) this is the dominant miss shape of the era: a handful of fail-to-pass tests short, pre-existing tests untouched. Two of the three were clock casualties; the cap is deliberately left unchanged mid-campaign so the 202 banked rows stay comparable.
