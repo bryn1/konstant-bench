@@ -821,7 +821,7 @@ arm's home (section 3) — likewise mirrors, never summed separately, and NOT (y
 Reproduce with `python3 results/deepswe/p2_census.py` — census line quoted BYTE-EXACT
 from a run of the shipped copy 2026-12-11T10:1xZ (P2_LEDGER regeneration verified idempotent;
 serial ON source-path extension active, section 3):
-`P2 CENSUS: {'van': 220, 'on': 79} graded ON 13 VAN 186 (ON ineligible-full-pipeline: 46 ) solved-rows ON 6 VAN 99 | solved-tasks(latest-merge) ON 4 VAN 53 tasks 113 DoD-complete 1 GREEN`
+`P2 CENSUS: {'van': 221, 'on': 79} graded ON 13 VAN 187 (ON ineligible-full-pipeline: 46 ) solved-rows ON 6 VAN 99 | solved-tasks(latest-merge) ON 4 VAN 53 tasks 113 DoD-complete 1 GREEN`
 **Era-N LEDGERS SHIPPED 2026-12-10 (daily-refresh derivability fix):** the era-N boards F-N1/F-N2/F-N3 rows.jsonl now ship byte-identical from canonical beside F-O1/O3/O4, and p2_census.py itself ships under results/deepswe/ — running it against the shipped tree reproduces the published census line exactly (verified 2026-12-10). Ratification stays OPEN owner-side; the ledgers ship so the numbers are re-derivable, not so they read as ratified.
 
 **Era-N growth since the STATE CHANGE line (2026-12-09 restamp):** ON rows 61→64, graded 3→6, solved-rows 1→2, solved-TASKS (latest-merge) 1→0 — the latest-merge law demoing hard on real data: abs-module-cache-flags was solved twice (F-N1, F-N3) then MISSED on its third pass (F-N2, 03:05:06Z) — with latest-merge counting, the newest row governs and the task flips back to unsolved (solved-ROWS stay 2; the task's 3x DoD completes on this miss — first era-N task to reach 3 graded). Era-N's first task-miss (abs-stepped-slices, F-N1) also counted. Sibling-session plane: counted, not editorialized. VAN campaign numbers below are unaffected.
@@ -963,3 +963,6 @@ ep220 mobly-grouped-test-barriers reward 1 — fail-to-pass 79/79, pass-to-pass 
 
 ## 2026-12-14T12:4xZ — bell: twelfth solve, three solves in forty minutes
 ep221 narwhals-rolling-window-suite reward 1 — fail-to-pass 103/103, pass-to-pass 10093/10093, 20.0 M tokens, natural close at 6139 s, attribution 158. Preceded within 40 minutes by ep219 (51/51) and ep220 (79/79), all natural closes with no cap involved. The zero-progress rows are therefore a specific failure mode, not the model ceiling on this suite.
+
+## 2026-12-14T14:0xZ — bell: the zero-progress class reaches six
+ep223 obsidian-linter-auto-table-of-contents reward 0 — fail-to-pass 0/41, pass-to-pass 1131/1131 intact, 7.06 M tokens, natural close at 6143 s, attribution 70. Unlike the class's earlier members this row spent a LIGHT budget (7 M tokens / 70 calls vs 17-23 M), so token spend does not predict the failure: it occurs at both budgets. Six of 29 era rows turn no target test at all while leaving every pre-existing test green — INFERRED from 29 rows on a non-random stretch of the list.
