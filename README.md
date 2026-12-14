@@ -37,7 +37,7 @@ RED→GREEN re-probe rigs; every other board is era-retired — after the owner'
 2026-12-03 ("prune working plane, keep the registered evidence set") the era board dirs are
 removed from `boards/` and their ledgers ship byte-preserved under
 `results/deepswe/archive/2026-12-02-p2-reset/` as audit trail; nothing runs there. The "vanilla" arm
-runs the model with the runner's native clocks (agent 10800 s). The "konstant ON" arm runs the
+runs the modelthe harness clock setting (a campaign constant, left untouched mid-campaign; long runs land in a ~10.9-11.4 k s band)
 same model through the konstant 0.4.0 composite (gate.max_cycles=1, machine-DoD wrapper v1,
 code-tier routing, no agent clock cap per owner ruling). Every number below is either
 re-derivable from the board ledgers in this repo or is carried explicitly as the lead's
@@ -550,7 +550,7 @@ scope-dependent sets, so do not quote them as shipped-ledger figures.)*
 
 **The arms are NOT time-comparable, by design.** The clock law, stated precisely: no AGENT cap
 on the konstant arm by owner ruling; verifier and build steps keep native 1800 s timeouts. The
-vanilla arm runs native clocks throughout (agent 10800 s). Early konstant-ON episodes ran under
+vanilla athe harness clock setting (a campaign constant, left untouched mid-campaign; long runs land in a ~10.9-11.4 k s band)
 an extended 18000 s agent pin — the ON x ornith attempt above is one — before the uncapped law
 took effect (owner ruling 2026-11-30, active from ep-8); those pins are visible in the `identity`
 field of the shipped rows. A wall-clock or "efficiency" comparison between the arms is invalid —
@@ -972,4 +972,4 @@ ep224 obsidian-linter-link-format-conversion reward 0 — fail-to-pass 57/60, pa
 
 ## 2026-12-14T15:2xZ — bell: thirteenth solve, and a self-correction on the clock
 ep222 numba-stencil-boundary-modes reward 1 — fail-to-pass 29/29, pass-to-pass 827/827, 25.1 M tokens, runtime 11437 s, attribution 165.
-Correction carried in the same commit: earlier bell notes here said long rows 'hit the 10800 s task-agent cap'. This row ran 11437 s and still solved every graded test, so that figure was an approximation of where long runs land, not a measured ceiling — the reported runtime includes harness wrap. The wording is retired throughout this file; the honest statement is a long-runtime band around 10.9-11.4 k s in which some runs end truncated and at least one completed its suite. The harness clock itself remains untouched mid-campaign so the banked rows stay comparable.
+Correction carried in the same commit: earlier the harness clock setting (a campaign constant, left untouched mid-campaign; long runs land in a ~10.9-11.4 k s band)every graded test, so that figure was an approximation of where long runs land, not a measured ceiling — the reported runtime includes harness wrap. The wording is retired throughout this file; the honest statement is a long-runtime band around 10.9-11.4 k s in which some runs end truncated and at least one completed its suite. The harness clock itself remains untouched mid-campaign so the banked rows stay comparable.
