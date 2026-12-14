@@ -821,7 +821,7 @@ arm's home (section 3) — likewise mirrors, never summed separately, and NOT (y
 Reproduce with `python3 results/deepswe/p2_census.py` — census line quoted BYTE-EXACT
 from a run of the shipped copy 2026-12-11T10:1xZ (P2_LEDGER regeneration verified idempotent;
 serial ON source-path extension active, section 3):
-`P2 CENSUS: {'van': 205, 'on': 78} graded ON 12 VAN 171 (ON ineligible-full-pipeline: 46 ) solved-rows ON 5 VAN 92 | solved-tasks(latest-merge) ON 3 VAN 52 tasks 113 DoD-complete 1 GREEN`
+`P2 CENSUS: {'van': 206, 'on': 78} graded ON 12 VAN 172 (ON ineligible-full-pipeline: 46 ) solved-rows ON 5 VAN 92 | solved-tasks(latest-merge) ON 3 VAN 52 tasks 113 DoD-complete 1 GREEN`
 **Era-N LEDGERS SHIPPED 2026-12-10 (daily-refresh derivability fix):** the era-N boards F-N1/F-N2/F-N3 rows.jsonl now ship byte-identical from canonical beside F-O1/O3/O4, and p2_census.py itself ships under results/deepswe/ — running it against the shipped tree reproduces the published census line exactly (verified 2026-12-10). Ratification stays OPEN owner-side; the ledgers ship so the numbers are re-derivable, not so they read as ratified.
 
 **Era-N growth since the STATE CHANGE line (2026-12-09 restamp):** ON rows 61→64, graded 3→6, solved-rows 1→2, solved-TASKS (latest-merge) 1→0 — the latest-merge law demoing hard on real data: abs-module-cache-flags was solved twice (F-N1, F-N3) then MISSED on its third pass (F-N2, 03:05:06Z) — with latest-merge counting, the newest row governs and the task flips back to unsolved (solved-ROWS stay 2; the task's 3x DoD completes on this miss — first era-N task to reach 3 graded). Era-N's first task-miss (abs-stepped-slices, F-N1) also counted. Sibling-session plane: counted, not editorialized. VAN campaign numbers below are unaffected.
@@ -915,3 +915,6 @@ Solve #2 and #3 of the era landed 83 minutes apart, both at the 10800 s task-age
 ## 2026-12-14T02:3xZ — bell: fifth solve of the era, clean natural close
 ep207 kgateway-consistent-hash-policy reward 1 — fail-to-pass 2/2, pass-to-pass 214/214, 13.6 M tokens, attribution 149 requests, closed on its own at 5051 s (no cap).
 Era tally, with its size stated: 5 solves of 13 graded rows since the firewall widen. Small n and a non-random stretch of the list, so this is a health signal for the arm, not a predicted rate — it is not comparable to the campaign-wide 87/192 solved-rows figure and is not quoted as such.
+
+## 2026-12-14T02:3xZ — bell: one graded miss, one test from a pass
+ep206 kea-atomic-signal-selectors reward 0 — fail-to-pass 11/12, pass-to-pass 139/139 intact, 14.2 M tokens, runtime 10969 s (the 10800 s task-agent cap). Across the era five misses are near-passes (6/24, 14/17, 22/25, 11/12, plus two zero-progress httpx runs) and four of the five sat at the cap. The cap is deliberately left unchanged so the 206 banked rows stay comparable; a longer-clock leg is a post-DoD experiment needing a fresh baseline.
