@@ -821,7 +821,7 @@ arm's home (section 3) — likewise mirrors, never summed separately, and NOT (y
 Reproduce with `python3 results/deepswe/p2_census.py` — census line quoted BYTE-EXACT
 from a run of the shipped copy 2026-12-11T10:1xZ (P2_LEDGER regeneration verified idempotent;
 serial ON source-path extension active, section 3):
-`P2 CENSUS: {'van': 224, 'on': 79} graded ON 13 VAN 190 (ON ineligible-full-pipeline: 46 ) solved-rows ON 6 VAN 101 | solved-tasks(latest-merge) ON 4 VAN 53 tasks 113 DoD-complete 1 GREEN`
+`P2 CENSUS: {'van': 225, 'on': 79} graded ON 13 VAN 191 (ON ineligible-full-pipeline: 46 ) solved-rows ON 6 VAN 102 | solved-tasks(latest-merge) ON 4 VAN 53 tasks 113 DoD-complete 1 GREEN`
 **Era-N LEDGERS SHIPPED 2026-12-10 (daily-refresh derivability fix):** the era-N boards F-N1/F-N2/F-N3 rows.jsonl now ship byte-identical from canonical beside F-O1/O3/O4, and p2_census.py itself ships under results/deepswe/ — running it against the shipped tree reproduces the published census line exactly (verified 2026-12-10). Ratification stays OPEN owner-side; the ledgers ship so the numbers are re-derivable, not so they read as ratified.
 
 **Era-N growth since the STATE CHANGE line (2026-12-09 restamp):** ON rows 61→64, graded 3→6, solved-rows 1→2, solved-TASKS (latest-merge) 1→0 — the latest-merge law demoing hard on real data: abs-module-cache-flags was solved twice (F-N1, F-N3) then MISSED on its third pass (F-N2, 03:05:06Z) — with latest-merge counting, the newest row governs and the task flips back to unsolved (solved-ROWS stay 2; the task's 3x DoD completes on this miss — first era-N task to reach 3 graded). Era-N's first task-miss (abs-stepped-slices, F-N1) also counted. Sibling-session plane: counted, not editorialized. VAN campaign numbers below are unaffected.
@@ -976,3 +976,6 @@ Correction carried in the same commit: earlier the harness clock setting (a camp
 
 ## 2026-12-14T15:4xZ — bell: fourteenth solve, the lightest one
 ep226 ofetch-per-origin-circuit-breaker reward 1 — fail-to-pass 47/47, pass-to-pass 13/13, only 4.18 M tokens, natural close at 4221 s (~70 min), attribution 52. The cheapest solve of the era: a task it closes fast and clean, versus the 17-25 M-token rows that either clear a much larger suite or stall. Vanilla DoD now 190 of 339.
+
+## 2026-12-14T16:4xZ — bell: fifteenth solve
+ep225 obsidian-linter-scoped-ignore-markers reward 1 — fail-to-pass 33/33, pass-to-pass 1133/1133, 19.1 M tokens, natural close at 9446 s, attribution 139. Vanilla DoD now 191 of 339.
