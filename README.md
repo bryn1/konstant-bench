@@ -821,7 +821,7 @@ arm's home (section 3) — likewise mirrors, never summed separately, and NOT (y
 Reproduce with `python3 results/deepswe/p2_census.py` — census line quoted BYTE-EXACT
 from a run of the shipped copy 2026-12-11T10:1xZ (P2_LEDGER regeneration verified idempotent;
 serial ON source-path extension active, section 3):
-`P2 CENSUS: {'van': 233, 'on': 80} graded ON 14 VAN 199 (ON ineligible-full-pipeline: 46 ) solved-rows ON 6 VAN 103 | solved-tasks(latest-merge) ON 4 VAN 50 tasks 113 DoD-complete 1 GREEN`
+`P2 CENSUS: {'van': 234, 'on': 80} graded ON 14 VAN 200 (ON ineligible-full-pipeline: 46 ) solved-rows ON 6 VAN 103 | solved-tasks(latest-merge) ON 4 VAN 49 tasks 113 DoD-complete 1 GREEN`
 **Era-N LEDGERS SHIPPED 2026-12-10 (daily-refresh derivability fix):** the era-N boards F-N1/F-N2/F-N3 rows.jsonl now ship byte-identical from canonical beside F-O1/O3/O4, and p2_census.py itself ships under results/deepswe/ — running it against the shipped tree reproduces the published census line exactly (verified 2026-12-10). Ratification stays OPEN owner-side; the ledgers ship so the numbers are re-derivable, not so they read as ratified.
 
 **Era-N growth since the STATE CHANGE line (2026-12-09 restamp):** ON rows 61→64, graded 3→6, solved-rows 1→2, solved-TASKS (latest-merge) 1→0 — the latest-merge law demoing hard on real data: abs-module-cache-flags was solved twice (F-N1, F-N3) then MISSED on its third pass (F-N2, 03:05:06Z) — with latest-merge counting, the newest row governs and the task flips back to unsolved (solved-ROWS stay 2; the task's 3x DoD completes on this miss — first era-N task to reach 3 graded). Era-N's first task-miss (abs-stepped-slices, F-N1) also counted. Sibling-session plane: counted, not editorialized. VAN campaign numbers below are unaffected.
@@ -1003,3 +1003,6 @@ pebble-durability-wait-apis (ep233, board MANV229) reward 0 — fail-to-pass 0/5
 
 ## 2026-12-14T22:3xZ — bell: ninth solve-adjacent near-miss, DoD 199
 pest-character-class-coalescing (ep234, board MANV230) reward 0 — fail-to-pass 101/104 (three short), pass-to-pass 250/250, 13.8 M tokens, runtime 9166 s, attribution 127. Board-keyed mirror. Note this task had a stale 2026-12-07 row at 103/104; the REAL fresh bank is 101/104 — a near-miss but a genuinely new one, not the stale copy. near-miss class now eight. Vanilla DoD 199 of 339 (59%).
+
+## 2026-12-14T22:4xZ — bell: 200/339, and a worse zero-progress sub-shape
+prometheus-transactional-reload-status (ep235, board MANV231) reward 0 — fail-to-pass 0/15, pass-to-pass 80/82 (TWO pre-existing tests BROKEN), 11.4 M tokens, runtime 7167 s, attribution 122. Most zero-progress rows leave the repo pristine (all pass-to-pass green) while solving nothing; this one made zero target progress AND regressed the existing suite. That is a strictly worse failure mode than the clean stalls. Board-keyed mirror. Vanilla DoD now 200 of 339 (59%).
