@@ -821,7 +821,7 @@ arm's home (section 3) — likewise mirrors, never summed separately, and NOT (y
 Reproduce with `python3 results/deepswe/p2_census.py` — census line quoted BYTE-EXACT
 from a run of the shipped copy 2026-12-11T10:1xZ (P2_LEDGER regeneration verified idempotent;
 serial ON source-path extension active, section 3):
-`P2 CENSUS: {'van': 228, 'on': 79} graded ON 13 VAN 194 (ON ineligible-full-pipeline: 46 ) solved-rows ON 6 VAN 102 | solved-tasks(latest-merge) ON 4 VAN 52 tasks 113 DoD-complete 1 GREEN`
+`P2 CENSUS: {'van': 229, 'on': 80} graded ON 14 VAN 195 (ON ineligible-full-pipeline: 46 ) solved-rows ON 6 VAN 103 | solved-tasks(latest-merge) ON 4 VAN 52 tasks 113 DoD-complete 1 GREEN`
 **Era-N LEDGERS SHIPPED 2026-12-10 (daily-refresh derivability fix):** the era-N boards F-N1/F-N2/F-N3 rows.jsonl now ship byte-identical from canonical beside F-O1/O3/O4, and p2_census.py itself ships under results/deepswe/ — running it against the shipped tree reproduces the published census line exactly (verified 2026-12-10). Ratification stays OPEN owner-side; the ledgers ship so the numbers are re-derivable, not so they read as ratified.
 
 **Era-N growth since the STATE CHANGE line (2026-12-09 restamp):** ON rows 61→64, graded 3→6, solved-rows 1→2, solved-TASKS (latest-merge) 1→0 — the latest-merge law demoing hard on real data: abs-module-cache-flags was solved twice (F-N1, F-N3) then MISSED on its third pass (F-N2, 03:05:06Z) — with latest-merge counting, the newest row governs and the task flips back to unsolved (solved-ROWS stay 2; the task's 3x DoD completes on this miss — first era-N task to reach 3 graded). Era-N's first task-miss (abs-stepped-slices, F-N1) also counted. Sibling-session plane: counted, not editorialized. VAN campaign numbers below are unaffected.
@@ -988,3 +988,6 @@ ep230 optique-conditional-option-dependencies reward 0 — fail-to-pass 35/36 (a
 
 ## 2026-12-14T17:2xZ — bell: zero-progress on a 6-test surface
 ep231 oxvg-structural-selector-preservation reward 0 — fail-to-pass 0/6 on a six-test target suite, pass-to-pass 62/62 intact, 23.9 M tokens, natural close at 5691 s, attribution 175. A tiny target surface did not make it easy: the model spent 23.9 M tokens and turned zero of six while keeping every pre-existing test green. This is the 7th zero-progress row and it further kills the small-surface-equals-easy intuition (solves and zero-progress both span tiny and huge f2p counts). Vanilla DoD now 194 of 339.
+
+## 2026-12-14T18:4xZ — bell: sixteenth solve
+ep228 opa-rego-rule-profiling reward 1 — fail-to-pass 25/25, pass-to-pass 6/6, 16.6 M tokens, runtime 10831 s, attribution 136. The row landed at the top of the long-runtime band (~10.9-11.4 k s) and still solved every graded test: further evidence that the band is not a hard cap that zeroes a run. Vanilla DoD now 195 of 339. (The ON arm's row/graded columns in the census are the sibling session's frozen-arm activity, reproduced verbatim, not this chair's work.)
