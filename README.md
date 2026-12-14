@@ -821,7 +821,7 @@ arm's home (section 3) — likewise mirrors, never summed separately, and NOT (y
 Reproduce with `python3 results/deepswe/p2_census.py` — census line quoted BYTE-EXACT
 from a run of the shipped copy 2026-12-11T10:1xZ (P2_LEDGER regeneration verified idempotent;
 serial ON source-path extension active, section 3):
-`P2 CENSUS: {'van': 209, 'on': 78} graded ON 12 VAN 175 (ON ineligible-full-pipeline: 46 ) solved-rows ON 5 VAN 93 | solved-tasks(latest-merge) ON 3 VAN 52 tasks 113 DoD-complete 1 GREEN`
+`P2 CENSUS: {'van': 210, 'on': 78} graded ON 12 VAN 176 (ON ineligible-full-pipeline: 46 ) solved-rows ON 5 VAN 94 | solved-tasks(latest-merge) ON 3 VAN 52 tasks 113 DoD-complete 1 GREEN`
 **Era-N LEDGERS SHIPPED 2026-12-10 (daily-refresh derivability fix):** the era-N boards F-N1/F-N2/F-N3 rows.jsonl now ship byte-identical from canonical beside F-O1/O3/O4, and p2_census.py itself ships under results/deepswe/ — running it against the shipped tree reproduces the published census line exactly (verified 2026-12-10). Ratification stays OPEN owner-side; the ledgers ship so the numbers are re-derivable, not so they read as ratified.
 
 **Era-N growth since the STATE CHANGE line (2026-12-09 restamp):** ON rows 61→64, graded 3→6, solved-rows 1→2, solved-TASKS (latest-merge) 1→0 — the latest-merge law demoing hard on real data: abs-module-cache-flags was solved twice (F-N1, F-N3) then MISSED on its third pass (F-N2, 03:05:06Z) — with latest-merge counting, the newest row governs and the task flips back to unsolved (solved-ROWS stay 2; the task's 3x DoD completes on this miss — first era-N task to reach 3 graded). Era-N's first task-miss (abs-stepped-slices, F-N1) also counted. Sibling-session plane: counted, not editorialized. VAN campaign numbers below are unaffected.
@@ -929,3 +929,7 @@ That counter-case refines the era finding: most near-misses sat at the 10800 s t
 
 ## 2026-12-14T04:4xZ — bell: the three miss shapes
 ep210 koota-composite-trait-aspects reward 0 — 17.7 M tokens spent, pass-to-pass 172/172 untouched, fail-to-pass 0/51, closed naturally at 7746 s. Rows behind this reward are not interchangeable: (a) cap casualties, a near-pass at ~10,9xx s; (b) genuine near-misses closed early (73/76, 11/12); (c) heavy spend with zero target tests turned, like this row. The ledger keeps the per-row fields so the final report can split them instead of quoting one blended miss-rate.
+
+## 2026-12-14T05:4xZ — bell: seventh solve of the era
+ep212 koota-entity-snapshot-rollback reward 1 — fail-to-pass 84/84, pass-to-pass 47/47, 13.8 M tokens, natural close at 6370 s, attribution 109 requests.
+Era tally with its size stated: 7 solves of 18 graded rows since the firewall widen (small n, non-random stretch of the list — an arm-health signal, not a predicted campaign rate).
