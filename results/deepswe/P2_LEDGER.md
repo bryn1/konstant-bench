@@ -1,5 +1,5 @@
 # P2_LEDGER — flash-next, arms ON(trio)/VAN, DoD 3 graded per arm per task
-(generated 2026-12-14T19:51:55+00:00 by p2_census.py; class rows (infra/void/superseded) EXCLUDED from graded counts per parse law; ON-graded-valid counts ONLY full-pipeline rows (owner eligibility law 2026-12-03: 'the only konstant on that should be measured' = board+workflows+subagents+memory+receipt, healthy hours; minute-scale = void:premature-close specimen — ON graded-valid stays 0 until the close fix lands; NOTE: attributed_requests is counted AT BANK TIME — post-bank token arrivals land in _tokens but not the row (VOID annotations + watch-era carry the provenance)
+(generated 2026-12-14T20:23:35+00:00 by p2_census.py; class rows (infra/void/superseded) EXCLUDED from graded counts per parse law; ON-graded-valid counts ONLY full-pipeline rows (owner eligibility law 2026-12-03: 'the only konstant on that should be measured' = board+workflows+subagents+memory+receipt, healthy hours; minute-scale = void:premature-close specimen — ON graded-valid stays 0 until the close fix lands; NOTE: attributed_requests is counted AT BANK TIME — post-bank token arrivals land in _tokens but not the row (VOID annotations + watch-era carry the provenance)
 | task | on-graded | on-solved | van-graded | van-solved |
 |---|---|---|---|---|
 | abs-module-cache-flags | 3 | 2 | 3 | 3 |
@@ -77,7 +77,7 @@
 | opa-template-string-reconstruction | 0 | 0 | 2 | 0 |
 | optique-conditional-option-dependencies | 0 | 0 | 2 | 0 |
 | oxvg-structural-selector-preservation | 0 | 0 | 2 | 0 |
-| participle-grammar-conflict-analysis | 0 | 0 | 1 | 1 |
+| participle-grammar-conflict-analysis | 0 | 0 | 2 | 1 |
 | pebble-durability-wait-apis | 0 | 0 | 1 | 1 |
 | pest-character-class-coalescing | 0 | 0 | 1 | 0 |
 | prometheus-transactional-reload-status | 0 | 0 | 1 | 1 |
@@ -116,4 +116,4 @@
 | yjs-map-conflict-detection | 0 | 0 | 1 | 1 |
 | ytt-jsonpath-query-api | 0 | 0 | 1 | 1 |
 
-GRADED rows: ON 14 / VAN 196 (tasks 113, DoD-complete 1) | class rows (excluded): ON 20 (+46 ineligible-full-pipeline, graded-shape but gate-excluded) / VAN 34
+GRADED rows: ON 14 / VAN 197 (tasks 113, DoD-complete 1) | class rows (excluded): ON 20 (+46 ineligible-full-pipeline, graded-shape but gate-excluded) / VAN 34
