@@ -821,7 +821,7 @@ arm's home (section 3) — likewise mirrors, never summed separately, and NOT (y
 Reproduce with `python3 results/deepswe/p2_census.py` — census line quoted BYTE-EXACT
 from a run of the shipped copy 2026-12-11T10:1xZ (P2_LEDGER regeneration verified idempotent;
 serial ON source-path extension active, section 3):
-`P2 CENSUS: {'van': 236, 'on': 81} graded ON 14 VAN 202 (ON ineligible-full-pipeline: 47 ) solved-rows ON 6 VAN 105 | solved-tasks(latest-merge) ON 4 VAN 49 tasks 113 DoD-complete 1 GREEN`
+`P2 CENSUS: {'van': 237, 'on': 81} graded ON 14 VAN 203 (ON ineligible-full-pipeline: 47 ) solved-rows ON 6 VAN 105 | solved-tasks(latest-merge) ON 4 VAN 49 tasks 113 DoD-complete 1 GREEN`
 **Era-N LEDGERS SHIPPED 2026-12-10 (daily-refresh derivability fix):** the era-N boards F-N1/F-N2/F-N3 rows.jsonl now ship byte-identical from canonical beside F-O1/O3/O4, and p2_census.py itself ships under results/deepswe/ — running it against the shipped tree reproduces the published census line exactly (verified 2026-12-10). Ratification stays OPEN owner-side; the ledgers ship so the numbers are re-derivable, not so they read as ratified.
 
 **Era-N growth since the STATE CHANGE line (2026-12-09 restamp):** ON rows 61→64, graded 3→6, solved-rows 1→2, solved-TASKS (latest-merge) 1→0 — the latest-merge law demoing hard on real data: abs-module-cache-flags was solved twice (F-N1, F-N3) then MISSED on its third pass (F-N2, 03:05:06Z) — with latest-merge counting, the newest row governs and the task flips back to unsolved (solved-ROWS stay 2; the task's 3x DoD completes on this miss — first era-N task to reach 3 graded). Era-N's first task-miss (abs-stepped-slices, F-N1) also counted. Sibling-session plane: counted, not editorialized. VAN campaign numbers below are unaffected.
@@ -1009,3 +1009,6 @@ prometheus-transactional-reload-status (ep235, board MANV231) reward 0 — fail-
 
 ## 2026-12-15T00:3xZ — bell: two solves in one bank
 prometheus-typed-label-sorting (ep236, MANV232) reward 1 — f2p 17/17, p2p 28/28, 11.1 M tokens, 9144 s, attribution 113. psd-tools-blend-range-api (ep237, MANV233) reward 1 — f2p 45/45, p2p 979/979, 12.5 M tokens, 6921 s, attribution 115. Both board-keyed mirrors. Vanilla DoD 202 of 339, solved-rows 105. (The ON arm's 81/14/47 columns are the sibling session, reproduced verbatim.)
+
+## 2026-12-15T01:5xZ — bell: zero-progress at the extreme low budget
+pwntools-tube-multiplexing (ep238, board MANV234) reward 0 — fail-to-pass 0/73, pass-to-pass 1/1, only 0.54 M tokens over just 32 model calls, yet runtime still hit the ceiling at 10922 s. The zero-progress class now spans a token budget from 0.54 M to 33 M — nine orders of magnitude of spend all end at zero — which further confirms the failure is about task fit, not budget. Board-keyed mirror. Vanilla DoD 203 of 339.
