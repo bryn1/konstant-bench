@@ -821,7 +821,7 @@ arm's home (section 3) — likewise mirrors, never summed separately, and NOT (y
 Reproduce with `python3 results/deepswe/p2_census.py` — census line quoted BYTE-EXACT
 from a run of the shipped copy 2026-12-11T10:1xZ (P2_LEDGER regeneration verified idempotent;
 serial ON source-path extension active, section 3):
-`P2 CENSUS: {'van': 252, 'on': 82} graded ON 15 VAN 218 (ON ineligible-full-pipeline: 47 ) solved-rows ON 6 VAN 113 | solved-tasks(latest-merge) ON 4 VAN 51 tasks 113 DoD-complete 1 GREEN`
+`P2 CENSUS: {'van': 253, 'on': 82} graded ON 15 VAN 219 (ON ineligible-full-pipeline: 47 ) solved-rows ON 6 VAN 114 | solved-tasks(latest-merge) ON 4 VAN 51 tasks 113 DoD-complete 1 GREEN`
 **Era-N LEDGERS SHIPPED 2026-12-10 (daily-refresh derivability fix):** the era-N boards F-N1/F-N2/F-N3 rows.jsonl now ship byte-identical from canonical beside F-O1/O3/O4, and p2_census.py itself ships under results/deepswe/ — running it against the shipped tree reproduces the published census line exactly (verified 2026-12-10). Ratification stays OPEN owner-side; the ledgers ship so the numbers are re-derivable, not so they read as ratified.
 
 **Era-N growth since the STATE CHANGE line (2026-12-09 restamp):** ON rows 61→64, graded 3→6, solved-rows 1→2, solved-TASKS (latest-merge) 1→0 — the latest-merge law demoing hard on real data: abs-module-cache-flags was solved twice (F-N1, F-N3) then MISSED on its third pass (F-N2, 03:05:06Z) — with latest-merge counting, the newest row governs and the task flips back to unsolved (solved-ROWS stay 2; the task's 3x DoD completes on this miss — first era-N task to reach 3 graded). Era-N's first task-miss (abs-stepped-slices, F-N1) also counted. Sibling-session plane: counted, not editorialized. VAN campaign numbers below are unaffected.
@@ -1051,3 +1051,6 @@ tengo-callable-instance-isolation (ep251, MANV247) reward 0 — f2p 0/23, p2p 12
 
 ## 2026-12-15T13:3xZ — bell: zero-progress at the lightest budget yet
 termenv-preserve-ansi-resets (ep253, board MANV249) reward 0 — f2p 0/35, p2p 87/87, only 0.33 M tokens over 27 model calls, yet runtime still hit the ceiling at 10935 s. Lightest spend in the campaign and still zero target tests — the budget-independence of the zero-progress class holds at both extremes. Board-keyed mirror. Vanilla DoD 218 of 339.
+
+## 2026-12-15T13:5xZ — bell: 27th solve, fastest close of the era
+testem-per-launcher-reports (ep255, board MANV251) reward 1 — f2p 65/65, p2p 469/469, 7.3 M tokens, 3884 s, attribution 86. Board-keyed mirror. Vanilla DoD 219 of 339, solved-rows 114.
