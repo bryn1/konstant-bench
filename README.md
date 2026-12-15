@@ -821,7 +821,7 @@ arm's home (section 3) — likewise mirrors, never summed separately, and NOT (y
 Reproduce with `python3 results/deepswe/p2_census.py` — census line quoted BYTE-EXACT
 from a run of the shipped copy 2026-12-11T10:1xZ (P2_LEDGER regeneration verified idempotent;
 serial ON source-path extension active, section 3):
-`P2 CENSUS: {'van': 238, 'on': 81} graded ON 14 VAN 204 (ON ineligible-full-pipeline: 47 ) solved-rows ON 6 VAN 105 | solved-tasks(latest-merge) ON 4 VAN 49 tasks 113 DoD-complete 1 GREEN`
+`P2 CENSUS: {'van': 239, 'on': 81} graded ON 14 VAN 205 (ON ineligible-full-pipeline: 47 ) solved-rows ON 6 VAN 106 | solved-tasks(latest-merge) ON 4 VAN 49 tasks 113 DoD-complete 1 GREEN`
 **Era-N LEDGERS SHIPPED 2026-12-10 (daily-refresh derivability fix):** the era-N boards F-N1/F-N2/F-N3 rows.jsonl now ship byte-identical from canonical beside F-O1/O3/O4, and p2_census.py itself ships under results/deepswe/ — running it against the shipped tree reproduces the published census line exactly (verified 2026-12-10). Ratification stays OPEN owner-side; the ledgers ship so the numbers are re-derivable, not so they read as ratified.
 
 **Era-N growth since the STATE CHANGE line (2026-12-09 restamp):** ON rows 61→64, graded 3→6, solved-rows 1→2, solved-TASKS (latest-merge) 1→0 — the latest-merge law demoing hard on real data: abs-module-cache-flags was solved twice (F-N1, F-N3) then MISSED on its third pass (F-N2, 03:05:06Z) — with latest-merge counting, the newest row governs and the task flips back to unsolved (solved-ROWS stay 2; the task's 3x DoD completes on this miss — first era-N task to reach 3 graded). Era-N's first task-miss (abs-stepped-slices, F-N1) also counted. Sibling-session plane: counted, not editorialized. VAN campaign numbers below are unaffected.
@@ -1015,3 +1015,6 @@ pwntools-tube-multiplexing (ep238, board MANV234) reward 0 — fail-to-pass 0/73
 
 ## 2026-12-15T02:4xZ — bell: near-miss, two short
 python-statemachine-state-data-scoping (ep239, board MANV235) reward 0 — f2p 70/72, p2p 1286/1286 pristine, 16.2 M tokens, 7633 s, attribution 154. Board-keyed mirror. Vanilla DoD 204 of 339.
+
+## 2026-12-15T03:0xZ — bell: 19th solve
+query-persist-restored-query-state (ep240, board MANV236) reward 1 — f2p 8/8, p2p 42/42, 21.7 M tokens, 8165 s, attribution 147. Board-keyed mirror. Vanilla DoD 205 of 339, solved-rows 106.
