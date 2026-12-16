@@ -821,7 +821,7 @@ arm's home (section 3) — likewise mirrors, never summed separately, and NOT (y
 Reproduce with `python3 results/deepswe/p2_census.py` — census line quoted BYTE-EXACT
 from a run of the shipped copy 2026-12-11T10:1xZ (P2_LEDGER regeneration verified idempotent;
 serial ON source-path extension active, section 3):
-`P2 CENSUS: {'van': 300, 'on': 73} graded ON 13 VAN 266 (ON ineligible-full-pipeline: 44 ) solved-rows ON 6 VAN 137 | solved-tasks(latest-merge) ON 4 VAN 51 tasks 113 DoD-complete 1 GREEN`
+`P2 CENSUS: {'van': 302, 'on': 73} graded ON 13 VAN 268 (ON ineligible-full-pipeline: 44 ) solved-rows ON 6 VAN 138 | solved-tasks(latest-merge) ON 4 VAN 51 tasks 113 DoD-complete 1 GREEN`
 **Era-N LEDGERS SHIPPED 2026-12-10 (daily-refresh derivability fix):** the era-N boards F-N1/F-N2/F-N3 rows.jsonl now ship byte-identical from canonical beside F-O1/O3/O4, and p2_census.py itself ships under results/deepswe/ — running it against the shipped tree reproduces the published census line exactly (verified 2026-12-10). Ratification stays OPEN owner-side; the ledgers ship so the numbers are re-derivable, not so they read as ratified.
 
 **Era-N growth since the STATE CHANGE line (2026-12-09 restamp):** ON rows 61→64, graded 3→6, solved-rows 1→2, solved-TASKS (latest-merge) 1→0 — the latest-merge law demoing hard on real data: abs-module-cache-flags was solved twice (F-N1, F-N3) then MISSED on its third pass (F-N2, 03:05:06Z) — with latest-merge counting, the newest row governs and the task flips back to unsolved (solved-ROWS stay 2; the task's 3x DoD completes on this miss — first era-N task to reach 3 graded). Era-N's first task-miss (abs-stepped-slices, F-N1) also counted. Sibling-session plane: counted, not editorialized. VAN campaign numbers below are unaffected.
@@ -1180,3 +1180,6 @@ fd-deterministic-multi-key-sorting (ep300, board MANV296) reward 1 — f2p 43/43
 
 ## 2026-12-16T21:5xZ — bell: stall-shape zero
 geo-shapeindex-serialization (ep301, board MANV297) reward 0 — f2p 0/24, p2p 599/599 preserved, 8.3 M tokens, 11009 s (ceiling), attribution 85. Board-keyed mirror. Vanilla DoD 266 of 339.
+
+## 2026-12-16T23:2xZ — bell: 51st solve + double-miss
+go-genai-streamed-function-args (ep303, MANV299) reward 1 — f2p 6/6, p2p 62/62, 9.6 M tokens, 8175 s, attr 106. go-critic-doc-link-checker (ep302, MANV298) reward 0 — f2p 2/3 (one short) AND p2p 15/16 (one regression): misses on both axes, 11.1 M tokens, 9903 s, attr 111. Board-keyed mirrors. Vanilla DoD 268 of 339, solved-rows 138.
