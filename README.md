@@ -821,7 +821,7 @@ arm's home (section 3) — likewise mirrors, never summed separately, and NOT (y
 Reproduce with `python3 results/deepswe/p2_census.py` — census line quoted BYTE-EXACT
 from a run of the shipped copy 2026-12-11T10:1xZ (P2_LEDGER regeneration verified idempotent;
 serial ON source-path extension active, section 3):
-`P2 CENSUS: {'van': 265, 'on': 73} graded ON 13 VAN 231 (ON ineligible-full-pipeline: 44 ) solved-rows ON 6 VAN 120 | solved-tasks(latest-merge) ON 4 VAN 54 tasks 113 DoD-complete 1 GREEN`
+`P2 CENSUS: {'van': 267, 'on': 73} graded ON 13 VAN 233 (ON ineligible-full-pipeline: 44 ) solved-rows ON 6 VAN 122 | solved-tasks(latest-merge) ON 4 VAN 54 tasks 113 DoD-complete 1 GREEN`
 **Era-N LEDGERS SHIPPED 2026-12-10 (daily-refresh derivability fix):** the era-N boards F-N1/F-N2/F-N3 rows.jsonl now ship byte-identical from canonical beside F-O1/O3/O4, and p2_census.py itself ships under results/deepswe/ — running it against the shipped tree reproduces the published census line exactly (verified 2026-12-10). Ratification stays OPEN owner-side; the ledgers ship so the numbers are re-derivable, not so they read as ratified.
 
 **Era-N growth since the STATE CHANGE line (2026-12-09 restamp):** ON rows 61→64, graded 3→6, solved-rows 1→2, solved-TASKS (latest-merge) 1→0 — the latest-merge law demoing hard on real data: abs-module-cache-flags was solved twice (F-N1, F-N3) then MISSED on its third pass (F-N2, 03:05:06Z) — with latest-merge counting, the newest row governs and the task flips back to unsolved (solved-ROWS stay 2; the task's 3x DoD completes on this miss — first era-N task to reach 3 graded). Era-N's first task-miss (abs-stepped-slices, F-N1) also counted. Sibling-session plane: counted, not editorialized. VAN campaign numbers below are unaffected.
@@ -1090,3 +1090,6 @@ vulture-persistent-analysis-cache (ep264, board MANV260) reward 0 — f2p 0/24, 
 
 ## 2026-12-15T22:5xZ — bell: 33rd solve
 wazero-multi-module-snapshots (ep266, board MANV262) reward 1 — f2p 78/78, p2p 2/2, 13.1 M tokens, 6554 s, attribution 123. Board-keyed mirror. Vanilla DoD 231 of 339, solved-rows 120. Line 113 (ytt-jsonpath-query-api) is the last of the 113-task list; subsequent fires wrap to line 1 for attempt 3.
+
+## 2026-12-15T23:5xZ — bell: two solves
+yaegi-go-embed-directives (ep267, MANV263) reward 1 — f2p 38/38, p2p 58/58, 29.8 M tokens (heaviest solve yet), 6656 s, attr 200. ytt-jsonpath-query-api (ep269, MANV265) reward 1 — f2p 103/103, p2p 1/1, 8.9 M tokens, 3737 s, attr 97. Board-keyed mirrors. Vanilla DoD 233 of 339, solved-rows 122.
