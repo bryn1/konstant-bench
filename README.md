@@ -821,7 +821,7 @@ arm's home (section 3) — likewise mirrors, never summed separately, and NOT (y
 Reproduce with `python3 results/deepswe/p2_census.py` — census line quoted BYTE-EXACT
 from a run of the shipped copy 2026-12-11T10:1xZ (P2_LEDGER regeneration verified idempotent;
 serial ON source-path extension active, section 3):
-`P2 CENSUS: {'van': 274, 'on': 73} graded ON 13 VAN 240 (ON ineligible-full-pipeline: 44 ) solved-rows ON 6 VAN 128 | solved-tasks(latest-merge) ON 4 VAN 54 tasks 113 DoD-complete 1 GREEN`
+`P2 CENSUS: {'van': 275, 'on': 73} graded ON 13 VAN 241 (ON ineligible-full-pipeline: 44 ) solved-rows ON 6 VAN 129 | solved-tasks(latest-merge) ON 4 VAN 54 tasks 113 DoD-complete 1 GREEN`
 **Era-N LEDGERS SHIPPED 2026-12-10 (daily-refresh derivability fix):** the era-N boards F-N1/F-N2/F-N3 rows.jsonl now ship byte-identical from canonical beside F-O1/O3/O4, and p2_census.py itself ships under results/deepswe/ — running it against the shipped tree reproduces the published census line exactly (verified 2026-12-10). Ratification stays OPEN owner-side; the ledgers ship so the numbers are re-derivable, not so they read as ratified.
 
 **Era-N growth since the STATE CHANGE line (2026-12-09 restamp):** ON rows 61→64, graded 3→6, solved-rows 1→2, solved-TASKS (latest-merge) 1→0 — the latest-merge law demoing hard on real data: abs-module-cache-flags was solved twice (F-N1, F-N3) then MISSED on its third pass (F-N2, 03:05:06Z) — with latest-merge counting, the newest row governs and the task flips back to unsolved (solved-ROWS stay 2; the task's 3x DoD completes on this miss — first era-N task to reach 3 graded). Era-N's first task-miss (abs-stepped-slices, F-N1) also counted. Sibling-session plane: counted, not editorialized. VAN campaign numbers below are unaffected.
@@ -1114,3 +1114,6 @@ adaptix-name-mapping-aliases (ep273, board MANV269) reward 1 — f2p 44/44, p2p 
 
 ## 2026-12-16T03:4xZ — bell: near-miss, and the solved-metric is a latest-attempt read
 anko-typed-variable-bindings (ep276, board MANV272) reward 0 — f2p 8/9 (one short), p2p 94/94, 9.5 M tokens, 4726 s, attribution 95. Because solved-tasks is a LATEST-attempt merge, this failing re-roll moved anko-typed from solved to unsolved in that metric (55->54) — the metric tracks the most recent sample, so a borderline task can flip either way on re-run. Board-keyed mirror. Vanilla DoD 240 of 339, solved-rows 128.
+
+## 2026-12-16T04:1xZ — bell: 42nd solve
+arcane-drift-detection-baselines (ep277, board MANV273) reward 1 — f2p 82/82, p2p 2/2, 14.8 M tokens, 5268 s, attribution 143. Board-keyed mirror. Vanilla DoD 241 of 339, solved-rows 129.
