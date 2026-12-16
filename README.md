@@ -821,7 +821,7 @@ arm's home (section 3) — likewise mirrors, never summed separately, and NOT (y
 Reproduce with `python3 results/deepswe/p2_census.py` — census line quoted BYTE-EXACT
 from a run of the shipped copy 2026-12-11T10:1xZ (P2_LEDGER regeneration verified idempotent;
 serial ON source-path extension active, section 3):
-`P2 CENSUS: {'van': 285, 'on': 73} graded ON 13 VAN 251 (ON ineligible-full-pipeline: 44 ) solved-rows ON 6 VAN 131 | solved-tasks(latest-merge) ON 4 VAN 53 tasks 113 DoD-complete 1 GREEN`
+`P2 CENSUS: {'van': 287, 'on': 73} graded ON 13 VAN 253 (ON ineligible-full-pipeline: 44 ) solved-rows ON 6 VAN 132 | solved-tasks(latest-merge) ON 4 VAN 52 tasks 113 DoD-complete 1 GREEN`
 **Era-N LEDGERS SHIPPED 2026-12-10 (daily-refresh derivability fix):** the era-N boards F-N1/F-N2/F-N3 rows.jsonl now ship byte-identical from canonical beside F-O1/O3/O4, and p2_census.py itself ships under results/deepswe/ — running it against the shipped tree reproduces the published census line exactly (verified 2026-12-10). Ratification stays OPEN owner-side; the ledgers ship so the numbers are re-derivable, not so they read as ratified.
 
 **Era-N growth since the STATE CHANGE line (2026-12-09 restamp):** ON rows 61→64, graded 3→6, solved-rows 1→2, solved-TASKS (latest-merge) 1→0 — the latest-merge law demoing hard on real data: abs-module-cache-flags was solved twice (F-N1, F-N3) then MISSED on its third pass (F-N2, 03:05:06Z) — with latest-merge counting, the newest row governs and the task flips back to unsolved (solved-ROWS stay 2; the task's 3x DoD completes on this miss — first era-N task to reach 3 graded). Era-N's first task-miss (abs-stepped-slices, F-N1) also counted. Sibling-session plane: counted, not editorialized. VAN campaign numbers below are unaffected.
@@ -1141,3 +1141,6 @@ boa-hierarchical-evaluation-cancellation (ep283, MANV279) reward 1 — f2p 17/17
 
 ## 2026-12-16T10:2xZ — bell: partial-progress class
 claude-code-by-agents-recursive-delegation (ep286, board MANV282) reward 0 — f2p 2/7 (five of seven target tests failed, so below the near-miss band), p2p 31/31, 7.3 M tokens, 4955 s, attr 76. Board-keyed mirror. Vanilla DoD 251 of 339.
+
+## 2026-12-16T10:5xZ — bell: 45th solve + near-miss with giant p2p
+cliffy-config-file-parsing (ep287, MANV283) reward 1 — f2p 37/37, p2p 451/451, 13.6 M tokens, 6194 s, attr 127. csstree-shorthand-expansion-compression (ep288, MANV284) reward 0 — f2p 76/79 (three short) with p2p 16715/16715 all green, 10.8 M tokens, 6298 s, attr 101. Board-keyed mirrors. Vanilla DoD 253 of 339, solved-rows 132.
