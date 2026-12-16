@@ -821,7 +821,7 @@ arm's home (section 3) — likewise mirrors, never summed separately, and NOT (y
 Reproduce with `python3 results/deepswe/p2_census.py` — census line quoted BYTE-EXACT
 from a run of the shipped copy 2026-12-11T10:1xZ (P2_LEDGER regeneration verified idempotent;
 serial ON source-path extension active, section 3):
-`P2 CENSUS: {'van': 272, 'on': 73} graded ON 13 VAN 238 (ON ineligible-full-pipeline: 44 ) solved-rows ON 6 VAN 127 | solved-tasks(latest-merge) ON 4 VAN 55 tasks 113 DoD-complete 1 GREEN`
+`P2 CENSUS: {'van': 273, 'on': 73} graded ON 13 VAN 239 (ON ineligible-full-pipeline: 44 ) solved-rows ON 6 VAN 128 | solved-tasks(latest-merge) ON 4 VAN 55 tasks 113 DoD-complete 1 GREEN`
 **Era-N LEDGERS SHIPPED 2026-12-10 (daily-refresh derivability fix):** the era-N boards F-N1/F-N2/F-N3 rows.jsonl now ship byte-identical from canonical beside F-O1/O3/O4, and p2_census.py itself ships under results/deepswe/ — running it against the shipped tree reproduces the published census line exactly (verified 2026-12-10). Ratification stays OPEN owner-side; the ledgers ship so the numbers are re-derivable, not so they read as ratified.
 
 **Era-N growth since the STATE CHANGE line (2026-12-09 restamp):** ON rows 61→64, graded 3→6, solved-rows 1→2, solved-TASKS (latest-merge) 1→0 — the latest-merge law demoing hard on real data: abs-module-cache-flags was solved twice (F-N1, F-N3) then MISSED on its third pass (F-N2, 03:05:06Z) — with latest-merge counting, the newest row governs and the task flips back to unsolved (solved-ROWS stay 2; the task's 3x DoD completes on this miss — first era-N task to reach 3 graded). Era-N's first task-miss (abs-stepped-slices, F-N1) also counted. Sibling-session plane: counted, not editorialized. VAN campaign numbers below are unaffected.
@@ -1108,3 +1108,6 @@ actionlint-action-pinning-lint (ep272, board MANV268) reward 1 — f2p 55/55, p2
 
 ## 2026-12-16T02:2xZ — bell: 40th solve
 aiomonitor-task-snapshots-diff (ep274, board MANV270) reward 1 — f2p 53/53, p2p 8/8, 11.5 M tokens, 3707 s, attribution 104. Board-keyed mirror. Vanilla DoD 238 of 339, solved-rows 127.
+
+## 2026-12-16T02:4xZ — bell: 41st solve
+adaptix-name-mapping-aliases (ep273, board MANV269) reward 1 — f2p 44/44, p2p 2738/2738, 23.6 M tokens, 5356 s, attribution 168. Board-keyed mirror. Vanilla DoD 239 of 339, solved-rows 128.
