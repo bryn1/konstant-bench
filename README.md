@@ -821,7 +821,7 @@ arm's home (section 3) — likewise mirrors, never summed separately, and NOT (y
 Reproduce with `python3 results/deepswe/p2_census.py` — census line quoted BYTE-EXACT
 from a run of the shipped copy 2026-12-11T10:1xZ (P2_LEDGER regeneration verified idempotent;
 serial ON source-path extension active, section 3):
-`P2 CENSUS: {'van': 279, 'on': 73} graded ON 13 VAN 245 (ON ineligible-full-pipeline: 44 ) solved-rows ON 6 VAN 129 | solved-tasks(latest-merge) ON 4 VAN 54 tasks 113 DoD-complete 1 GREEN`
+`P2 CENSUS: {'van': 281, 'on': 73} graded ON 13 VAN 247 (ON ineligible-full-pipeline: 44 ) solved-rows ON 6 VAN 130 | solved-tasks(latest-merge) ON 4 VAN 55 tasks 113 DoD-complete 1 GREEN`
 **Era-N LEDGERS SHIPPED 2026-12-10 (daily-refresh derivability fix):** the era-N boards F-N1/F-N2/F-N3 rows.jsonl now ship byte-identical from canonical beside F-O1/O3/O4, and p2_census.py itself ships under results/deepswe/ — running it against the shipped tree reproduces the published census line exactly (verified 2026-12-10). Ratification stays OPEN owner-side; the ledgers ship so the numbers are re-derivable, not so they read as ratified.
 
 **Era-N growth since the STATE CHANGE line (2026-12-09 restamp):** ON rows 61→64, graded 3→6, solved-rows 1→2, solved-TASKS (latest-merge) 1→0 — the latest-merge law demoing hard on real data: abs-module-cache-flags was solved twice (F-N1, F-N3) then MISSED on its third pass (F-N2, 03:05:06Z) — with latest-merge counting, the newest row governs and the task flips back to unsolved (solved-ROWS stay 2; the task's 3x DoD completes on this miss — first era-N task to reach 3 graded). Era-N's first task-miss (abs-stepped-slices, F-N1) also counted. Sibling-session plane: counted, not editorialized. VAN campaign numbers below are unaffected.
@@ -1129,3 +1129,6 @@ bandit-incremental-cache-control (ep280, board MANV276) reward 0 — f2p 87/88 (
 
 ## 2026-12-16T06:3xZ — bell: one test short
 awilix-async-container-initialization (ep279, board MANV275) reward 0 — f2p 23/24 (one short), p2p 162/162, 14.0 M tokens, 7611 s, attribution 110. Board-keyed mirror. Vanilla DoD 245 of 339.
+
+## 2026-12-16T07:4xZ — bell: 43rd solve + reward-gate semantics
+bandit-interprocedural-taint-checks (ep281, MANV277) reward 1 — f2p 66/66, p2p 293/293, 18.3 M tokens, 5716 s, attr 153. bandit-structured-nosec-directives (ep282, MANV278) reward 0 — f2p 69/69 ALL passed but p2p 281/282: ONE previously-green test broke, so reward=0 despite a perfect target pass — the reward gate is all-or-nothing on f2p AND p2p. Board-keyed mirrors. Vanilla DoD 247 of 339, solved-rows 130.
