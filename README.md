@@ -821,7 +821,7 @@ arm's home (section 3) — likewise mirrors, never summed separately, and NOT (y
 Reproduce with `python3 results/deepswe/p2_census.py` — census line quoted BYTE-EXACT
 from a run of the shipped copy 2026-12-11T10:1xZ (P2_LEDGER regeneration verified idempotent;
 serial ON source-path extension active, section 3):
-`P2 CENSUS: {'van': 292, 'on': 73} graded ON 13 VAN 258 (ON ineligible-full-pipeline: 44 ) solved-rows ON 6 VAN 134 | solved-tasks(latest-merge) ON 4 VAN 51 tasks 113 DoD-complete 1 GREEN`
+`P2 CENSUS: {'van': 294, 'on': 73} graded ON 13 VAN 260 (ON ineligible-full-pipeline: 44 ) solved-rows ON 6 VAN 134 | solved-tasks(latest-merge) ON 4 VAN 51 tasks 113 DoD-complete 1 GREEN`
 **Era-N LEDGERS SHIPPED 2026-12-10 (daily-refresh derivability fix):** the era-N boards F-N1/F-N2/F-N3 rows.jsonl now ship byte-identical from canonical beside F-O1/O3/O4, and p2_census.py itself ships under results/deepswe/ — running it against the shipped tree reproduces the published census line exactly (verified 2026-12-10). Ratification stays OPEN owner-side; the ledgers ship so the numbers are re-derivable, not so they read as ratified.
 
 **Era-N growth since the STATE CHANGE line (2026-12-09 restamp):** ON rows 61→64, graded 3→6, solved-rows 1→2, solved-TASKS (latest-merge) 1→0 — the latest-merge law demoing hard on real data: abs-module-cache-flags was solved twice (F-N1, F-N3) then MISSED on its third pass (F-N2, 03:05:06Z) — with latest-merge counting, the newest row governs and the task flips back to unsolved (solved-ROWS stay 2; the task's 3x DoD completes on this miss — first era-N task to reach 3 graded). Era-N's first task-miss (abs-stepped-slices, F-N1) also counted. Sibling-session plane: counted, not editorialized. VAN campaign numbers below are unaffected.
@@ -1159,3 +1159,6 @@ dynamodb-toolbox-conditional-attribute-requirements (ep292, board MANV288) rewar
 
 ## 2026-12-16T14:1xZ — bell: zero-progress
 dynamodb-toolbox-lazy-recursive-schemas (ep293, board MANV289) reward 0 — f2p 0/37, p2p 1267/1267, 20.5 M tokens, 7365 s, attribution 134. Board-keyed mirror. Vanilla DoD 258 of 339.
+
+## 2026-12-16T15:4xZ — bell
+effect-sse-httpapi-streaming (ep294, MANV290) reward 0 — f2p 44/47 (three short), p2p 70/70, 27.8 M tokens, 8945 s, attr 181. eicrud-keyset-pagination-cursor (ep295, MANV291) reward 0 — f2p 0/14, p2p 160/168 (8 regressions), 20.7 M tokens, 6600 s, attr 177. Board-keyed mirrors. Vanilla DoD 260 of 339.
