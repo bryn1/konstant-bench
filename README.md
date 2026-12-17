@@ -821,7 +821,7 @@ arm's home (section 3) — likewise mirrors, never summed separately, and NOT (y
 Reproduce with `python3 results/deepswe/p2_census.py` — census line quoted BYTE-EXACT
 from a run of the shipped copy 2026-12-11T10:1xZ (P2_LEDGER regeneration verified idempotent;
 serial ON source-path extension active, section 3):
-`P2 CENSUS: {'van': 322, 'on': 73} graded ON 13 VAN 288 (ON ineligible-full-pipeline: 44 ) solved-rows ON 6 VAN 144 | solved-tasks(latest-merge) ON 4 VAN 51 tasks 113 DoD-complete 1 GREEN`
+`P2 CENSUS: {'van': 323, 'on': 73} graded ON 13 VAN 289 (ON ineligible-full-pipeline: 44 ) solved-rows ON 6 VAN 144 | solved-tasks(latest-merge) ON 4 VAN 50 tasks 113 DoD-complete 1 GREEN`
 **Era-N LEDGERS SHIPPED 2026-12-10 (daily-refresh derivability fix):** the era-N boards F-N1/F-N2/F-N3 rows.jsonl now ship byte-identical from canonical beside F-O1/O3/O4, and p2_census.py itself ships under results/deepswe/ — running it against the shipped tree reproduces the published census line exactly (verified 2026-12-10). Ratification stays OPEN owner-side; the ledgers ship so the numbers are re-derivable, not so they read as ratified.
 
 **Era-N growth since the STATE CHANGE line (2026-12-09 restamp):** ON rows 61→64, graded 3→6, solved-rows 1→2, solved-TASKS (latest-merge) 1→0 — the latest-merge law demoing hard on real data: abs-module-cache-flags was solved twice (F-N1, F-N3) then MISSED on its third pass (F-N2, 03:05:06Z) — with latest-merge counting, the newest row governs and the task flips back to unsolved (solved-ROWS stay 2; the task's 3x DoD completes on this miss — first era-N task to reach 3 graded). Era-N's first task-miss (abs-stepped-slices, F-N1) also counted. Sibling-session plane: counted, not editorialized. VAN campaign numbers below are unaffected.
@@ -1243,3 +1243,6 @@ kombu-virtual-queue-dead-lettering (ep322, board MANV318) reward 1 — f2p 76/76
 
 ## 2026-12-17T15:2xZ — bell: near-miss (2 short)
 koota-composite-trait-aspects (ep323, board MANV319) reward 0 — f2p 49/51 (two short), p2p 172/172, 24.7 M tokens, 9102 s, attribution 155. Board-keyed mirror. Vanilla DoD 288 of 339.
+
+## 2026-12-17T16:3xZ — bell: one test short
+koota-entity-snapshot-rollback (ep325, board MANV321) reward 0 — f2p 83/84 (one short), p2p 47/47, 16.0 M tokens, 6357 s, attribution 127. Board-keyed mirror. Vanilla DoD 289 of 339.
