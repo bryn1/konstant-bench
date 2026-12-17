@@ -821,7 +821,7 @@ arm's home (section 3) — likewise mirrors, never summed separately, and NOT (y
 Reproduce with `python3 results/deepswe/p2_census.py` — census line quoted BYTE-EXACT
 from a run of the shipped copy 2026-12-11T10:1xZ (P2_LEDGER regeneration verified idempotent;
 serial ON source-path extension active, section 3):
-`P2 CENSUS: {'van': 314, 'on': 73} graded ON 13 VAN 280 (ON ineligible-full-pipeline: 44 ) solved-rows ON 6 VAN 142 | solved-tasks(latest-merge) ON 4 VAN 53 tasks 113 DoD-complete 1 GREEN`
+`P2 CENSUS: {'van': 315, 'on': 73} graded ON 13 VAN 281 (ON ineligible-full-pipeline: 44 ) solved-rows ON 6 VAN 142 | solved-tasks(latest-merge) ON 4 VAN 52 tasks 113 DoD-complete 1 GREEN`
 **Era-N LEDGERS SHIPPED 2026-12-10 (daily-refresh derivability fix):** the era-N boards F-N1/F-N2/F-N3 rows.jsonl now ship byte-identical from canonical beside F-O1/O3/O4, and p2_census.py itself ships under results/deepswe/ — running it against the shipped tree reproduces the published census line exactly (verified 2026-12-10). Ratification stays OPEN owner-side; the ledgers ship so the numbers are re-derivable, not so they read as ratified.
 
 **Era-N growth since the STATE CHANGE line (2026-12-09 restamp):** ON rows 61→64, graded 3→6, solved-rows 1→2, solved-TASKS (latest-merge) 1→0 — the latest-merge law demoing hard on real data: abs-module-cache-flags was solved twice (F-N1, F-N3) then MISSED on its third pass (F-N2, 03:05:06Z) — with latest-merge counting, the newest row governs and the task flips back to unsolved (solved-ROWS stay 2; the task's 3x DoD completes on this miss — first era-N task to reach 3 graded). Era-N's first task-miss (abs-stepped-slices, F-N1) also counted. Sibling-session plane: counted, not editorialized. VAN campaign numbers below are unaffected.
@@ -1219,3 +1219,6 @@ httpx-streaming-json-iteration (ep313, board MANV309) reward 0 — f2p 107/108 (
 
 ## 2026-12-17T09:2xZ — bell: near-miss (3 short)
 ipython-session-bundle-replay (ep316, board MANV312) reward 0 — f2p 14/17 (three short), p2p 29/29, 16.4 M tokens, 7722 s, attribution 144. Board-keyed mirror. Vanilla DoD 280 of 339 (83%).
+
+## 2026-12-17T09:4xZ — bell: near-miss (2 short)
+katex-multicolumn-array-spans (ep317, board MANV313) reward 0 — f2p 92/94 (two short), p2p 599/599, 15.2 M tokens, 7444 s, attribution 126. Board-keyed mirror. Vanilla DoD 281 of 339.
