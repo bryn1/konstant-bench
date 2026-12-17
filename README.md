@@ -821,7 +821,7 @@ arm's home (section 3) — likewise mirrors, never summed separately, and NOT (y
 Reproduce with `python3 results/deepswe/p2_census.py` — census line quoted BYTE-EXACT
 from a run of the shipped copy 2026-12-11T10:1xZ (P2_LEDGER regeneration verified idempotent;
 serial ON source-path extension active, section 3):
-`P2 CENSUS: {'van': 310, 'on': 73} graded ON 13 VAN 276 (ON ineligible-full-pipeline: 44 ) solved-rows ON 6 VAN 142 | solved-tasks(latest-merge) ON 4 VAN 53 tasks 113 DoD-complete 1 GREEN`
+`P2 CENSUS: {'van': 311, 'on': 73} graded ON 13 VAN 277 (ON ineligible-full-pipeline: 44 ) solved-rows ON 6 VAN 142 | solved-tasks(latest-merge) ON 4 VAN 53 tasks 113 DoD-complete 1 GREEN`
 **Era-N LEDGERS SHIPPED 2026-12-10 (daily-refresh derivability fix):** the era-N boards F-N1/F-N2/F-N3 rows.jsonl now ship byte-identical from canonical beside F-O1/O3/O4, and p2_census.py itself ships under results/deepswe/ — running it against the shipped tree reproduces the published census line exactly (verified 2026-12-10). Ratification stays OPEN owner-side; the ledgers ship so the numbers are re-derivable, not so they read as ratified.
 
 **Era-N growth since the STATE CHANGE line (2026-12-09 restamp):** ON rows 61→64, graded 3→6, solved-rows 1→2, solved-TASKS (latest-merge) 1→0 — the latest-merge law demoing hard on real data: abs-module-cache-flags was solved twice (F-N1, F-N3) then MISSED on its third pass (F-N2, 03:05:06Z) — with latest-merge counting, the newest row governs and the task flips back to unsolved (solved-ROWS stay 2; the task's 3x DoD completes on this miss — first era-N task to reach 3 graded). Era-N's first task-miss (abs-stepped-slices, F-N1) also counted. Sibling-session plane: counted, not editorialized. VAN campaign numbers below are unaffected.
@@ -1207,3 +1207,6 @@ httpx-deterministic-cookie-store (ep311, board MANV307) reward 1 — f2p 115/115
 
 ## 2026-12-17T05:4xZ — bell: 55th solve
 helm-unified-manifest-stream (ep310, board MANV306) reward 1 — f2p 5/5, p2p 2/2, 13.8 M tokens, 6790 s, attribution 139. Board-keyed mirror. Vanilla DoD 276 of 339, solved-rows 142.
+
+## 2026-12-17T06:5xZ — bell: one test short
+httpx-multipart-response-parsing (ep312, board MANV308) reward 0 — f2p 121/122 (one short), p2p 1272/1272, 7.7 M tokens, 7689 s, attribution 90. Board-keyed mirror. Vanilla DoD 277 of 339.
