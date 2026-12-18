@@ -821,7 +821,7 @@ arm's home (section 3) — likewise mirrors, never summed separately, and NOT (y
 Reproduce with `python3 results/deepswe/p2_census.py` — census line quoted BYTE-EXACT
 from a run of the shipped copy 2026-12-11T10:1xZ (P2_LEDGER regeneration verified idempotent;
 serial ON source-path extension active, section 3):
-`P2 CENSUS: {'van': 336, 'on': 73} graded ON 13 VAN 302 (ON ineligible-full-pipeline: 44 ) solved-rows ON 6 VAN 146 | solved-tasks(latest-merge) ON 4 VAN 46 tasks 113 DoD-complete 1 GREEN`
+`P2 CENSUS: {'van': 337, 'on': 73} graded ON 13 VAN 303 (ON ineligible-full-pipeline: 44 ) solved-rows ON 6 VAN 147 | solved-tasks(latest-merge) ON 4 VAN 46 tasks 113 DoD-complete 1 GREEN`
 **Era-N LEDGERS SHIPPED 2026-12-10 (daily-refresh derivability fix):** the era-N boards F-N1/F-N2/F-N3 rows.jsonl now ship byte-identical from canonical beside F-O1/O3/O4, and p2_census.py itself ships under results/deepswe/ — running it against the shipped tree reproduces the published census line exactly (verified 2026-12-10). Ratification stays OPEN owner-side; the ledgers ship so the numbers are re-derivable, not so they read as ratified.
 
 **Era-N growth since the STATE CHANGE line (2026-12-09 restamp):** ON rows 61→64, graded 3→6, solved-rows 1→2, solved-TASKS (latest-merge) 1→0 — the latest-merge law demoing hard on real data: abs-module-cache-flags was solved twice (F-N1, F-N3) then MISSED on its third pass (F-N2, 03:05:06Z) — with latest-merge counting, the newest row governs and the task flips back to unsolved (solved-ROWS stay 2; the task's 3x DoD completes on this miss — first era-N task to reach 3 graded). Era-N's first task-miss (abs-stepped-slices, F-N1) also counted. Sibling-session plane: counted, not editorialized. VAN campaign numbers below are unaffected.
@@ -1285,3 +1285,6 @@ obsidian-linter-link-format-conversion (ep337, board MANV333) reward 0 — f2p 5
 
 ## 2026-12-18T02:3xZ — bell: 59th solve
 numba-stencil-boundary-modes (ep335, board MANV331) reward 1 — f2p 29/29, p2p 827/827, 26.3 M tokens, 9546 s, attribution 178. A heavy-but-SOLVED row (the heavy-spend shape CAN convert). Board-keyed mirror. Vanilla DoD 302 of 339, solved-rows 146.
+
+## 2026-12-18T03:2xZ — bell: 60th solve
+ofetch-per-origin-circuit-breaker (ep339, board MANV335) reward 1 — f2p 47/47, p2p 13/13, a light 3.7 M tokens, 6300 s, attribution 50. Board-keyed mirror. Vanilla DoD 303 of 339, solved-rows 147.
