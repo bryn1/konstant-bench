@@ -821,7 +821,7 @@ arm's home (section 3) — likewise mirrors, never summed separately, and NOT (y
 Reproduce with `python3 results/deepswe/p2_census.py` — census line quoted BYTE-EXACT
 from a run of the shipped copy 2026-12-11T10:1xZ (P2_LEDGER regeneration verified idempotent;
 serial ON source-path extension active, section 3):
-`P2 CENSUS: {'van': 346, 'on': 73} graded ON 13 VAN 312 (ON ineligible-full-pipeline: 44 ) solved-rows ON 6 VAN 150 | solved-tasks(latest-merge) ON 4 VAN 47 tasks 113 DoD-complete 1 GREEN`
+`P2 CENSUS: {'van': 347, 'on': 73} graded ON 13 VAN 313 (ON ineligible-full-pipeline: 44 ) solved-rows ON 6 VAN 150 | solved-tasks(latest-merge) ON 4 VAN 47 tasks 113 DoD-complete 1 GREEN`
 **Era-N LEDGERS SHIPPED 2026-12-10 (daily-refresh derivability fix):** the era-N boards F-N1/F-N2/F-N3 rows.jsonl now ship byte-identical from canonical beside F-O1/O3/O4, and p2_census.py itself ships under results/deepswe/ — running it against the shipped tree reproduces the published census line exactly (verified 2026-12-10). Ratification stays OPEN owner-side; the ledgers ship so the numbers are re-derivable, not so they read as ratified.
 
 **Era-N growth since the STATE CHANGE line (2026-12-09 restamp):** ON rows 61→64, graded 3→6, solved-rows 1→2, solved-TASKS (latest-merge) 1→0 — the latest-merge law demoing hard on real data: abs-module-cache-flags was solved twice (F-N1, F-N3) then MISSED on its third pass (F-N2, 03:05:06Z) — with latest-merge counting, the newest row governs and the task flips back to unsolved (solved-ROWS stay 2; the task's 3x DoD completes on this miss — first era-N task to reach 3 graded). Era-N's first task-miss (abs-stepped-slices, F-N1) also counted. Sibling-session plane: counted, not editorialized. VAN campaign numbers below are unaffected.
@@ -1315,3 +1315,6 @@ participle-grammar-conflict-analysis (ep345, board MANV341) reward 0 — f2p 0/9
 
 ## 2026-12-18T11:0xZ — bell: near-miss (3 short)
 pest-character-class-coalescing (ep347, board MANV343) reward 0 — f2p 101/104 (three short), p2p 250/250, 13.3 M tokens, 7474 s, attribution 114. Board-keyed mirror. Vanilla DoD 312 of 339 (92%).
+
+## 2026-12-18T11:5xZ — bell: partial-progress (67%)
+prometheus-transactional-reload-status (ep348, board MANV344) reward 0 — f2p 10/15 (67%, partial band between near-miss and zero), p2p 82/82, 12.8 M tokens, 5781 s, attribution 129. Board-keyed mirror. Vanilla DoD 313 of 339 (92%).
