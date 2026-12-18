@@ -1,5 +1,5 @@
 # P2_LEDGER — flash-next, arms ON(trio)/VAN, DoD 3 graded per arm per task
-(generated 2026-12-18T19:56:16+00:00 by p2_census.py; class rows (infra/void/superseded) EXCLUDED from graded counts per parse law; ON-graded-valid counts ONLY full-pipeline rows (owner eligibility law 2026-12-03: 'the only konstant on that should be measured' = board+workflows+subagents+memory+receipt, healthy hours; minute-scale = void:premature-close specimen — ON graded-valid stays 0 until the close fix lands; NOTE: attributed_requests is counted AT BANK TIME — post-bank token arrivals land in _tokens but not the row (VOID annotations + watch-era carry the provenance)
+(generated 2026-12-18T22:02:22+00:00 by p2_census.py; class rows (infra/void/superseded) EXCLUDED from graded counts per parse law; ON-graded-valid counts ONLY full-pipeline rows (owner eligibility law 2026-12-03: 'the only konstant on that should be measured' = board+workflows+subagents+memory+receipt, healthy hours; minute-scale = void:premature-close specimen — ON graded-valid stays 0 until the close fix lands; NOTE: attributed_requests is counted AT BANK TIME — post-bank token arrivals land in _tokens but not the row (VOID annotations + watch-era carry the provenance)
 | task | on-graded | on-solved | van-graded | van-solved |
 |---|---|---|---|---|
 | abs-module-cache-flags | 3 | 2 | 4 | 4 |
@@ -90,8 +90,8 @@
 | returns-validated-error-accumulation | 0 | 0 | 3 | 2 |
 | scc-bounded-memory-spilling | 0 | 0 | 3 | 2 |
 | scriggo-method-declarations | 0 | 0 | 3 | 1 |
-| skrub-duration-encoding | 0 | 0 | 2 | 2 |
-| sql-formatter-bigquery-pipe-formatting | 0 | 0 | 2 | 2 |
+| skrub-duration-encoding | 0 | 0 | 3 | 3 |
+| sql-formatter-bigquery-pipe-formatting | 0 | 0 | 3 | 3 |
 | sqlfmt-create-table-ddl-formatting | 0 | 0 | 2 | 0 |
 | sqlite-utils-safe-import-checkpoints | 0 | 0 | 2 | 0 |
 | superjson-error-stack-serialization | 0 | 0 | 2 | 1 |
@@ -116,4 +116,4 @@
 | yjs-map-conflict-detection | 0 | 0 | 2 | 2 |
 | ytt-jsonpath-query-api | 0 | 0 | 2 | 2 |
 
-GRADED rows: ON 13 / VAN 321 (tasks 113, DoD-complete 1) | class rows (excluded): ON 16 (+44 ineligible-full-pipeline, graded-shape but gate-excluded) / VAN 34
+GRADED rows: ON 13 / VAN 323 (tasks 113, DoD-complete 1) | class rows (excluded): ON 16 (+44 ineligible-full-pipeline, graded-shape but gate-excluded) / VAN 34
