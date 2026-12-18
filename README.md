@@ -821,7 +821,7 @@ arm's home (section 3) — likewise mirrors, never summed separately, and NOT (y
 Reproduce with `python3 results/deepswe/p2_census.py` — census line quoted BYTE-EXACT
 from a run of the shipped copy 2026-12-11T10:1xZ (P2_LEDGER regeneration verified idempotent;
 serial ON source-path extension active, section 3):
-`P2 CENSUS: {'van': 344, 'on': 73} graded ON 13 VAN 310 (ON ineligible-full-pipeline: 44 ) solved-rows ON 6 VAN 150 | solved-tasks(latest-merge) ON 4 VAN 47 tasks 113 DoD-complete 1 GREEN`
+`P2 CENSUS: {'van': 345, 'on': 73} graded ON 13 VAN 311 (ON ineligible-full-pipeline: 44 ) solved-rows ON 6 VAN 150 | solved-tasks(latest-merge) ON 4 VAN 47 tasks 113 DoD-complete 1 GREEN`
 **Era-N LEDGERS SHIPPED 2026-12-10 (daily-refresh derivability fix):** the era-N boards F-N1/F-N2/F-N3 rows.jsonl now ship byte-identical from canonical beside F-O1/O3/O4, and p2_census.py itself ships under results/deepswe/ — running it against the shipped tree reproduces the published census line exactly (verified 2026-12-10). Ratification stays OPEN owner-side; the ledgers ship so the numbers are re-derivable, not so they read as ratified.
 
 **Era-N growth since the STATE CHANGE line (2026-12-09 restamp):** ON rows 61→64, graded 3→6, solved-rows 1→2, solved-TASKS (latest-merge) 1→0 — the latest-merge law demoing hard on real data: abs-module-cache-flags was solved twice (F-N1, F-N3) then MISSED on its third pass (F-N2, 03:05:06Z) — with latest-merge counting, the newest row governs and the task flips back to unsolved (solved-ROWS stay 2; the task's 3x DoD completes on this miss — first era-N task to reach 3 graded). Era-N's first task-miss (abs-stepped-slices, F-N1) also counted. Sibling-session plane: counted, not editorialized. VAN campaign numbers below are unaffected.
@@ -1309,3 +1309,6 @@ oxvg-structural-selector-preservation (ep344, board MANV340) reward 0 — f2p 0/
 
 ## 2026-12-18T10:1xZ — bell: 63rd solve
 pebble-durability-wait-apis (ep346, board MANV342) reward 1 — f2p 59/59, p2p 44/44, 17.1 M tokens, 8773 s, attribution 151. Board-keyed mirror. Vanilla DoD 310 of 339; solved-rows milestone 150.
+
+## 2026-12-18T10:2xZ — bell: extreme light idle-stall
+participle-grammar-conflict-analysis (ep345, board MANV341) reward 0 — f2p 0/91 (a large target barely engaged), p2p 153/153, only 74 K tokens over 17 calls near the vulture floor, at the 10499 s ceiling. Board-keyed mirror. Vanilla DoD 311 of 339 (92%).
