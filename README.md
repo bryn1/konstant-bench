@@ -1,5 +1,7 @@
 # konstant-bench — live A/B benchmark results (DeepSWE)
 
+> **📊 RESULTS · METHOD · CONCLUSIONS for the VANILLA arm are written up in [`results/deepswe/RESULTS.md`](results/deepswe/RESULTS.md)** (snapshot 326/339 graded, 158 solved-rows; solve-rate is rule-dependent: 45/113 latest-merge vs 79/113 pass@any; reward gate is all-or-nothing; near-miss/zero-progress is the dominant failure class). Konstant-ON arm still running and compares against this VAN baseline.
+
 > **SCOPE RULING 2026-12-02 (owner, verbatim): "Skip gpu, only flash next bench. Everything not
 > flash next bench vanilla/konstant on shall be deleted"** — The live campaign is the qwen3.8-flash-next
 > bench only: vanilla and konstant-ON arms on the identical 113-task set (P2 protocol: 3 graded runs
