@@ -15,6 +15,7 @@ published rows as its comparison baseline — they are never deleted by this cha
 ## Method (P2 protocol)
 
 - **Model under test:** `qwen3.8-flash-next` only (Lane E, spark-a :8888, TensorFold TP=2).
+- **Agent harness (pinned):** `mini-swe-agent==3.0.0` via `datacurve-pier`. A cached-layer eviction let an unpinned rebuild pull 3.1.0, which crashes on this custom proxy model (`litellm.get_model_info` can't derive `context_window`); re-pinned to 3.0.0 — the version every one of the 326 banked rows used — so the remaining rows stay comparable for the Konstant-ON comparison.
 - **Task set:** one **identical 113-task** DeepSWE canonical list (`deepswe_tasks_113.txt`),
   walked in order, for both arms.
 - **Protocol:** **3 graded runs per task** (fresh board per episode, empty memory,
