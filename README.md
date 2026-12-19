@@ -821,7 +821,7 @@ arm's home (section 3) — likewise mirrors, never summed separately, and NOT (y
 Reproduce with `python3 results/deepswe/p2_census.py` — census line quoted BYTE-EXACT
 from a run of the shipped copy 2026-12-11T10:1xZ (P2_LEDGER regeneration verified idempotent;
 serial ON source-path extension active, section 3):
-`P2 CENSUS: {'van': 357, 'on': 73} graded ON 13 VAN 323 (ON ineligible-full-pipeline: 44 ) solved-rows ON 6 VAN 157 | solved-tasks(latest-merge) ON 4 VAN 46 tasks 113 DoD-complete 1 GREEN`
+`P2 CENSUS: {'van': 360, 'on': 73} graded ON 13 VAN 326 (ON ineligible-full-pipeline: 44 ) solved-rows ON 6 VAN 158 | solved-tasks(latest-merge) ON 4 VAN 45 tasks 113 DoD-complete 1 GREEN`
 **Era-N LEDGERS SHIPPED 2026-12-10 (daily-refresh derivability fix):** the era-N boards F-N1/F-N2/F-N3 rows.jsonl now ship byte-identical from canonical beside F-O1/O3/O4, and p2_census.py itself ships under results/deepswe/ — running it against the shipped tree reproduces the published census line exactly (verified 2026-12-10). Ratification stays OPEN owner-side; the ledgers ship so the numbers are re-derivable, not so they read as ratified.
 
 **Era-N growth since the STATE CHANGE line (2026-12-09 restamp):** ON rows 61→64, graded 3→6, solved-rows 1→2, solved-TASKS (latest-merge) 1→0 — the latest-merge law demoing hard on real data: abs-module-cache-flags was solved twice (F-N1, F-N3) then MISSED on its third pass (F-N2, 03:05:06Z) — with latest-merge counting, the newest row governs and the task flips back to unsolved (solved-ROWS stay 2; the task's 3x DoD completes on this miss — first era-N task to reach 3 graded). Era-N's first task-miss (abs-stepped-slices, F-N1) also counted. Sibling-session plane: counted, not editorialized. VAN campaign numbers below are unaffected.
@@ -1342,3 +1342,6 @@ scriggo-method-declarations (ep357, board MANV353) reward 0 — f2p 41/48 (85%),
 
 ## 2026-12-18T22:1xZ — bell: two solves recovered across the host stall
 The results mount had wedged (not the episodes): skrub-duration-encoding (ep358, board MANV354) graded reward 1 — f2p 130/130, p2p 2784/2784, 21.5 M tokens, attribution 170; sql-formatter-bigquery-pipe-formatting (ep360, board MANV356) reward 1 — f2p 26/26, p2p 5709/5709, 8.8 M tokens, 7208 s, attribution 93. sqlfmt-create-table-ddl-formatting (ep359) was a VOID (no reward.json), not counted. Board-keyed mirror. Vanilla DoD 323 of 339 (95%), solved-rows 157.
+
+## 2026-12-19T07:5xZ — bell: 71st solve
+Recovered three concluded episodes after a host-reboot gap. task-task-graph-export (ep363, board MANV359) reward 1 — f2p 20/20, p2p 17/17, 20.1 M tokens, 9094 s, attribution 162. sqlite-utils-safe-import-checkpoints (ep361) reward 0 — f2p 0/60, p2p 1038/1038, at the 11138 s ceiling. superjson-error-stack-serialization (ep362) reward 0 — f2p 0/80, only 55 K tokens / 16 calls (extreme light idle-stall near the floor). Board-keyed mirror. Vanilla DoD 326 of 339 (96%), solved-rows 158.
